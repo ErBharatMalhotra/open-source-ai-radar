@@ -4,53 +4,61 @@
   "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 68993,
-  "forks": 5954,
-  "open_issues": 24,
+  "topics": [
+    "coding-agent",
+    "deepseek",
+    "kimi",
+    "qwen",
+    "rust",
+    "acp",
+    "python"
+  ],
+  "stars": 68984,
+  "forks": 5955,
+  "open_issues": 25,
   "watchers": 450,
   "created_at": "2023-07-14T07:10:44Z",
   "pushed_at": "2026-11-28T09:36:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/openinterpreter.png",
-  "radar_score": 76.34,
+  "radar_score": 76.37,
   "impact": 98.7,
-  "velocity": 63.65,
+  "velocity": 63.72,
   "health": 58.35,
-  "global_percentile": 63.57,
+  "global_percentile": 61.86,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "A coding agent for open models like Kimi K3",
   "maturity": "Unknown",
-  "stars_7d": 71,
-  "stars_30d": 247,
-  "stars_90d": 247,
-  "star_growth_rate_7d": 10.142857142857142,
-  "star_growth_rate_30d": 8.821428571428571,
-  "star_growth_acceleration": 1.1497975708502024,
-  "forks_7d": 2,
+  "stars_7d": 59,
+  "stars_30d": 233,
+  "stars_90d": 233,
+  "star_growth_rate_7d": 8.428571428571429,
+  "star_growth_rate_30d": 8.321428571428571,
+  "star_growth_acceleration": 1.0128755364806867,
+  "forks_7d": 7,
   "forks_30d": 24,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 337,
+  "snapshot_count": 338,
   "authenticity": {
-    "organic_confidence": 80.1,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 79.5,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 95.1,
         "weight": 0.22,
-        "detail": "5,954 forks for 68,993 stars (8.6%)."
+        "detail": "5,955 forks for 68,984 stars (8.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.8,
+        "score": 82.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 22 stars (6 forks, 2.4x the daily average)."
+        "detail": "Largest 24h jump was 22 stars (6 forks, 2.5x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +77,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 28.5,
+        "score": 28.6,
         "weight": 0.12,
-        "detail": "24 open issues for 68,993 stars (0.0%)."
+        "detail": "25 open issues for 68,984 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +90,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 22 stars (6 forks, 2.4x the daily average).",
-      "Fork-to-star ratio: 5,954 forks for 68,993 stars (8.6%).",
+      "Burst pattern: Largest 24h jump was 22 stars (6 forks, 2.5x the daily average).",
+      "Fork-to-star ratio: 5,955 forks for 68,984 stars (8.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 24 open issues for 68,993 stars (0.0%)."
+      "Issue engagement: 25 open issues for 68,984 stars (0.0%)."
     ]
   }
 }

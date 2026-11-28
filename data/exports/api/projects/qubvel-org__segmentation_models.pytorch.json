@@ -4,7 +4,28 @@
   "description": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "segmentation",
+    "image-processing",
+    "pspnet",
+    "unet",
+    "unet-pytorch",
+    "pytorch",
+    "fpn",
+    "models",
+    "imagenet",
+    "semantic-segmentation",
+    "image-segmentation",
+    "segmentation-models",
+    "unetplusplus",
+    "deeplabv3",
+    "deeplab-v3-plus",
+    "pretrained-weights",
+    "computer-vision",
+    "segformer",
+    "transformers",
+    "dpt"
+  ],
   "stars": 11819,
   "forks": 1852,
   "open_issues": 72,
@@ -13,11 +34,11 @@
   "pushed_at": "2026-11-27T12:07:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/qubvel-org.png",
-  "radar_score": 71.76,
-  "impact": 92.56,
-  "velocity": 53.71,
-  "health": 63.75,
-  "global_percentile": 25.43,
+  "radar_score": 71.67,
+  "impact": 92.57,
+  "velocity": 53.72,
+  "health": 63.38,
+  "global_percentile": 24.43,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones.",
@@ -30,11 +51,11 @@
   "star_growth_acceleration": 0.6473214285714286,
   "forks_7d": -1,
   "forks_30d": 1,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 127,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 128,
   "authenticity": {
-    "organic_confidence": 78.0,
+    "organic_confidence": 77.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +69,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 57.1,
+        "score": 55.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 5 stars (0 forks, 4.6x the daily average)."
+        "detail": "Largest 24h jump was 5 stars (0 forks, 4.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,21 +90,21 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 63.0,
+        "score": 63.3,
         "weight": 0.12,
-        "detail": "71 open issues for 11,819 stars (0.6%)."
+        "detail": "72 open issues for 11,819 stars (0.6%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
       "Fork-to-star ratio: 1,852 forks for 11,819 stars (15.7%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []
   }

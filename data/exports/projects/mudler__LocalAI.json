@@ -4,13 +4,31 @@
   "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
-  "stars": 50600,
-  "forks": 4655,
-  "open_issues": 122,
+  "topics": [
+    "llama",
+    "ai",
+    "llm",
+    "stable-diffusion",
+    "api",
+    "tts",
+    "musicgen",
+    "audio-generation",
+    "image-generation",
+    "text-generation",
+    "rerank",
+    "distributed",
+    "libp2p",
+    "decentralized",
+    "object-detection",
+    "mcp",
+    "agents"
+  ],
+  "stars": 50601,
+  "forks": 4659,
+  "open_issues": 121,
   "watchers": 300,
   "created_at": "2023-03-18T22:58:02Z",
-  "pushed_at": "2026-11-28T20:45:27Z",
+  "pushed_at": "2026-11-28T23:32:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mudler.png",
   "radar_score": 78.23,
@@ -22,19 +40,19 @@
   "sub_category": "gpu management",
   "summary": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
   "maturity": "Unknown",
-  "stars_7d": 127,
-  "stars_30d": 418,
-  "stars_90d": 418,
-  "star_growth_rate_7d": 18.142857142857142,
-  "star_growth_rate_30d": 17.416666666666668,
-  "star_growth_acceleration": 1.0416951469583047,
-  "forks_7d": 30,
+  "stars_7d": 123,
+  "stars_30d": 407,
+  "stars_90d": 407,
+  "star_growth_rate_7d": 17.571428571428573,
+  "star_growth_rate_30d": 16.958333333333332,
+  "star_growth_acceleration": 1.0361530361530362,
+  "forks_7d": 31,
   "forks_30d": 84,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 377,
+  "snapshot_count": 378,
   "authenticity": {
-    "organic_confidence": 86.3,
+    "organic_confidence": 86.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +61,12 @@
         "label": "Fork-to-star ratio",
         "score": 97.1,
         "weight": 0.22,
-        "detail": "4,658 forks for 50,600 stars (9.2%)."
+        "detail": "4,659 forks for 50,601 stars (9.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.2,
+        "score": 90.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 36 stars (4 forks, 2.0x the daily average)."
       },
@@ -69,9 +87,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 47.1,
+        "score": 47.0,
         "weight": 0.12,
-        "detail": "122 open issues for 50,600 stars (0.2%)."
+        "detail": "121 open issues for 50,601 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +101,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 36 stars (4 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 4,658 forks for 50,600 stars (9.2%).",
+      "Fork-to-star ratio: 4,659 forks for 50,601 stars (9.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -4,37 +4,46 @@
   "description": "An Open-Source Asynchronous Coding Agent",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 11271,
+  "topics": [
+    "agent",
+    "ai",
+    "anthropic",
+    "claudecode",
+    "llm",
+    "openai",
+    "agents",
+    "llms"
+  ],
+  "stars": 11272,
   "forks": 1331,
   "open_issues": 0,
   "watchers": 45,
   "created_at": "2025-05-21T21:44:24Z",
-  "pushed_at": "2026-11-29T08:20:51Z",
+  "pushed_at": "2026-11-29T14:18:11Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/langchain-ai.png",
   "radar_score": 68.69,
   "impact": 90.97,
   "velocity": 50.62,
   "health": 58.35,
-  "global_percentile": 15.71,
+  "global_percentile": 15.14,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "An Open-Source Asynchronous Coding Agent",
   "maturity": "Unknown",
-  "stars_7d": 25,
-  "stars_30d": 107,
-  "stars_90d": 107,
-  "star_growth_rate_7d": 3.5714285714285716,
-  "star_growth_rate_30d": 4.115384615384615,
-  "star_growth_acceleration": 0.8678237650200268,
+  "stars_7d": 26,
+  "stars_30d": 109,
+  "stars_90d": 109,
+  "star_growth_rate_7d": 3.7142857142857144,
+  "star_growth_rate_30d": 4.1923076923076925,
+  "star_growth_acceleration": 0.8859764089121888,
   "forks_7d": 7,
   "forks_30d": 17,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 375,
+  "snapshot_count": 376,
   "authenticity": {
-    "organic_confidence": 81.0,
+    "organic_confidence": 85.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,35 +52,35 @@
         "label": "Fork-to-star ratio",
         "score": 99.6,
         "weight": 0.22,
-        "detail": "1,331 forks for 11,270 stars (11.8%)."
+        "detail": "1,331 forks for 11,272 stars (11.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 84.0,
+        "score": 84.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (0 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 95,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+26 stars vs +7 forks this week (expected ~3 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 95.6,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 0.89x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 25,
         "weight": 0.12,
-        "detail": "0 open issues for 11,270 stars (0.0%)."
+        "detail": "0 open issues for 11,272 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +92,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (0 forks, 2.4x the daily average).",
-      "Fork-to-star ratio: 1,331 forks for 11,270 stars (11.8%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Star/fork velocity alignment: +26 stars vs +7 forks this week (expected ~3 forks).",
+      "Growth acceleration: Weekly growth is 0.89x the monthly baseline."
     ],
     "red_flags": [
-      "Issue engagement: 0 open issues for 11,270 stars (0.0%)."
+      "Issue engagement: 0 open issues for 11,272 stars (0.0%)."
     ]
   }
 }

@@ -4,37 +4,54 @@
   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 27755,
-  "forks": 2887,
+  "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "ethical-hacking",
+    "hackerone",
+    "offensive-security",
+    "pentesting",
+    "red-team",
+    "security-tools",
+    "web-security"
+  ],
+  "stars": 28071,
+  "forks": 2918,
   "open_issues": 4,
   "watchers": 101,
   "created_at": "2026-05-05T11:22:32Z",
   "pushed_at": "2026-11-29T04:27:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/elementalsouls.png",
-  "radar_score": 75.12,
-  "impact": 95.38,
-  "velocity": 63.94,
+  "radar_score": 75.15,
+  "impact": 95.45,
+  "velocity": 63.95,
   "health": 58.35,
   "global_percentile": 52.29,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "maturity": "Unknown",
-  "stars_7d": 12431,
-  "stars_30d": 22205,
-  "stars_90d": 23251,
-  "star_growth_rate_7d": 1775.857142857143,
-  "star_growth_rate_30d": 822.4074074074074,
-  "star_growth_acceleration": 2.159339917007109,
-  "forks_7d": 1100,
-  "forks_30d": 2040,
+  "stars_7d": 12287,
+  "stars_30d": 22705,
+  "stars_90d": 23751,
+  "star_growth_rate_7d": 1755.2857142857142,
+  "star_growth_rate_30d": 840.925925925926,
+  "star_growth_acceleration": 2.0873250070783653,
+  "forks_7d": 1104,
+  "forks_30d": 2100,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 59,
+  "snapshot_count": 60,
   "authenticity": {
-    "organic_confidence": 82.5,
+    "organic_confidence": 82.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +60,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "2,858 forks for 27,571 stars (10.4%)."
+        "detail": "2,918 forks for 28,071 stars (10.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 87.4,
+        "score": 87.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 1,763 stars (120 forks, 2.2x the daily average)."
       },
@@ -69,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 26.5,
+        "score": 26.4,
         "weight": 0.12,
-        "detail": "4 open issues for 27,571 stars (0.0%)."
+        "detail": "4 open issues for 28,071 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +100,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 1,763 stars (120 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 2,858 forks for 27,571 stars (10.4%).",
+      "Fork-to-star ratio: 2,918 forks for 28,071 stars (10.4%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 4 open issues for 27,571 stars (0.0%)."
+      "Issue engagement: 4 open issues for 28,071 stars (0.0%)."
     ]
   }
 }

@@ -4,8 +4,28 @@
   "description": "\ud83c\udfad 277 \u4e2a\u5373\u63d2\u5373\u7528\u7684 AI \u4e13\u5bb6\u89d2\u8272 \u2014 \u652f\u6301 Claude Code/Cursor/Copilot \u7b49 20 \u79cd\u5de5\u5177\uff0c\u8986\u76d6\u5de5\u7a0b/\u8bbe\u8ba1/\u8425\u9500/\u91d1\u878d\u7b49 20 \u4e2a\u90e8\u95e8\u3002\u542b 64 \u4e2a\u4e2d\u56fd\u5e02\u573a\u539f\u521b\u667a\u80fd\u4f53\uff08\u5c0f\u7ea2\u4e66/\u6296\u97f3/\u5fae\u4fe1/\u98de\u4e66/\u9489\u9489/Qt \u4e0a\u4f4d\u673a/\u673a\u68b0\u8bbe\u8ba1\uff09\u3002\u642d\u914d\u7f16\u6392\u5668 agency-orchestrator\uff0c\u4e00\u53e5\u8bdd\u5373\u53ef\u8ba9\u591a\u4f4d\u4e13\u5bb6\u6309 DAG \u81ea\u52a8\u534f\u4f5c\u3002",
   "language": "Shell",
   "license": "MIT",
-  "topics": [],
-  "stars": 22388,
+  "topics": [
+    "ai-agents",
+    "chinese",
+    "claude",
+    "llm",
+    "prompt-engineering",
+    "copilot-agent",
+    "cursor-rules",
+    "qwen",
+    "system-prompt",
+    "claude-code",
+    "agent-definitions",
+    "ai-roles",
+    "deepseek",
+    "multi-agent",
+    "no-code",
+    "workflow",
+    "agency-orchestrator",
+    "hermes-agent",
+    "workbuddy"
+  ],
+  "stars": 22391,
   "forks": 3581,
   "open_issues": 1,
   "watchers": 123,
@@ -13,28 +33,28 @@
   "pushed_at": "2026-11-29T09:09:15Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jnMetaCode.png",
-  "radar_score": 73.78,
-  "impact": 95.46,
-  "velocity": 60.81,
-  "health": 57.25,
-  "global_percentile": 39.57,
+  "radar_score": 74.59,
+  "impact": 95.47,
+  "velocity": 62.32,
+  "health": 58.35,
+  "global_percentile": 47.0,
   "category": "AI Coding Tools",
   "sub_category": "code completion",
   "summary": "\ud83c\udfad 277 \u4e2a\u5373\u63d2\u5373\u7528\u7684 AI \u4e13\u5bb6\u89d2\u8272 \u2014 \u652f\u6301 Claude Code/Cursor/Copilot \u7b49 20 \u79cd\u5de5\u5177\uff0c\u8986\u76d6\u5de5\u7a0b/\u8bbe\u8ba1/\u8425\u9500/\u91d1\u878d\u7b49 20 \u4e2a\u90e8\u95e8\u3002\u542b 64 \u4e2a\u4e2d\u56fd\u5e02\u573a\u539f\u521b\u667a\u80fd\u4f53\uff08\u5c0f\u7ea2\u4e66/\u6296\u97f3/\u5fae\u4fe1/\u98de\u4e66/\u9489\u9489/Qt \u4e0a\u4f4d\u673a/\u673a\u68b0\u8bbe\u8ba1\uff09\u3002\u642d\u914d\u7f16\u6392\u5668 agency-orchestrator\uff0c\u4e00\u53e5\u8bdd\u5373\u53ef\u8ba9\u591a\u4f4d\u4e13\u5bb6\u6309 DAG \u81ea\u52a8\u534f\u4f5c\u3002",
   "maturity": "Unknown",
-  "stars_7d": 153,
-  "stars_30d": 662,
-  "stars_90d": 662,
-  "star_growth_rate_7d": 21.857142857142858,
-  "star_growth_rate_30d": 22.82758620689655,
-  "star_growth_acceleration": 0.9574881312041433,
-  "forks_7d": 18,
-  "forks_30d": 93,
-  "days_since_last_push": 3,
-  "freshness_score": 0.9704455335485082,
-  "snapshot_count": 310,
+  "stars_7d": 155,
+  "stars_30d": 666,
+  "stars_90d": 666,
+  "star_growth_rate_7d": 22.142857142857142,
+  "star_growth_rate_30d": 22.96551724137931,
+  "star_growth_acceleration": 0.9641784641784642,
+  "forks_7d": 19,
+  "forks_30d": 94,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 311,
   "authenticity": {
-    "organic_confidence": 83.1,
+    "organic_confidence": 83.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +63,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.8,
         "weight": 0.22,
-        "detail": "3,580 forks for 22,385 stars (16.0%)."
+        "detail": "3,581 forks for 22,391 stars (16.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.4,
+        "score": 91.2,
         "weight": 0.24,
         "detail": "Largest 24h jump was 42 stars (3 forks, 1.9x the daily average)."
       },
@@ -71,23 +91,23 @@
         "label": "Issue engagement",
         "score": 25.4,
         "weight": 0.12,
-        "detail": "1 open issues for 22,385 stars (0.0%)."
+        "detail": "1 open issues for 22,391 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 97.9,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 3 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 42 stars (3 forks, 1.9x the daily average).",
-      "Maintenance cadence: Last push 3 days ago.",
-      "Fork-to-star ratio: 3,580 forks for 22,385 stars (16.0%)."
+      "Fork-to-star ratio: 3,581 forks for 22,391 stars (16.0%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 1 open issues for 22,385 stars (0.0%)."
+      "Issue engagement: 1 open issues for 22,391 stars (0.0%)."
     ]
   }
 }

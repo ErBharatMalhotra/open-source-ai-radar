@@ -4,7 +4,13 @@
   "description": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agent",
+    "ai",
+    "gpt",
+    "o3-mini",
+    "research"
+  ],
   "stars": 19946,
   "forks": 2009,
   "open_issues": 71,
@@ -16,25 +22,25 @@
   "radar_score": 65.75,
   "impact": 94.44,
   "velocity": 51.69,
-  "health": 39.54,
-  "global_percentile": 6.57,
+  "health": 39.53,
+  "global_percentile": 5.86,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction ",
   "maturity": "Unknown",
-  "stars_7d": 36,
-  "stars_30d": 96,
-  "stars_90d": 155,
-  "star_growth_rate_7d": 5.142857142857143,
-  "star_growth_rate_30d": 3.2,
-  "star_growth_acceleration": 1.6071428571428572,
-  "forks_7d": -4,
-  "forks_30d": -4,
-  "days_since_last_push": 230,
-  "freshness_score": 0.1002588437228037,
-  "snapshot_count": 217,
+  "stars_7d": 27,
+  "stars_30d": 91,
+  "stars_90d": 156,
+  "star_growth_rate_7d": 5.4,
+  "star_growth_rate_30d": 3.033333333333333,
+  "star_growth_acceleration": 1.7802197802197803,
+  "forks_7d": 0,
+  "forks_30d": -2,
+  "days_since_last_push": 231,
+  "freshness_score": 0.09926125155964566,
+  "snapshot_count": 218,
   "authenticity": {
-    "organic_confidence": 73.6,
+    "organic_confidence": 73.7,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +49,12 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "2,007 forks for 19,946 stars (10.1%)."
+        "detail": "2,009 forks for 19,946 stars (10.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.0,
+        "score": 74.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 9 stars (0 forks, 3.1x the daily average)."
       },
@@ -82,7 +88,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,007 forks for 19,946 stars (10.1%)."
+      "Fork-to-star ratio: 2,009 forks for 19,946 stars (10.1%)."
     ],
     "red_flags": [
       "Maintenance cadence: Last push 231 days ago."

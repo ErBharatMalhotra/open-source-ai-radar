@@ -4,8 +4,11 @@
   "description": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 19406,
+  "topics": [
+    "agent-skills",
+    "self-evolving-agents"
+  ],
+  "stars": 19407,
   "forks": 1851,
   "open_issues": 43,
   "watchers": 64,
@@ -13,44 +16,44 @@
   "pushed_at": "2026-11-28T09:40:50Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/microsoft.png",
-  "radar_score": 77.17,
-  "impact": 93.56,
-  "velocity": 68.28,
+  "radar_score": 77.18,
+  "impact": 93.57,
+  "velocity": 68.32,
   "health": 63.38,
-  "global_percentile": 72.29,
+  "global_percentile": 71.86,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.",
   "maturity": "Unknown",
-  "stars_7d": 209,
-  "stars_30d": 625,
-  "stars_90d": 672,
-  "star_growth_rate_7d": 29.857142857142858,
-  "star_growth_rate_30d": 20.833333333333332,
-  "star_growth_acceleration": 1.4331428571428573,
-  "forks_7d": 17,
-  "forks_30d": 76,
+  "stars_7d": 114,
+  "stars_30d": 636,
+  "stars_90d": 687,
+  "star_growth_rate_7d": 38.0,
+  "star_growth_rate_30d": 21.2,
+  "star_growth_acceleration": 1.7924528301886793,
+  "forks_7d": 11,
+  "forks_30d": 77,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 336,
+  "snapshot_count": 337,
   "authenticity": {
-    "organic_confidence": 81.2,
+    "organic_confidence": 81.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 98.4,
+        "score": 98.3,
         "weight": 0.22,
-        "detail": "1,850 forks for 19,388 stars (9.5%)."
+        "detail": "1,851 forks for 19,407 stars (9.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 75.6,
+        "score": 76.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 60 stars (6 forks, 3.0x the daily average)."
+        "detail": "Largest 24h jump was 61 stars (5 forks, 2.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +72,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 45.6,
+        "score": 46.1,
         "weight": 0.12,
-        "detail": "41 open issues for 19,388 stars (0.2%)."
+        "detail": "43 open issues for 19,407 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +85,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 60 stars (6 forks, 3.0x the daily average).",
-      "Fork-to-star ratio: 1,850 forks for 19,388 stars (9.5%).",
+      "Burst pattern: Largest 24h jump was 61 stars (5 forks, 2.9x the daily average).",
+      "Fork-to-star ratio: 1,851 forks for 19,407 stars (9.5%).",
       "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []

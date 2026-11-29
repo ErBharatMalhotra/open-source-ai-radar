@@ -4,7 +4,17 @@
   "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "large-language-models",
+    "nlp",
+    "knowledge-curation",
+    "naacl",
+    "report-generation",
+    "retrieval-augmented-generation",
+    "emnlp2024",
+    "agentic-rag",
+    "deep-research"
+  ],
   "stars": 31976,
   "forks": 3027,
   "open_issues": 67,
@@ -14,27 +24,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/stanford-oval.png",
   "radar_score": 66.33,
-  "impact": 96.56,
+  "impact": 96.57,
   "velocity": 51.44,
   "health": 38.79,
-  "global_percentile": 7.57,
+  "global_percentile": 7.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
   "maturity": "Unknown",
-  "stars_7d": 40,
-  "stars_30d": 236,
-  "stars_90d": 277,
-  "star_growth_rate_7d": 8.0,
-  "star_growth_rate_30d": 7.866666666666666,
-  "star_growth_acceleration": 1.0169491525423728,
+  "stars_7d": 39,
+  "stars_30d": 228,
+  "stars_90d": 271,
+  "star_growth_rate_7d": 6.5,
+  "star_growth_rate_30d": 7.6,
+  "star_growth_acceleration": 0.8552631578947368,
   "forks_7d": 7,
-  "forks_30d": 31,
-  "days_since_last_push": 424,
-  "freshness_score": 0.01440759184311235,
-  "snapshot_count": 276,
+  "forks_30d": 30,
+  "days_since_last_push": 425,
+  "freshness_score": 0.014264233908999256,
+  "snapshot_count": 277,
   "authenticity": {
-    "organic_confidence": 70.9,
+    "organic_confidence": 70.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +53,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.1,
         "weight": 0.22,
-        "detail": "3,027 forks for 31,977 stars (9.5%)."
+        "detail": "3,027 forks for 31,976 stars (9.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.9,
+        "score": 77.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 21 stars (2 forks, 2.8x the daily average)."
       },
@@ -71,22 +81,22 @@
         "label": "Issue engagement",
         "score": 45.5,
         "weight": 0.12,
-        "detail": "67 open issues for 31,977 stars (0.2%)."
+        "detail": "67 open issues for 31,976 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 424 days ago."
+        "detail": "Last push 425 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 21 stars (2 forks, 2.8x the daily average).",
-      "Fork-to-star ratio: 3,027 forks for 31,977 stars (9.5%)."
+      "Fork-to-star ratio: 3,027 forks for 31,976 stars (9.5%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 424 days ago."
+      "Maintenance cadence: Last push 425 days ago."
     ]
   }
 }

@@ -18,9 +18,9 @@
   "velocity": 38.23,
   "health": 62.83,
   "global_percentile": 37.3,
-  "category": "Uncategorized",
+  "category": "Local AI",
   "sub_category": "",
-  "summary": "Fused TBQ4 Flash Attention + MTP + Shared Tensors + Qwen35 SWA Hybrid for llama.cpp \u2014 82+ tok/s, lossless 4.25 bpv KV cache, SWA-bounded deep-context decode (w/ long-range recall) on RTX 4090",
+  "summary": "Qwen4-Exp (Qwen3.8-Flash-Next) SWA + MTP + PLE-on-iswa \u2014 bounded deep-context decode w/ long-range recall, TBQ4 4.25 bpv KV, DSpark + RotorQuant. Main (master) = Qwen4-Exp build; the Qwen35 SWA hybrid lives on the qwen35 branch. RTX 4090.",
   "maturity": "Unknown",
   "snapshot_count": 0
 }

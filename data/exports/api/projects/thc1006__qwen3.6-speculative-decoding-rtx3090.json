@@ -18,9 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Evaluation & Benchmarks",
-  "sub_category": "benchmark",
-  "summary": "Controlled benchmark of llama.cpp speculative decoding on Qwen3.6-35B-A3B, one RTX 3090, commit 3737e4137. Repeated arm-runs, matched baselines, a Williams-square schedule, published raw logs. DFlash n2 and MTP n2 beat the baseline single-stream; an external 0.8B draft is far below it. The earlier n",
+  "category": "Local AI",
+  "sub_category": "",
+  "summary": "llama.cpp speculative decoding measured on one RTX 3090, Qwen3.6-35B-A3B UD-Q4_K_XL, commit 3737e4137. Published figures are re-derived from the committed data by a checker that fails on drift, a coverage probe reports how many of them it actually covers, and ERRATA.md lists this study's own retract",
   "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -20,7 +20,7 @@
   "global_percentile": 0,
   "category": "Multimodal AI",
   "sub_category": "omni-modal",
-  "summary": "llama.cpp optimized for NVIDIA Tesla V100 (Volta, SM70): 2\u20136 GPU tensor parallelism, Qwen3.8-27B Q8_0/Q4 with DFlash2 speculative decoding, up to 512K context, multimodal (image/PDF/video) and concurrent serving.",
+  "summary": "llama.cpp optimized for NVIDIA Tesla V100 (SM70). Qwen3.8-Flash-Next (MoE) with MTP on 1/2/3/6x V100-16GB at 262K context (6 GPUs: prefill 3402 tok/s at 200K; 2 GPUs on one socket: 2152 tok/s). Qwen3.8-27B with DFlash2 on 1-6 GPUs, up to 512K context. Multimodal, thinking, concurrent serving, built-",
   "maturity": "Unknown",
   "snapshot_count": 0
 }

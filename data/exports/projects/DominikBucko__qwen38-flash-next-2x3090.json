@@ -18,9 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Uncategorized",
+  "category": "Local AI",
   "sub_category": "",
-  "summary": "Qwen3.8-Flash-Next on 2\u00d7 RTX 3090 + 128 GB RAM. Experimental peaks: 1,860 tok/s prefill at 260K input; 89.1 tok/s decode at 128K input. Full 256K context.",
+  "summary": "Qwen3.8-Flash-Next on 2\u00d7 RTX 3090: with 128 GB RAM up to 4,191 tok/s prefill \u00b7 111.5 tok/s decode (131K prompt), full 256K window at 2,865 tok/s; with 64 GB RAM 3,410 tok/s prefill \u00b7 84 tok/s decode. New: opt-in uncensored mode (runtime abliteration, no new weights).",
   "maturity": "Unknown",
   "snapshot_count": 0,
   "authenticity": {

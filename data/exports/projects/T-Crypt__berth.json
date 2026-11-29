@@ -20,7 +20,7 @@
   "global_percentile": 0,
   "category": "AI Infrastructure",
   "sub_category": "gpu management",
-  "summary": "Decides who gets your GPU. Chat, image and voice engines lease the card in turn instead of grabbing it, so two of them never load at once and crash each other. One Go binary, nothing else to install.",
+  "summary": "Berth is a lightweight GPU resource manager written in Go. It controls which applications get access to your GPU, when they get it, and how that access is handed off.",
   "maturity": "Unknown",
   "snapshot_count": 0,
   "authenticity": {

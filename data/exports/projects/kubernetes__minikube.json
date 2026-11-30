@@ -4,37 +4,44 @@
   "description": "Run Kubernetes locally",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 32284,
+  "topics": [
+    "minikube",
+    "kubernetes",
+    "cluster",
+    "containers",
+    "go",
+    "cncf"
+  ],
+  "stars": 32283,
   "forks": 5410,
   "open_issues": 500,
   "watchers": 468,
   "created_at": "2016-04-15T22:38:35Z",
-  "pushed_at": "2026-11-29T20:38:53Z",
+  "pushed_at": "2026-11-30T18:04:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kubernetes.png",
   "radar_score": 75.96,
   "impact": 97.6,
   "velocity": 59.94,
   "health": 63.75,
-  "global_percentile": 59.43,
+  "global_percentile": 58.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run Kubernetes locally",
   "maturity": "Unknown",
-  "stars_7d": 16,
-  "stars_30d": 66,
-  "stars_90d": 77,
-  "star_growth_rate_7d": 2.6666666666666665,
-  "star_growth_rate_30d": 2.2,
-  "star_growth_acceleration": 1.212121212121212,
-  "forks_7d": 8,
-  "forks_30d": 35,
+  "stars_7d": 18,
+  "stars_30d": 65,
+  "stars_90d": 78,
+  "star_growth_rate_7d": 2.5714285714285716,
+  "star_growth_rate_30d": 2.1666666666666665,
+  "star_growth_acceleration": 1.186813186813187,
+  "forks_7d": 10,
+  "forks_30d": 38,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 272,
+  "snapshot_count": 273,
   "authenticity": {
-    "organic_confidence": 84.2,
+    "organic_confidence": 84.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +50,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "5,408 forks for 32,281 stars (16.8%)."
+        "detail": "5,410 forks for 32,283 stars (16.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 65.0,
+        "score": 66.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 3.9x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (0 forks, 3.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +78,7 @@
         "label": "Issue engagement",
         "score": 83.2,
         "weight": 0.12,
-        "detail": "500 open issues for 32,281 stars (1.5%)."
+        "detail": "500 open issues for 32,283 stars (1.5%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 500 open issues for 32,281 stars (1.5%).",
-      "Fork-to-star ratio: 5,408 forks for 32,281 stars (16.8%).",
+      "Issue engagement: 500 open issues for 32,283 stars (1.5%).",
+      "Fork-to-star ratio: 5,410 forks for 32,283 stars (16.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

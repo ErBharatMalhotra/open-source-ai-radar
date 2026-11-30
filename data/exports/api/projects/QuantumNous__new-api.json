@@ -4,35 +4,47 @@
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "language": "Go",
   "license": "AGPL-3.0",
-  "topics": [],
-  "stars": 52770,
-  "forks": 12921,
-  "open_issues": 803,
+  "topics": [
+    "claude",
+    "gemini",
+    "openai",
+    "rerank",
+    "ai-gateway",
+    "deepseek",
+    "newapi",
+    "api-management",
+    "llm-gateway",
+    "model-routing",
+    "self-hosted"
+  ],
+  "stars": 52789,
+  "forks": 12927,
+  "open_issues": 804,
   "watchers": 166,
   "created_at": "2023-11-10T19:33:36Z",
   "pushed_at": "2026-11-27T17:33:10Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/QuantumNous.png",
-  "radar_score": 79.45,
+  "radar_score": 79.36,
   "impact": 98.11,
   "velocity": 69.87,
-  "health": 63.01,
-  "global_percentile": 93.29,
+  "health": 62.65,
+  "global_percentile": 92.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "maturity": "Unknown",
-  "stars_7d": 392,
-  "stars_30d": 1481,
-  "stars_90d": 1481,
-  "star_growth_rate_7d": 56.0,
-  "star_growth_rate_30d": 56.96153846153846,
-  "star_growth_acceleration": 0.9831195138419987,
-  "forks_7d": 134,
-  "forks_30d": 484,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 361,
+  "stars_7d": 442,
+  "stars_30d": 1536,
+  "stars_90d": 1536,
+  "star_growth_rate_7d": 63.142857142857146,
+  "star_growth_rate_30d": 56.888888888888886,
+  "star_growth_acceleration": 1.1099330357142858,
+  "forks_7d": 130,
+  "forks_30d": 491,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 362,
   "why_trending": "Strong momentum with 392 new stars this week. Above-average growth velocity. High developer adoption with 132 new forks this week. Active in the Local AI category.",
   "authenticity": {
     "organic_confidence": 94.2,
@@ -44,14 +56,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.1,
         "weight": 0.22,
-        "detail": "12,913 forks for 52,714 stars (24.5%)."
+        "detail": "12,927 forks for 52,789 stars (24.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.3,
+        "score": 95.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 81 stars (25 forks, 1.5x the daily average)."
+        "detail": "Largest 24h jump was 81 stars (25 forks, 1.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -72,20 +84,20 @@
         "label": "Issue engagement",
         "score": 82.8,
         "weight": 0.12,
-        "detail": "801 open issues for 52,714 stars (1.5%)."
+        "detail": "804 open issues for 52,789 stars (1.5%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 801 open issues for 52,714 stars (1.5%).",
-      "Burst pattern: Largest 24h jump was 81 stars (25 forks, 1.5x the daily average).",
-      "Fork-to-star ratio: 12,913 forks for 52,714 stars (24.5%)."
+      "Issue engagement: 804 open issues for 52,789 stars (1.5%).",
+      "Burst pattern: Largest 24h jump was 81 stars (25 forks, 1.4x the daily average).",
+      "Fork-to-star ratio: 12,927 forks for 52,789 stars (24.5%)."
     ],
     "red_flags": []
   }

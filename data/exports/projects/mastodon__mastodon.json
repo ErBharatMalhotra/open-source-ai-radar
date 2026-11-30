@@ -4,35 +4,45 @@
   "description": "Your self-hosted, globally interconnected microblogging community",
   "language": "Ruby",
   "license": "AGPL-3.0",
-  "topics": [],
-  "stars": 50599,
+  "topics": [
+    "mastodon",
+    "docker",
+    "microblog",
+    "activity-stream",
+    "webfinger",
+    "social-network",
+    "activitypub",
+    "fediverse",
+    "social-web"
+  ],
+  "stars": 50609,
   "forks": 7549,
-  "open_issues": 4405,
+  "open_issues": 4400,
   "watchers": 735,
   "created_at": "2016-02-22T15:01:25Z",
-  "pushed_at": "2026-11-30T11:17:16Z",
+  "pushed_at": "2026-11-30T20:28:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mastodon.png",
   "radar_score": 76.51,
-  "impact": 98.64,
+  "impact": 98.65,
   "velocity": 62.9,
   "health": 60.15,
-  "global_percentile": 70.71,
+  "global_percentile": 63.43,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Your self-hosted, globally interconnected microblogging community",
   "maturity": "Unknown",
-  "stars_7d": -50,
-  "stars_30d": 131,
-  "stars_90d": 131,
-  "star_growth_rate_7d": -7.142857142857143,
-  "star_growth_rate_30d": 4.851851851851852,
-  "star_growth_acceleration": -1.4721919302071973,
-  "forks_7d": -24,
-  "forks_30d": 14,
+  "stars_7d": -87,
+  "stars_30d": 140,
+  "stars_90d": 140,
+  "star_growth_rate_7d": -12.428571428571429,
+  "star_growth_rate_30d": 5.185185185185185,
+  "star_growth_acceleration": -2.396938775510204,
+  "forks_7d": -23,
+  "forks_30d": 12,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 324,
+  "snapshot_count": 325,
   "authenticity": {
     "organic_confidence": 68.6,
     "verdict": "likely_organic",
@@ -43,14 +53,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.0,
         "weight": 0.22,
-        "detail": "7,550 forks for 50,597 stars (14.9%)."
+        "detail": "7,549 forks for 50,609 stars (14.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
         "score": 12,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 197 stars (91 forks, 44.2x the daily average)."
+        "detail": "Largest 24h jump was 197 stars (91 forks, 37.5x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +81,7 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "4,410 open issues for 50,597 stars (8.7%)."
+        "detail": "4,400 open issues for 50,609 stars (8.7%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +92,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 7,550 forks for 50,597 stars (14.9%).",
-      "Issue engagement: 4,410 open issues for 50,597 stars (8.7%).",
+      "Fork-to-star ratio: 7,549 forks for 50,609 stars (14.9%).",
+      "Issue engagement: 4,400 open issues for 50,609 stars (8.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 197 stars (91 forks, 44.2x the daily average)."
+      "Burst pattern: Largest 24h jump was 197 stars (91 forks, 37.5x the daily average)."
     ]
   }
 }

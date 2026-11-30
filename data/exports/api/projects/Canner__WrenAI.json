@@ -4,37 +4,58 @@
   "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "bigquery",
+    "duckdb",
+    "llm",
+    "postgresql",
+    "rag",
+    "text-to-sql",
+    "sql",
+    "text2sql",
+    "charts",
+    "context-engineering",
+    "genbi",
+    "ai-agents",
+    "business-intelligence",
+    "clickhouse",
+    "dashboard",
+    "databricks",
+    "generative-ai",
+    "mcp",
+    "semantic-layer",
+    "snowflake"
+  ],
   "stars": 18437,
-  "forks": 2133,
+  "forks": 2132,
   "open_issues": 163,
   "watchers": 101,
   "created_at": "2024-03-13T06:18:20Z",
   "pushed_at": "2026-11-30T07:47:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Canner.png",
-  "radar_score": 74.58,
-  "impact": 94.22,
-  "velocity": 62.56,
-  "health": 60.01,
-  "global_percentile": 46.0,
+  "radar_score": 75.3,
+  "impact": 94.23,
+  "velocity": 64.05,
+  "health": 60.75,
+  "global_percentile": 52.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
   "maturity": "Unknown",
-  "stars_7d": 70,
-  "stars_30d": 409,
-  "stars_90d": 425,
-  "star_growth_rate_7d": 10.0,
-  "star_growth_rate_30d": 13.633333333333333,
-  "star_growth_acceleration": 0.7334963325183375,
-  "forks_7d": 12,
-  "forks_30d": 58,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 311,
+  "stars_7d": 77,
+  "stars_30d": 414,
+  "stars_90d": 430,
+  "star_growth_rate_7d": 11.0,
+  "star_growth_rate_30d": 13.8,
+  "star_growth_acceleration": 0.7971014492753623,
+  "forks_7d": 13,
+  "forks_30d": 59,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 312,
   "authenticity": {
-    "organic_confidence": 78.8,
+    "organic_confidence": 79.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "2,131 forks for 18,428 stars (11.6%)."
+        "detail": "2,132 forks for 18,437 stars (11.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 55.0,
+        "score": 56.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 65 stars (6 forks, 4.7x the daily average)."
+        "detail": "Largest 24h jump was 65 stars (6 forks, 4.6x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,21 +90,21 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 71.7,
+        "score": 71.5,
         "weight": 0.12,
-        "detail": "164 open issues for 18,428 stars (0.9%)."
+        "detail": "163 open issues for 18,437 stars (0.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,131 forks for 18,428 stars (11.6%)."
+      "Fork-to-star ratio: 2,132 forks for 18,437 stars (11.6%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

@@ -60,7 +60,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.9,
+        "score": 75.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 88 stars (9 forks, 3.0x the daily average)."
       },
@@ -88,13 +88,14 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.9,
+        "score": 85.4,
         "weight": 0.1,
-        "detail": "Last push 28 days ago."
+        "detail": "Last push 29 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 28 days ago.",
+      "Burst pattern: Largest 24h jump was 88 stars (9 forks, 3.0x the daily average).",
+      "Maintenance cadence: Last push 29 days ago.",
       "Fork-to-star ratio: 1,599 forks for 13,793 stars (11.6%)."
     ],
     "red_flags": []

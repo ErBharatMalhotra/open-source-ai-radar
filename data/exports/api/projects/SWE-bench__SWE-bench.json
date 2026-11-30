@@ -4,8 +4,12 @@
   "description": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 6265,
+  "topics": [
+    "benchmark",
+    "language-model",
+    "software-engineering"
+  ],
+  "stars": 6266,
   "forks": 1073,
   "open_issues": 39,
   "watchers": 37,
@@ -13,28 +17,28 @@
   "pushed_at": "2026-09-18T05:08:56Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/SWE-bench.png",
-  "radar_score": 62.4,
-  "impact": 87.9,
-  "velocity": 43.71,
-  "health": 47.76,
-  "global_percentile": 8.86,
+  "radar_score": 62.3,
+  "impact": 87.99,
+  "velocity": 43.79,
+  "health": 47.11,
+  "global_percentile": 7.14,
   "category": "Evaluation & Benchmarks",
   "sub_category": "",
   "summary": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
   "maturity": "Unknown",
-  "stars_7d": 23,
-  "stars_30d": 163,
-  "stars_90d": 520,
-  "star_growth_rate_7d": 4.6,
-  "star_growth_rate_30d": 5.433333333333334,
-  "star_growth_acceleration": 0.8466257668711655,
-  "forks_7d": 3,
-  "forks_30d": 38,
-  "days_since_last_push": 68,
-  "freshness_score": 0.5066169923655895,
-  "snapshot_count": 56,
+  "stars_7d": 33,
+  "stars_30d": 137,
+  "stars_90d": 485,
+  "star_growth_rate_7d": 4.714285714285714,
+  "star_growth_rate_30d": 4.892857142857143,
+  "star_growth_acceleration": 0.9635036496350364,
+  "forks_7d": 9,
+  "forks_30d": 34,
+  "days_since_last_push": 73,
+  "freshness_score": 0.48190899009020244,
+  "snapshot_count": 57,
   "authenticity": {
-    "organic_confidence": 89.4,
+    "organic_confidence": 91.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +47,7 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "1,073 forks for 6,265 stars (17.1%)."
+        "detail": "1,073 forks for 6,266 stars (17.1%)."
       },
       {
         "key": "burst",
@@ -55,35 +59,36 @@
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 97.0,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+33 stars vs +9 forks this week (expected ~6 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 95.2,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 0.96x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 63.7,
         "weight": 0.12,
-        "detail": "39 open issues for 6,265 stars (0.6%)."
+        "detail": "39 open issues for 6,266 stars (0.6%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 74.5,
+        "score": 74.2,
         "weight": 0.1,
-        "detail": "Last push 72 days ago."
+        "detail": "Last push 73 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,073 forks for 6,265 stars (17.1%).",
-      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 0.6x the daily average)."
+      "Growth acceleration: Weekly growth is 0.96x the monthly baseline.",
+      "Star/fork velocity alignment: +33 stars vs +9 forks this week (expected ~6 forks).",
+      "Fork-to-star ratio: 1,073 forks for 6,266 stars (17.1%)."
     ],
     "red_flags": []
   }

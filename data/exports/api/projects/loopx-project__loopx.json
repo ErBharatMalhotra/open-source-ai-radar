@@ -4,53 +4,68 @@
   "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes\u2014from local SQLite to team scale.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 6780,
-  "forks": 642,
+  "topics": [
+    "agent-control-plane",
+    "ai-agents",
+    "codex",
+    "agent-harness",
+    "long-horizon-agents",
+    "claude-code",
+    "local-first",
+    "multi-agent",
+    "agentic-software",
+    "rsi",
+    "auto-research",
+    "always-on-agents",
+    "autonomous-agents",
+    "context-engineering"
+  ],
+  "stars": 6782,
+  "forks": 644,
   "open_issues": 135,
   "watchers": 26,
   "created_at": "2026-05-31T14:58:56Z",
-  "pushed_at": "2026-11-29T21:18:52Z",
+  "pushed_at": "2026-11-30T06:49:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/loopx-project.png",
-  "radar_score": 74.87,
-  "impact": 86.48,
-  "velocity": 69.56,
+  "radar_score": 74.91,
+  "impact": 86.55,
+  "velocity": 69.57,
   "health": 63.75,
-  "global_percentile": 65.29,
+  "global_percentile": 60.0,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes\u2014from local SQLite to team scale.",
   "maturity": "Unknown",
-  "stars_7d": 42,
-  "stars_30d": 341,
-  "stars_90d": 862,
-  "star_growth_rate_7d": 7.0,
-  "star_growth_rate_30d": 11.366666666666667,
-  "star_growth_acceleration": 0.6158357771260997,
-  "forks_7d": 4,
-  "forks_30d": 28,
+  "stars_7d": 40,
+  "stars_30d": 265,
+  "stars_90d": 881,
+  "star_growth_rate_7d": 5.714285714285714,
+  "star_growth_rate_30d": 9.464285714285714,
+  "star_growth_acceleration": 0.6037735849056605,
+  "forks_7d": 6,
+  "forks_30d": 26,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 65,
+  "snapshot_count": 66,
   "authenticity": {
-    "organic_confidence": 77.5,
+    "organic_confidence": 76.1,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 98.1,
+        "score": 98.2,
         "weight": 0.22,
-        "detail": "642 forks for 6,780 stars (9.5%)."
+        "detail": "644 forks for 6,782 stars (9.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 43.0,
+        "score": 38.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 64 stars (12 forks, 6.4x the daily average)."
+        "detail": "Largest 24h jump was 64 stars (12 forks, 7.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +86,7 @@
         "label": "Issue engagement",
         "score": 89.9,
         "weight": 0.12,
-        "detail": "135 open issues for 6,780 stars (2.0%)."
+        "detail": "135 open issues for 6,782 stars (2.0%)."
       },
       {
         "key": "maintenance",
@@ -82,10 +97,12 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 135 open issues for 6,780 stars (2.0%).",
-      "Fork-to-star ratio: 642 forks for 6,780 stars (9.5%).",
+      "Issue engagement: 135 open issues for 6,782 stars (2.0%).",
+      "Fork-to-star ratio: 644 forks for 6,782 stars (9.5%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Burst pattern: Largest 24h jump was 64 stars (12 forks, 7.0x the daily average)."
+    ]
   }
 }

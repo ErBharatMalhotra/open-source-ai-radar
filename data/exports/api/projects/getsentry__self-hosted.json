@@ -4,8 +4,17 @@
   "description": "Sentry, feature-complete and packaged up for low-volume deployments and proofs-of-concept",
   "language": "Shell",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 9660,
+  "topics": [
+    "sentry",
+    "docker",
+    "docker-compose",
+    "on-premise",
+    "self-hosted",
+    "hacktoberfest",
+    "tag-production",
+    "fair-source"
+  ],
+  "stars": 9661,
   "forks": 1958,
   "open_issues": 125,
   "watchers": 99,
@@ -13,28 +22,28 @@
   "pushed_at": "2026-11-27T01:04:32Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/getsentry.png",
-  "radar_score": 69.79,
-  "impact": 92.19,
+  "radar_score": 69.7,
+  "impact": 92.2,
   "velocity": 51.16,
-  "health": 60.01,
-  "global_percentile": 19.14,
+  "health": 59.65,
+  "global_percentile": 27.86,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Sentry, feature-complete and packaged up for low-volume deployments and proofs-of-concept",
   "maturity": "Unknown",
-  "stars_7d": 2,
-  "stars_30d": 33,
+  "stars_7d": 3,
+  "stars_30d": 32,
   "stars_90d": 67,
-  "star_growth_rate_7d": 0.6666666666666666,
-  "star_growth_rate_30d": 1.1,
-  "star_growth_acceleration": 0.606060606060606,
-  "forks_7d": 0,
-  "forks_30d": -2,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 165,
+  "star_growth_rate_7d": 0.75,
+  "star_growth_rate_30d": 1.0666666666666667,
+  "star_growth_acceleration": 0.703125,
+  "forks_7d": -1,
+  "forks_30d": -3,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 166,
   "authenticity": {
-    "organic_confidence": 83.0,
+    "organic_confidence": 83.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +52,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.9,
         "weight": 0.22,
-        "detail": "1,958 forks for 9,660 stars (20.3%)."
+        "detail": "1,958 forks for 9,661 stars (20.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 64.7,
+        "score": 65.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 4 stars (0 forks, 3.9x the daily average)."
+        "detail": "Largest 24h jump was 4 stars (0 forks, 3.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,20 +80,20 @@
         "label": "Issue engagement",
         "score": 79.4,
         "weight": 0.12,
-        "detail": "125 open issues for 9,660 stars (1.3%)."
+        "detail": "125 open issues for 9,661 stars (1.3%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 125 open issues for 9,660 stars (1.3%).",
-      "Fork-to-star ratio: 1,958 forks for 9,660 stars (20.3%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Issue engagement: 125 open issues for 9,661 stars (1.3%).",
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 1,958 forks for 9,661 stars (20.3%)."
     ],
     "red_flags": []
   }

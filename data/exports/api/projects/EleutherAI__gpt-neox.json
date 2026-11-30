@@ -4,37 +4,42 @@
   "description": "An implementation of model parallel autoregressive transformers on GPUs, based on the Megatron and DeepSpeed libraries",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 7474,
+  "topics": [
+    "deepspeed-library",
+    "gpt-3",
+    "transformers",
+    "language-model"
+  ],
+  "stars": 7473,
   "forks": 1136,
   "open_issues": 98,
   "watchers": 121,
   "created_at": "2020-12-22T14:37:54Z",
-  "pushed_at": "2026-11-28T20:03:50Z",
+  "pushed_at": "2026-11-30T02:26:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/EleutherAI.png",
-  "radar_score": 69.94,
-  "impact": 90.75,
-  "velocity": 51.1,
-  "health": 63.01,
-  "global_percentile": 34.29,
+  "radar_score": 70.7,
+  "impact": 90.78,
+  "velocity": 52.73,
+  "health": 63.75,
+  "global_percentile": 32.29,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "An implementation of model parallel autoregressive transformers on GPUs, based on the Megatron and DeepSpeed libraries",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 6,
-  "stars_90d": 17,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 0.20689655172413793,
-  "star_growth_acceleration": 0.0,
-  "forks_7d": 5,
+  "stars_7d": -2,
+  "stars_30d": 5,
+  "stars_90d": 12,
+  "star_growth_rate_7d": -0.2857142857142857,
+  "star_growth_rate_30d": 0.16666666666666666,
+  "star_growth_acceleration": -1.7142857142857142,
+  "forks_7d": 2,
   "forks_30d": 11,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 75,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 76,
   "authenticity": {
-    "organic_confidence": 92.4,
+    "organic_confidence": 92.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +48,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.0,
         "weight": 0.22,
-        "detail": "1,136 forks for 7,474 stars (15.2%)."
+        "detail": "1,136 forks for 7,473 stars (15.2%)."
       },
       {
         "key": "burst",
@@ -71,20 +76,20 @@
         "label": "Issue engagement",
         "score": 79.7,
         "weight": 0.12,
-        "detail": "98 open issues for 7,474 stars (1.3%)."
+        "detail": "98 open issues for 7,473 stars (1.3%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 98 open issues for 7,474 stars (1.3%).",
+      "Issue engagement: 98 open issues for 7,473 stars (1.3%).",
       "Burst pattern: Largest 24h jump was 2 stars (1 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 1,136 forks for 7,474 stars (15.2%)."
+      "Fork-to-star ratio: 1,136 forks for 7,473 stars (15.2%)."
     ],
     "red_flags": []
   }

@@ -4,37 +4,48 @@
   "description": "FlashInfer: Kernel Library for LLM Serving",
   "language": "Cuda",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 7035,
-  "forks": 1855,
-  "open_issues": 550,
+  "topics": [
+    "gpu",
+    "large-large-models",
+    "cuda",
+    "pytorch",
+    "llm-inference",
+    "jit",
+    "attention",
+    "nvidia",
+    "distributed-inference",
+    "moe"
+  ],
+  "stars": 7039,
+  "forks": 1857,
+  "open_issues": 551,
   "watchers": 56,
   "created_at": "2023-07-22T00:29:04Z",
-  "pushed_at": "2026-11-28T20:34:09Z",
+  "pushed_at": "2026-11-30T06:21:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/flashinfer-ai.png",
-  "radar_score": 71.46,
-  "impact": 90.06,
-  "velocity": 60.15,
+  "radar_score": 71.55,
+  "impact": 90.17,
+  "velocity": 60.26,
   "health": 57.55,
-  "global_percentile": 42.14,
+  "global_percentile": 36.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "FlashInfer: Kernel Library for LLM Serving",
   "maturity": "Unknown",
-  "stars_7d": 45,
-  "stars_30d": 227,
-  "stars_90d": 617,
-  "star_growth_rate_7d": 7.5,
-  "star_growth_rate_30d": 7.566666666666666,
-  "star_growth_acceleration": 0.9911894273127754,
-  "forks_7d": 52,
-  "forks_30d": 177,
+  "stars_7d": 52,
+  "stars_30d": 213,
+  "stars_90d": 648,
+  "star_growth_rate_7d": 7.428571428571429,
+  "star_growth_rate_30d": 7.344827586206897,
+  "star_growth_acceleration": 1.01140174379611,
+  "forks_7d": 61,
+  "forks_30d": 181,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 118,
+  "snapshot_count": 119,
   "authenticity": {
-    "organic_confidence": 97.5,
+    "organic_confidence": 97.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +54,12 @@
         "label": "Fork-to-star ratio",
         "score": 96.7,
         "weight": 0.22,
-        "detail": "1,855 forks for 7,035 stars (26.4%)."
+        "detail": "1,857 forks for 7,039 stars (26.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 96.2,
+        "score": 96.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (6 forks, 1.4x the daily average)."
       },
@@ -71,20 +82,20 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "550 open issues for 7,035 stars (7.8%)."
+        "detail": "551 open issues for 7,039 stars (7.8%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (6 forks, 1.4x the daily average).",
-      "Fork-to-star ratio: 1,855 forks for 7,035 stars (26.4%).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Fork-to-star ratio: 1,857 forks for 7,039 stars (26.4%).",
+      "Issue engagement: 551 open issues for 7,039 stars (7.8%)."
     ],
     "red_flags": []
   }

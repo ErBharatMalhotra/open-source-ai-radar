@@ -4,37 +4,49 @@
   "description": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 32064,
-  "forks": 5835,
-  "open_issues": 47,
+  "topics": [
+    "python",
+    "ssh-server",
+    "django",
+    "terminal",
+    "bastion-host",
+    "cyberark",
+    "teleport",
+    "pam",
+    "jumpserver",
+    "ai",
+    "codex"
+  ],
+  "stars": 32067,
+  "forks": 5836,
+  "open_issues": 43,
   "watchers": 653,
   "created_at": "2014-07-04T03:54:59Z",
-  "pushed_at": "2026-12-01T04:10:21Z",
+  "pushed_at": "2026-12-01T10:26:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jumpserver.png",
-  "radar_score": 75.1,
+  "radar_score": 75.08,
   "impact": 97.73,
-  "velocity": 57.35,
+  "velocity": 57.27,
   "health": 63.75,
-  "global_percentile": 50.57,
+  "global_percentile": 50.14,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
   "maturity": "Unknown",
-  "stars_7d": 40,
+  "stars_7d": 44,
   "stars_30d": 201,
-  "stars_90d": 224,
-  "star_growth_rate_7d": 5.714285714285714,
+  "stars_90d": 229,
+  "star_growth_rate_7d": 6.285714285714286,
   "star_growth_rate_30d": 6.7,
-  "star_growth_acceleration": 0.8528784648187633,
-  "forks_7d": 9,
-  "forks_30d": 24,
+  "star_growth_acceleration": 0.9381663113006397,
+  "forks_7d": 10,
+  "forks_30d": 25,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 191,
+  "snapshot_count": 192,
   "authenticity": {
-    "organic_confidence": 83.9,
+    "organic_confidence": 83.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +55,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.4,
         "weight": 0.22,
-        "detail": "5,835 forks for 32,063 stars (18.2%)."
+        "detail": "5,836 forks for 32,067 stars (18.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 86.3,
+        "score": 86.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 14 stars (2 forks, 2.2x the daily average)."
       },
@@ -69,9 +81,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 39.0,
+        "score": 38.4,
         "weight": 0.12,
-        "detail": "45 open issues for 32,063 stars (0.1%)."
+        "detail": "43 open issues for 32,067 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +95,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 14 stars (2 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 5,835 forks for 32,063 stars (18.2%).",
+      "Fork-to-star ratio: 5,836 forks for 32,067 stars (18.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 45 open issues for 32,063 stars (0.1%)."
+      "Issue engagement: 43 open issues for 32,067 stars (0.1%)."
     ]
   }
 }

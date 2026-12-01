@@ -4,10 +4,31 @@
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 155510,
-  "forks": 14975,
-  "open_issues": 824,
+  "topics": [
+    "claude-code",
+    "graphrag",
+    "knowledge-graph",
+    "codex",
+    "openclaw",
+    "skills",
+    "antigravity",
+    "gemini",
+    "leiden",
+    "rag",
+    "tree-sitter",
+    "ai-agents",
+    "ast",
+    "code-analysis",
+    "code-search",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "graphify"
+  ],
+  "stars": 155633,
+  "forks": 14983,
+  "open_issues": 832,
   "watchers": 439,
   "created_at": "2026-04-03T15:49:07Z",
   "pushed_at": "2026-11-30T16:56:24Z",
@@ -22,17 +43,17 @@
   "sub_category": "cli tool",
   "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "maturity": "Unknown",
-  "stars_7d": 3365,
-  "stars_30d": 12476,
-  "stars_90d": 12476,
-  "star_growth_rate_7d": 480.7142857142857,
-  "star_growth_rate_30d": 519.8333333333334,
-  "star_growth_acceleration": 0.9247469427014152,
-  "forks_7d": 351,
-  "forks_30d": 1299,
+  "stars_7d": 3175,
+  "stars_30d": 12618,
+  "stars_90d": 12618,
+  "star_growth_rate_7d": 453.57142857142856,
+  "star_growth_rate_30d": 504.72,
+  "star_growth_acceleration": 0.8986595113556596,
+  "forks_7d": 325,
+  "forks_30d": 1306,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 396,
+  "snapshot_count": 397,
   "why_trending": "Strong momentum with 2208 new stars this week. Above-average growth velocity. High developer adoption with 172 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
     "organic_confidence": 91.5,
@@ -44,12 +65,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.7,
         "weight": 0.22,
-        "detail": "14,968 forks for 155,401 stars (9.6%)."
+        "detail": "14,983 forks for 155,633 stars (9.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 96.7,
+        "score": 96.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 687 stars (75 forks, 1.3x the daily average)."
       },
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 60.9,
+        "score": 61.0,
         "weight": 0.12,
-        "detail": "822 open issues for 155,401 stars (0.5%)."
+        "detail": "832 open issues for 155,633 stars (0.5%)."
       },
       {
         "key": "maintenance",
@@ -84,7 +105,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 687 stars (75 forks, 1.3x the daily average).",
-      "Fork-to-star ratio: 14,968 forks for 155,401 stars (9.6%).",
+      "Fork-to-star ratio: 14,983 forks for 155,633 stars (9.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

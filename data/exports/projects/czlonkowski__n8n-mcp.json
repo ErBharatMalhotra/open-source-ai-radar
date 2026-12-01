@@ -4,37 +4,42 @@
   "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "n8n",
+    "workflows"
+  ],
   "stars": 23331,
-  "forks": 3679,
+  "forks": 3678,
   "open_issues": 19,
   "watchers": 155,
   "created_at": "2025-06-07T12:15:57Z",
   "pushed_at": "2026-11-30T09:53:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/czlonkowski.png",
-  "radar_score": 75.83,
-  "impact": 95.88,
+  "radar_score": 75.73,
+  "impact": 95.87,
   "velocity": 65.41,
-  "health": 58.35,
-  "global_percentile": 58.0,
+  "health": 57.98,
+  "global_percentile": 56.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
   "maturity": "Unknown",
   "stars_7d": 34,
-  "stars_30d": 157,
-  "stars_90d": 176,
+  "stars_30d": 151,
+  "stars_90d": 174,
   "star_growth_rate_7d": 4.857142857142857,
-  "star_growth_rate_30d": 5.233333333333333,
-  "star_growth_acceleration": 0.9281164695177433,
-  "forks_7d": 10,
-  "forks_30d": 0,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 284,
+  "star_growth_rate_30d": 5.033333333333333,
+  "star_growth_acceleration": 0.9649952696310312,
+  "forks_7d": 9,
+  "forks_30d": -1,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 285,
   "authenticity": {
-    "organic_confidence": 79.8,
+    "organic_confidence": 79.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +48,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.8,
         "weight": 0.22,
-        "detail": "3,679 forks for 23,331 stars (15.8%)."
+        "detail": "3,678 forks for 23,331 stars (15.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.4,
+        "score": 76.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (0 forks, 2.8x the daily average)."
+        "detail": "Largest 24h jump was 14 stars (0 forks, 2.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -76,15 +81,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 14 stars (0 forks, 2.8x the daily average).",
-      "Fork-to-star ratio: 3,679 forks for 23,331 stars (15.8%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Burst pattern: Largest 24h jump was 14 stars (0 forks, 2.9x the daily average).",
+      "Fork-to-star ratio: 3,678 forks for 23,331 stars (15.8%).",
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": [
       "Issue engagement: 19 open issues for 23,331 stars (0.1%)."

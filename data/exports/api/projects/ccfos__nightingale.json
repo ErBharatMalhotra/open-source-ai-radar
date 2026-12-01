@@ -4,9 +4,30 @@
   "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 13527,
-  "forks": 1805,
+  "topics": [
+    "monitoring",
+    "time-series",
+    "nightingale",
+    "tsdb",
+    "alerting",
+    "metrics",
+    "observability",
+    "logs",
+    "sre",
+    "sre-agent",
+    "alertmanager",
+    "clickhouse",
+    "golang",
+    "loki",
+    "mcp-server",
+    "prometheus",
+    "self-hosted",
+    "victoriametrics",
+    "on-call",
+    "aiops"
+  ],
+  "stars": 13532,
+  "forks": 1806,
   "open_issues": 225,
   "watchers": 168,
   "created_at": "2020-03-03T17:08:26Z",
@@ -14,27 +35,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/ccfos.png",
   "radar_score": 72.98,
-  "impact": 93.88,
+  "impact": 93.89,
   "velocity": 55.68,
   "health": 63.75,
-  "global_percentile": 32.0,
+  "global_percentile": 32.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
   "maturity": "Unknown",
-  "stars_7d": 13,
-  "stars_30d": 108,
-  "stars_90d": 158,
-  "star_growth_rate_7d": 1.8571428571428572,
-  "star_growth_rate_30d": 3.6,
-  "star_growth_acceleration": 0.5158730158730159,
-  "forks_7d": 3,
+  "stars_7d": 18,
+  "stars_30d": 113,
+  "stars_90d": 161,
+  "star_growth_rate_7d": 2.5714285714285716,
+  "star_growth_rate_30d": 3.7666666666666666,
+  "star_growth_acceleration": 0.6826801517067005,
+  "forks_7d": 4,
   "forks_30d": 10,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 105,
+  "snapshot_count": 106,
   "authenticity": {
-    "organic_confidence": 86.5,
+    "organic_confidence": 86.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.3,
         "weight": 0.22,
-        "detail": "1,805 forks for 13,527 stars (13.3%)."
+        "detail": "1,806 forks for 13,532 stars (13.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 70.0,
+        "score": 71.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 12 stars (2 forks, 3.4x the daily average)."
+        "detail": "Largest 24h jump was 12 stars (2 forks, 3.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 85.0,
+        "score": 84.9,
         "weight": 0.12,
-        "detail": "225 open issues for 13,527 stars (1.7%)."
+        "detail": "225 open issues for 13,532 stars (1.7%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 225 open issues for 13,527 stars (1.7%).",
-      "Fork-to-star ratio: 1,805 forks for 13,527 stars (13.3%).",
+      "Issue engagement: 225 open issues for 13,532 stars (1.7%).",
+      "Fork-to-star ratio: 1,806 forks for 13,532 stars (13.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

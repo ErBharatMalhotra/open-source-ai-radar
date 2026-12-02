@@ -4,7 +4,23 @@
   "description": "A vector index built on TurboQuant, written in Rust with Python bindings",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ann",
+    "avx512",
+    "embeddings",
+    "faiss",
+    "nearest-neighbor",
+    "neon",
+    "python",
+    "quantization",
+    "rag",
+    "rust",
+    "simd",
+    "vector-search",
+    "embedding",
+    "quant",
+    "turboquant"
+  ],
   "stars": 17530,
   "forks": 1485,
   "open_issues": 24,
@@ -13,28 +29,28 @@
   "pushed_at": "2026-10-07T06:55:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/RyanCodrai.png",
-  "radar_score": 69.24,
+  "radar_score": 69.2,
   "impact": 93.16,
-  "velocity": 55.86,
-  "health": 49.71,
-  "global_percentile": 16.57,
+  "velocity": 55.85,
+  "health": 49.54,
+  "global_percentile": 17.86,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
   "maturity": "Unknown",
-  "stars_7d": 24,
-  "stars_30d": 82,
-  "stars_90d": 143,
-  "star_growth_rate_7d": 3.4285714285714284,
-  "star_growth_rate_30d": 2.7333333333333334,
-  "star_growth_acceleration": 1.254355400696864,
+  "stars_7d": 22,
+  "stars_30d": 79,
+  "stars_90d": 141,
+  "star_growth_rate_7d": 3.142857142857143,
+  "star_growth_rate_30d": 2.6333333333333333,
+  "star_growth_acceleration": 1.193490054249548,
   "forks_7d": 5,
   "forks_30d": 0,
-  "days_since_last_push": 55,
-  "freshness_score": 0.5769498103804866,
-  "snapshot_count": 269,
+  "days_since_last_push": 56,
+  "freshness_score": 0.5712090638488149,
+  "snapshot_count": 270,
   "authenticity": {
-    "organic_confidence": 75.3,
+    "organic_confidence": 75.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +64,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.6,
+        "score": 73.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 3.0x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (0 forks, 3.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -76,13 +92,13 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 78.8,
+        "score": 78.5,
         "weight": 0.1,
-        "detail": "Last push 55 days ago."
+        "detail": "Last push 56 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 55 days ago.",
+      "Maintenance cadence: Last push 56 days ago.",
       "Fork-to-star ratio: 1,485 forks for 17,530 stars (8.5%)."
     ],
     "red_flags": [

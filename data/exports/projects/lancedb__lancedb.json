@@ -4,37 +4,46 @@
   "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 12032,
-  "forks": 1213,
-  "open_issues": 455,
+  "topics": [
+    "approximate-nearest-neighbor-search",
+    "image-search",
+    "nearest-neighbor-search",
+    "recommender-system",
+    "search-engine",
+    "semantic-search",
+    "similarity-search",
+    "vector-database"
+  ],
+  "stars": 12034,
+  "forks": 1214,
+  "open_issues": 454,
   "watchers": 54,
   "created_at": "2023-02-28T01:15:17Z",
-  "pushed_at": "2026-12-03T09:09:16Z",
+  "pushed_at": "2026-12-03T14:16:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/lancedb.png",
-  "radar_score": 72.89,
-  "impact": 91.39,
-  "velocity": 58.27,
+  "radar_score": 72.9,
+  "impact": 91.41,
+  "velocity": 58.29,
   "health": 63.75,
-  "global_percentile": 31.0,
+  "global_percentile": 30.29,
   "category": "Multimodal AI",
   "sub_category": "omni-modal",
   "summary": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
   "maturity": "Unknown",
-  "stars_7d": 46,
-  "stars_30d": 183,
-  "stars_90d": 183,
-  "star_growth_rate_7d": 6.571428571428571,
-  "star_growth_rate_30d": 6.535714285714286,
-  "star_growth_acceleration": 1.005464480874317,
-  "forks_7d": 29,
-  "forks_30d": 55,
+  "stars_7d": 50,
+  "stars_30d": 193,
+  "stars_90d": 193,
+  "star_growth_rate_7d": 7.142857142857143,
+  "star_growth_rate_30d": 6.655172413793103,
+  "star_growth_acceleration": 1.073279052553664,
+  "forks_7d": 31,
+  "forks_30d": 64,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 355,
+  "snapshot_count": 356,
   "authenticity": {
-    "organic_confidence": 91.2,
+    "organic_confidence": 89.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,35 +52,35 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "1,207 forks for 12,024 stars (10.0%)."
+        "detail": "1,214 forks for 12,034 stars (10.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 72.2,
+        "score": 72.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 21 stars (1 forks, 3.2x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 95,
+        "score": null,
         "weight": 0.18,
-        "detail": "+46 stars vs +29 forks this week (expected ~5 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 94.9,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 1.01x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 95.8,
+        "score": 95.9,
         "weight": 0.12,
-        "detail": "450 open issues for 12,024 stars (3.7%)."
+        "detail": "454 open issues for 12,034 stars (3.8%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +91,9 @@
       }
     ],
     "reasons": [
-      "Growth acceleration: Weekly growth is 1.01x the monthly baseline.",
-      "Star/fork velocity alignment: +46 stars vs +29 forks this week (expected ~5 forks).",
-      "Issue engagement: 450 open issues for 12,024 stars (3.7%)."
+      "Issue engagement: 454 open issues for 12,034 stars (3.8%).",
+      "Fork-to-star ratio: 1,214 forks for 12,034 stars (10.1%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

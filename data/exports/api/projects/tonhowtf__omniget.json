@@ -4,37 +4,58 @@
   "description": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
   "language": "Rust",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 14833,
-  "forks": 1290,
-  "open_issues": 18,
+  "topics": [
+    "download-manager",
+    "media-downloader",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp",
+    "yt-dlp-gui",
+    "claude-code",
+    "mcp-server",
+    "model-context-protocol",
+    "omniget",
+    "mcp",
+    "ai-agents",
+    "course-downloader",
+    "cursor",
+    "gemini-cli",
+    "rust",
+    "tauri",
+    "codex",
+    "downloader",
+    "torrent"
+  ],
+  "stars": 14834,
+  "forks": 1291,
+  "open_issues": 20,
   "watchers": 47,
   "created_at": "2026-02-11T22:44:56Z",
   "pushed_at": "2026-12-03T06:22:58Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/tonhowtf.png",
-  "radar_score": 76.0,
+  "radar_score": 76.06,
   "impact": 91.79,
-  "velocity": 66.7,
+  "velocity": 66.88,
   "health": 63.75,
-  "global_percentile": 57.86,
+  "global_percentile": 58.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downloader for video, music and the courses you bought. Everything stays on your machine. Windows, macOS, Linux.",
   "maturity": "Unknown",
-  "stars_7d": 189,
-  "stars_30d": 461,
-  "stars_90d": 851,
-  "star_growth_rate_7d": 27.0,
-  "star_growth_rate_30d": 24.263157894736842,
-  "star_growth_acceleration": 1.1127982646420824,
-  "forks_7d": 13,
-  "forks_30d": 46,
+  "stars_7d": 131,
+  "stars_30d": 467,
+  "stars_90d": 844,
+  "star_growth_rate_7d": 18.714285714285715,
+  "star_growth_rate_30d": 23.35,
+  "star_growth_acceleration": 0.8014683389415723,
+  "forks_7d": 12,
+  "forks_30d": 48,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 93,
+  "snapshot_count": 94,
   "authenticity": {
-    "organic_confidence": 81.5,
+    "organic_confidence": 81.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 95.3,
         "weight": 0.22,
-        "detail": "1,289 forks for 14,828 stars (8.7%)."
+        "detail": "1,291 forks for 14,834 stars (8.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.2,
+        "score": 81.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 58 stars (13 forks, 2.5x the daily average)."
+        "detail": "Largest 24h jump was 58 stars (13 forks, 2.6x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 37.1,
+        "score": 38.5,
         "weight": 0.12,
-        "detail": "18 open issues for 14,828 stars (0.1%)."
+        "detail": "20 open issues for 14,834 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 58 stars (13 forks, 2.5x the daily average).",
-      "Fork-to-star ratio: 1,289 forks for 14,828 stars (8.7%).",
+      "Burst pattern: Largest 24h jump was 58 stars (13 forks, 2.6x the daily average).",
+      "Fork-to-star ratio: 1,291 forks for 14,834 stars (8.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 18 open issues for 14,828 stars (0.1%)."
+      "Issue engagement: 20 open issues for 14,834 stars (0.1%)."
     ]
   }
 }

@@ -4,7 +4,21 @@
   "description": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "claude",
+    "cursor",
+    "fastapi",
+    "llm",
+    "mcp",
+    "mcp-server",
+    "mcp-servers",
+    "modelcontextprotocol",
+    "openapi",
+    "windsurf",
+    "authentication",
+    "authorization"
+  ],
   "stars": 12034,
   "forks": 968,
   "open_issues": 99,
@@ -14,27 +28,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/tadata-org.png",
   "radar_score": 63.53,
-  "impact": 91.85,
-  "velocity": 48.8,
+  "impact": 91.86,
+  "velocity": 48.78,
   "health": 38.84,
-  "global_percentile": 3.29,
+  "global_percentile": 3.0,
   "category": "MCP",
   "sub_category": "tool",
   "summary": "Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 9,
-  "stars_90d": 21,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 0.3103448275862069,
-  "star_growth_acceleration": 0.0,
-  "forks_7d": 2,
+  "stars_7d": 3,
+  "stars_30d": 10,
+  "stars_90d": 22,
+  "star_growth_rate_7d": 0.42857142857142855,
+  "star_growth_rate_30d": 0.3333333333333333,
+  "star_growth_acceleration": 1.2857142857142858,
+  "forks_7d": 1,
   "forks_30d": 1,
-  "days_since_last_push": 372,
-  "freshness_score": 0.024233967845691113,
-  "snapshot_count": 143,
+  "days_since_last_push": 373,
+  "freshness_score": 0.023992835836709175,
+  "snapshot_count": 144,
   "authenticity": {
-    "organic_confidence": 72.5,
+    "organic_confidence": 77.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +57,14 @@
         "label": "Fork-to-star ratio",
         "score": 93.0,
         "weight": 0.22,
-        "detail": "968 forks for 12,032 stars (8.0%)."
+        "detail": "968 forks for 12,034 stars (8.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 75.0,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 3 stars (0 forks, 3.0x the daily average)."
+        "detail": "Largest 24h jump was 2 stars (0 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,22 +85,22 @@
         "label": "Issue engagement",
         "score": 69.7,
         "weight": 0.12,
-        "detail": "99 open issues for 12,032 stars (0.8%)."
+        "detail": "99 open issues for 12,034 stars (0.8%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 372 days ago."
+        "detail": "Last push 373 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 3 stars (0 forks, 3.0x the daily average).",
-      "Fork-to-star ratio: 968 forks for 12,032 stars (8.0%)."
+      "Burst pattern: Largest 24h jump was 2 stars (0 forks, 2.0x the daily average).",
+      "Fork-to-star ratio: 968 forks for 12,034 stars (8.0%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 372 days ago."
+      "Maintenance cadence: Last push 373 days ago."
     ]
   }
 }

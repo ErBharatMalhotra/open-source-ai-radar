@@ -4,51 +4,56 @@
   "description": "An open source, self-hosted implementation of the Tailscale control server",
   "language": "Go",
   "license": "BSD-3-Clause",
-  "topics": [],
-  "stars": 46374,
-  "forks": 2698,
-  "open_issues": 59,
+  "topics": [
+    "tailscale",
+    "tailscale-control-server",
+    "wireguard",
+    "tailscale-server"
+  ],
+  "stars": 46383,
+  "forks": 2700,
+  "open_issues": 56,
   "watchers": 211,
   "created_at": "2020-06-21T09:21:05Z",
-  "pushed_at": "2026-12-03T09:32:57Z",
+  "pushed_at": "2026-12-03T12:40:06Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/juanfont.png",
-  "radar_score": 76.48,
-  "impact": 97.16,
-  "velocity": 61.94,
+  "radar_score": 76.42,
+  "impact": 97.18,
+  "velocity": 61.75,
   "health": 63.75,
-  "global_percentile": 61.86,
+  "global_percentile": 61.29,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "An open source, self-hosted implementation of the Tailscale control server",
   "maturity": "Unknown",
-  "stars_7d": 290,
-  "stars_30d": 932,
-  "stars_90d": 932,
-  "star_growth_rate_7d": 41.42857142857143,
-  "star_growth_rate_30d": 35.84615384615385,
-  "star_growth_acceleration": 1.1557326793378295,
-  "forks_7d": 29,
-  "forks_30d": 65,
+  "stars_7d": 287,
+  "stars_30d": 978,
+  "stars_90d": 978,
+  "star_growth_rate_7d": 41.0,
+  "star_growth_rate_30d": 36.22222222222222,
+  "star_growth_acceleration": 1.1319018404907977,
+  "forks_7d": 33,
+  "forks_30d": 73,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 379,
+  "snapshot_count": 380,
   "authenticity": {
-    "organic_confidence": 82.8,
+    "organic_confidence": 82.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 84.9,
+        "score": 85.0,
         "weight": 0.22,
-        "detail": "2,691 forks for 46,332 stars (5.8%)."
+        "detail": "2,700 forks for 46,383 stars (5.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.7,
+        "score": 95.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 50 stars (4 forks, 1.4x the daily average)."
       },
@@ -69,9 +74,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 39.0,
+        "score": 37.1,
         "weight": 0.12,
-        "detail": "65 open issues for 46,332 stars (0.1%)."
+        "detail": "56 open issues for 46,383 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +87,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,691 forks for 46,332 stars (5.8%).",
+      "Fork-to-star ratio: 2,700 forks for 46,383 stars (5.8%).",
       "Burst pattern: Largest 24h jump was 50 stars (4 forks, 1.4x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 65 open issues for 46,332 stars (0.1%)."
+      "Issue engagement: 56 open issues for 46,383 stars (0.1%)."
     ]
   }
 }

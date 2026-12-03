@@ -4,51 +4,72 @@
   "description": "The Reliable USB Formatting Utility",
   "language": "C",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 38575,
-  "forks": 3218,
-  "open_issues": 12,
+  "topics": [
+    "usb",
+    "iso",
+    "bootable-drives",
+    "mbr",
+    "uefi",
+    "bios",
+    "boot",
+    "windows",
+    "syslinux",
+    "freedos",
+    "grub",
+    "grub4dos",
+    "sha1",
+    "sha256",
+    "md5",
+    "gpt",
+    "windows-to-go",
+    "persistence",
+    "secure-boot",
+    "rufus"
+  ],
+  "stars": 38578,
+  "forks": 3217,
+  "open_issues": 11,
   "watchers": 614,
   "created_at": "2011-11-19T19:12:05Z",
-  "pushed_at": "2026-11-26T01:29:12Z",
+  "pushed_at": "2026-12-03T14:06:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/pbatard.png",
-  "radar_score": 69.93,
+  "radar_score": 71.79,
   "impact": 97.58,
-  "velocity": 48.14,
-  "health": 56.2,
-  "global_percentile": 19.71,
+  "velocity": 51.91,
+  "health": 58.35,
+  "global_percentile": 26.0,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "The Reliable USB Formatting Utility",
   "maturity": "Unknown",
-  "stars_7d": 83,
-  "stars_30d": 363,
-  "stars_90d": 388,
-  "star_growth_rate_7d": 11.857142857142858,
-  "star_growth_rate_30d": 12.1,
-  "star_growth_acceleration": 0.9799291617473437,
-  "forks_7d": -2,
-  "forks_30d": 14,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 300,
+  "stars_7d": 79,
+  "stars_30d": 360,
+  "stars_90d": 396,
+  "star_growth_rate_7d": 11.285714285714286,
+  "star_growth_rate_30d": 12.0,
+  "star_growth_acceleration": 0.9404761904761906,
+  "forks_7d": -3,
+  "forks_30d": 16,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 301,
   "authenticity": {
-    "organic_confidence": 79.4,
-    "verdict": "likely_organic",
-    "label": "Moderate Confidence",
+    "organic_confidence": 80.2,
+    "verdict": "organic",
+    "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 94.0,
         "weight": 0.22,
-        "detail": "3,215 forks for 38,564 stars (8.3%)."
+        "detail": "3,217 forks for 38,578 stars (8.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.1,
+        "score": 85.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 27 stars (2 forks, 2.3x the daily average)."
       },
@@ -71,23 +92,23 @@
         "label": "Issue engagement",
         "score": 27.9,
         "weight": 0.12,
-        "detail": "11 open issues for 38,564 stars (0.0%)."
+        "detail": "11 open issues for 38,578 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 95.7,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 6 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 27 stars (2 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 3,215 forks for 38,564 stars (8.3%).",
-      "Maintenance cadence: Last push 6 days ago."
+      "Fork-to-star ratio: 3,217 forks for 38,578 stars (8.3%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 11 open issues for 38,564 stars (0.0%)."
+      "Issue engagement: 11 open issues for 38,578 stars (0.0%)."
     ]
   }
 }

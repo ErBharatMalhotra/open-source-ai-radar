@@ -50,7 +50,7 @@
   "freshness_score": 1.0,
   "snapshot_count": 122,
   "authenticity": {
-    "organic_confidence": 94.1,
+    "organic_confidence": 94.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -66,7 +66,7 @@
         "label": "Burst pattern",
         "score": null,
         "weight": 0.24,
-        "detail": "History window too short."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -92,13 +92,13 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.4,
+        "score": 85.0,
         "weight": 0.1,
-        "detail": "Last push 29 days ago."
+        "detail": "Last push 30 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 29 days ago.",
+      "Maintenance cadence: Last push 30 days ago.",
       "Issue engagement: 190 open issues for 8,111 stars (2.3%).",
       "Fork-to-star ratio: 981 forks for 8,111 stars (12.1%)."
     ],

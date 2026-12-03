@@ -4,54 +4,65 @@
   "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
   "language": "JavaScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 93310,
-  "forks": 2661,
-  "open_issues": 109,
+  "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin",
+    "free-model",
+    "llm",
+    "model-provider",
+    "openai-compatible"
+  ],
+  "stars": 93462,
+  "forks": 2663,
+  "open_issues": 110,
   "watchers": 94,
   "created_at": "2026-09-24T16:17:19Z",
   "pushed_at": "2026-12-03T08:38:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Ebony-Vinyl.png",
-  "radar_score": 77.63,
-  "impact": 96.88,
-  "velocity": 71.47,
-  "health": 55.46,
-  "global_percentile": 74.43,
+  "radar_score": 78.36,
+  "impact": 96.91,
+  "velocity": 72.99,
+  "health": 56.2,
+  "global_percentile": 82.57,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
   "maturity": "Unknown",
-  "stars_7d": 6721,
-  "stars_30d": 30429,
-  "stars_90d": 30429,
-  "star_growth_rate_7d": 960.1428571428571,
-  "star_growth_rate_30d": 1170.3461538461538,
-  "star_growth_acceleration": 0.8203922010488115,
-  "forks_7d": 213,
-  "forks_30d": 956,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 195,
-  "why_trending": "Strong momentum with 6721 new stars this week. Above-average growth velocity. High developer adoption with 213 new forks this week. Active in the LLM Frameworks category.",
+  "stars_7d": 6408,
+  "stars_30d": 31211,
+  "stars_90d": 31211,
+  "star_growth_rate_7d": 915.4285714285714,
+  "star_growth_rate_30d": 1155.962962962963,
+  "star_growth_acceleration": 0.7919186001272445,
+  "forks_7d": 203,
+  "forks_30d": 983,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 196,
+  "why_trending": "Strong momentum with 6408 new stars this week. Above-average growth velocity. High developer adoption with 203 new forks this week. Active in the LLM Frameworks category.",
   "authenticity": {
-    "organic_confidence": 76.7,
+    "organic_confidence": 76.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 67.6,
+        "score": 67.7,
         "weight": 0.22,
-        "detail": "2,634 forks for 92,590 stars (2.8%)."
+        "detail": "2,663 forks for 93,462 stars (2.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.9,
+        "score": 95.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,686 stars (41 forks, 1.4x the daily average)."
+        "detail": "Largest 24h jump was 1,640 stars (48 forks, 1.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,24 +81,24 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 36.6,
+        "score": 36.8,
         "weight": 0.12,
-        "detail": "107 open issues for 92,590 stars (0.1%)."
+        "detail": "110 open issues for 93,462 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 1,686 stars (41 forks, 1.4x the daily average).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Burst pattern: Largest 24h jump was 1,640 stars (48 forks, 1.4x the daily average).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 107 open issues for 92,590 stars (0.1%)."
+      "Issue engagement: 110 open issues for 93,462 stars (0.1%)."
     ]
   }
 }

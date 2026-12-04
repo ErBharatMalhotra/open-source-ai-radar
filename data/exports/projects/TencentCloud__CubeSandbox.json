@@ -4,7 +4,11 @@
   "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
   "language": "Go",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agents",
+    "container",
+    "sandbox"
+  ],
   "stars": 13553,
   "forks": 1258,
   "open_issues": 117,
@@ -13,42 +17,42 @@
   "pushed_at": "2026-12-04T08:13:46Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/TencentCloud.png",
-  "radar_score": 76.26,
-  "impact": 91.88,
-  "velocity": 69.5,
+  "radar_score": 76.23,
+  "impact": 91.89,
+  "velocity": 69.38,
   "health": 60.75,
-  "global_percentile": 59.43,
+  "global_percentile": 59.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
   "maturity": "Unknown",
-  "stars_7d": 85,
-  "stars_30d": 413,
-  "stars_90d": 433,
-  "star_growth_rate_7d": 12.142857142857142,
-  "star_growth_rate_30d": 13.766666666666667,
-  "star_growth_acceleration": 0.8820477343479763,
-  "forks_7d": 12,
-  "forks_30d": 66,
+  "stars_7d": 82,
+  "stars_30d": 412,
+  "stars_90d": 439,
+  "star_growth_rate_7d": 11.714285714285714,
+  "star_growth_rate_30d": 13.733333333333333,
+  "star_growth_acceleration": 0.8529819694868238,
+  "forks_7d": 8,
+  "forks_30d": 60,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 305,
+  "snapshot_count": 306,
   "authenticity": {
-    "organic_confidence": 81.1,
+    "organic_confidence": 80.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 97.5,
+        "score": 97.4,
         "weight": 0.22,
-        "detail": "1,259 forks for 13,546 stars (9.3%)."
+        "detail": "1,258 forks for 13,553 stars (9.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 61.4,
+        "score": 60.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 56 stars (7 forks, 4.2x the daily average)."
       },
@@ -69,9 +73,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 74.7,
+        "score": 70.9,
         "weight": 0.12,
-        "detail": "134 open issues for 13,546 stars (1.0%)."
+        "detail": "117 open issues for 13,553 stars (0.9%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +86,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,259 forks for 13,546 stars (9.3%).",
+      "Fork-to-star ratio: 1,258 forks for 13,553 stars (9.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

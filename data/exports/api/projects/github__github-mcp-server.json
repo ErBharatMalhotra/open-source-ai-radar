@@ -4,7 +4,11 @@
   "description": "GitHub's official MCP Server",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "github",
+    "mcp",
+    "mcp-server"
+  ],
   "stars": 34955,
   "forks": 5472,
   "open_issues": 255,
@@ -14,25 +18,25 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/github.png",
   "radar_score": 78.95,
-  "impact": 97.74,
+  "impact": 97.75,
   "velocity": 68.32,
   "health": 63.75,
-  "global_percentile": 88.0,
+  "global_percentile": 88.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "GitHub's official MCP Server",
   "maturity": "Unknown",
-  "stars_7d": 170,
-  "stars_30d": 670,
-  "stars_90d": 670,
-  "star_growth_rate_7d": 24.285714285714285,
-  "star_growth_rate_30d": 24.814814814814813,
-  "star_growth_acceleration": 0.9786780383795309,
-  "forks_7d": 39,
-  "forks_30d": 173,
+  "stars_7d": 177,
+  "stars_30d": 675,
+  "stars_90d": 675,
+  "star_growth_rate_7d": 25.285714285714285,
+  "star_growth_rate_30d": 25.0,
+  "star_growth_acceleration": 1.0114285714285713,
+  "forks_7d": 43,
+  "forks_30d": 178,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 390,
+  "snapshot_count": 391,
   "authenticity": {
     "organic_confidence": 92.6,
     "verdict": "organic",
@@ -43,7 +47,7 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "5,466 forks for 34,935 stars (15.6%)."
+        "detail": "5,472 forks for 34,955 stars (15.7%)."
       },
       {
         "key": "burst",
@@ -69,9 +73,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 67.0,
+        "score": 66.9,
         "weight": 0.12,
-        "detail": "256 open issues for 34,935 stars (0.7%)."
+        "detail": "255 open issues for 34,955 stars (0.7%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +87,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 33 stars (8 forks, 1.3x the daily average).",
-      "Fork-to-star ratio: 5,466 forks for 34,935 stars (15.6%).",
+      "Fork-to-star ratio: 5,472 forks for 34,955 stars (15.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -4,8 +4,29 @@
   "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 81473,
+  "topics": [
+    "agent",
+    "ai",
+    "anthropic",
+    "compression",
+    "context-engineering",
+    "context-window",
+    "fastapi",
+    "langchain",
+    "llm",
+    "mcp",
+    "openai",
+    "proxy",
+    "python",
+    "rag",
+    "token-optimization",
+    "claude-code",
+    "cursor",
+    "prompt-engineering",
+    "tokens",
+    "typescript"
+  ],
+  "stars": 81475,
   "forks": 6427,
   "open_issues": 152,
   "watchers": 216,
@@ -14,27 +35,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/headroomlabs-ai.png",
   "radar_score": 79.55,
-  "impact": 98.48,
-  "velocity": 69.19,
+  "impact": 98.49,
+  "velocity": 69.18,
   "health": 63.75,
   "global_percentile": 93.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
   "maturity": "Unknown",
-  "stars_7d": 575,
-  "stars_30d": 2450,
-  "stars_90d": 2450,
-  "star_growth_rate_7d": 82.14285714285714,
-  "star_growth_rate_30d": 90.74074074074075,
-  "star_growth_acceleration": 0.9052478134110786,
-  "forks_7d": 73,
-  "forks_30d": 244,
+  "stars_7d": 562,
+  "stars_30d": 2470,
+  "stars_90d": 2470,
+  "star_growth_rate_7d": 80.28571428571429,
+  "star_growth_rate_30d": 91.48148148148148,
+  "star_growth_acceleration": 0.877617119722383,
+  "forks_7d": 75,
+  "forks_30d": 252,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 396,
+  "snapshot_count": 397,
   "authenticity": {
-    "organic_confidence": 79.7,
+    "organic_confidence": 79.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 92.4,
         "weight": 0.22,
-        "detail": "6,419 forks for 81,432 stars (7.9%)."
+        "detail": "6,427 forks for 81,475 stars (7.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.6,
+        "score": 76.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 257 stars (20 forks, 2.8x the daily average)."
+        "detail": "Largest 24h jump was 257 stars (20 forks, 2.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 44.0,
+        "score": 43.7,
         "weight": 0.12,
-        "detail": "155 open issues for 81,432 stars (0.2%)."
+        "detail": "152 open issues for 81,475 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 257 stars (20 forks, 2.8x the daily average).",
-      "Fork-to-star ratio: 6,419 forks for 81,432 stars (7.9%).",
+      "Burst pattern: Largest 24h jump was 257 stars (20 forks, 2.9x the daily average).",
+      "Fork-to-star ratio: 6,427 forks for 81,475 stars (7.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

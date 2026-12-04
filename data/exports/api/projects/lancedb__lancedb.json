@@ -4,8 +4,17 @@
   "description": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 12039,
+  "topics": [
+    "approximate-nearest-neighbor-search",
+    "image-search",
+    "nearest-neighbor-search",
+    "recommender-system",
+    "search-engine",
+    "semantic-search",
+    "similarity-search",
+    "vector-database"
+  ],
+  "stars": 12040,
   "forks": 1216,
   "open_issues": 447,
   "watchers": 54,
@@ -13,28 +22,28 @@
   "pushed_at": "2026-12-04T06:11:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/lancedb.png",
-  "radar_score": 72.9,
-  "impact": 91.41,
+  "radar_score": 72.91,
+  "impact": 91.43,
   "velocity": 58.29,
   "health": 63.75,
-  "global_percentile": 30.29,
+  "global_percentile": 30.14,
   "category": "Multimodal AI",
   "sub_category": "omni-modal",
   "summary": "Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.",
   "maturity": "Unknown",
-  "stars_7d": 50,
-  "stars_30d": 193,
-  "stars_90d": 193,
-  "star_growth_rate_7d": 7.142857142857143,
-  "star_growth_rate_30d": 6.655172413793103,
-  "star_growth_acceleration": 1.073279052553664,
-  "forks_7d": 31,
-  "forks_30d": 64,
+  "stars_7d": 48,
+  "stars_30d": 198,
+  "stars_90d": 198,
+  "star_growth_rate_7d": 6.857142857142857,
+  "star_growth_rate_30d": 6.827586206896552,
+  "star_growth_acceleration": 1.0043290043290043,
+  "forks_7d": 30,
+  "forks_30d": 66,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 356,
+  "snapshot_count": 357,
   "authenticity": {
-    "organic_confidence": 89.6,
+    "organic_confidence": 89.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +52,12 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "1,214 forks for 12,034 stars (10.1%)."
+        "detail": "1,216 forks for 12,040 stars (10.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 72.7,
+        "score": 73.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 21 stars (1 forks, 3.2x the daily average)."
       },
@@ -69,9 +78,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 95.9,
+        "score": 95.7,
         "weight": 0.12,
-        "detail": "454 open issues for 12,034 stars (3.8%)."
+        "detail": "447 open issues for 12,040 stars (3.7%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +91,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 454 open issues for 12,034 stars (3.8%).",
-      "Fork-to-star ratio: 1,214 forks for 12,034 stars (10.1%).",
+      "Issue engagement: 447 open issues for 12,040 stars (3.7%).",
+      "Fork-to-star ratio: 1,216 forks for 12,040 stars (10.1%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

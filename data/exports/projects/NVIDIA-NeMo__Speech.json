@@ -4,7 +4,18 @@
   "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "machine-translation",
+    "speaker-recognition",
+    "asr",
+    "tts",
+    "generative-ai",
+    "deeplearning",
+    "neural-networks",
+    "speaker-diariazation",
+    "speech-translation",
+    "speech-synthesis"
+  ],
   "stars": 18813,
   "forks": 3707,
   "open_issues": 148,
@@ -13,28 +24,28 @@
   "pushed_at": "2026-12-04T04:53:17Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA-NeMo.png",
-  "radar_score": 74.9,
+  "radar_score": 74.91,
   "impact": 95.79,
   "velocity": 59.01,
   "health": 63.75,
-  "global_percentile": 47.86,
+  "global_percentile": 48.29,
   "category": "Multimodal AI",
   "sub_category": "audio-language",
   "summary": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
   "maturity": "Unknown",
-  "stars_7d": 23,
-  "stars_30d": 129,
-  "stars_90d": 148,
-  "star_growth_rate_7d": 3.2857142857142856,
-  "star_growth_rate_30d": 4.3,
-  "star_growth_acceleration": 0.7641196013289037,
-  "forks_7d": 7,
+  "stars_7d": 19,
+  "stars_30d": 123,
+  "stars_90d": 150,
+  "star_growth_rate_7d": 2.7142857142857144,
+  "star_growth_rate_30d": 4.1,
+  "star_growth_acceleration": 0.6620209059233451,
+  "forks_7d": 8,
   "forks_30d": 30,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 310,
+  "snapshot_count": 311,
   "authenticity": {
-    "organic_confidence": 89.2,
+    "organic_confidence": 89.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +54,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.1,
         "weight": 0.22,
-        "detail": "3,705 forks for 18,811 stars (19.7%)."
+        "detail": "3,707 forks for 18,813 stars (19.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 86.9,
+        "score": 86.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 9 stars (3 forks, 2.2x the daily average)."
       },
@@ -69,9 +80,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 68.4,
+        "score": 68.6,
         "weight": 0.12,
-        "detail": "147 open issues for 18,811 stars (0.8%)."
+        "detail": "148 open issues for 18,813 stars (0.8%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +94,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 9 stars (3 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 3,705 forks for 18,811 stars (19.7%).",
+      "Fork-to-star ratio: 3,707 forks for 18,813 stars (19.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -4,7 +4,23 @@
   "description": "A vector index built on TurboQuant, written in Rust with Python bindings",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ann",
+    "avx512",
+    "embeddings",
+    "faiss",
+    "nearest-neighbor",
+    "neon",
+    "python",
+    "quantization",
+    "rag",
+    "rust",
+    "simd",
+    "vector-search",
+    "embedding",
+    "quant",
+    "turboquant"
+  ],
   "stars": 17534,
   "forks": 1484,
   "open_issues": 24,
@@ -13,28 +29,28 @@
   "pushed_at": "2026-10-07T06:55:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/RyanCodrai.png",
-  "radar_score": 69.17,
-  "impact": 93.18,
-  "velocity": 55.86,
-  "health": 49.38,
-  "global_percentile": 17.71,
+  "radar_score": 69.13,
+  "impact": 93.19,
+  "velocity": 55.85,
+  "health": 49.22,
+  "global_percentile": 16.71,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "A vector index built on TurboQuant, written in Rust with Python bindings",
   "maturity": "Unknown",
-  "stars_7d": 16,
+  "stars_7d": 18,
   "stars_30d": 76,
-  "stars_90d": 138,
-  "star_growth_rate_7d": 2.2857142857142856,
+  "stars_90d": 140,
+  "star_growth_rate_7d": 2.5714285714285716,
   "star_growth_rate_30d": 2.533333333333333,
-  "star_growth_acceleration": 0.9022556390977443,
+  "star_growth_acceleration": 1.0150375939849625,
   "forks_7d": 1,
-  "forks_30d": 1,
-  "days_since_last_push": 57,
-  "freshness_score": 0.5655254386995371,
-  "snapshot_count": 271,
+  "forks_30d": 0,
+  "days_since_last_push": 58,
+  "freshness_score": 0.559898366565402,
+  "snapshot_count": 272,
   "authenticity": {
-    "organic_confidence": 74.5,
+    "organic_confidence": 75.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +59,14 @@
         "label": "Fork-to-star ratio",
         "score": 94.5,
         "weight": 0.22,
-        "detail": "1,485 forks for 17,532 stars (8.5%)."
+        "detail": "1,484 forks for 17,534 stars (8.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 72.6,
+        "score": 74.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 3.2x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (0 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,22 +87,22 @@
         "label": "Issue engagement",
         "score": 38.7,
         "weight": 0.12,
-        "detail": "24 open issues for 17,532 stars (0.1%)."
+        "detail": "24 open issues for 17,534 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 78.2,
+        "score": 78.0,
         "weight": 0.1,
-        "detail": "Last push 57 days ago."
+        "detail": "Last push 58 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 57 days ago.",
-      "Fork-to-star ratio: 1,485 forks for 17,532 stars (8.5%)."
+      "Maintenance cadence: Last push 58 days ago.",
+      "Fork-to-star ratio: 1,484 forks for 17,534 stars (8.5%)."
     ],
     "red_flags": [
-      "Issue engagement: 24 open issues for 17,532 stars (0.1%)."
+      "Issue engagement: 24 open issues for 17,534 stars (0.1%)."
     ]
   }
 }

@@ -4,7 +4,28 @@
   "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "genai",
+    "mcp",
+    "agent",
+    "ai",
+    "database",
+    "llm",
+    "server",
+    "agents",
+    "bigquery",
+    "elasticsearch",
+    "firestore",
+    "mongodb",
+    "mysql",
+    "oracle",
+    "postgresql",
+    "spanner",
+    "clickhouse",
+    "redis",
+    "tidb",
+    "cockroachdb"
+  ],
   "stars": 17062,
   "forks": 1826,
   "open_issues": 184,
@@ -14,27 +35,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/googleapis.png",
   "radar_score": 75.82,
-  "impact": 93.74,
+  "impact": 93.75,
   "velocity": 63.95,
   "health": 63.75,
-  "global_percentile": 56.14,
+  "global_percentile": 56.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "MCP Toolbox for Databases is an open source MCP server for databases.",
   "maturity": "Unknown",
-  "stars_7d": 93,
-  "stars_30d": 255,
-  "stars_90d": 287,
-  "star_growth_rate_7d": 13.285714285714286,
-  "star_growth_rate_30d": 8.5,
-  "star_growth_acceleration": 1.5630252100840336,
-  "forks_7d": 12,
+  "stars_7d": 103,
+  "stars_30d": 268,
+  "stars_90d": 299,
+  "star_growth_rate_7d": 14.714285714285714,
+  "star_growth_rate_30d": 8.933333333333334,
+  "star_growth_acceleration": 1.6471215351812365,
+  "forks_7d": 13,
   "forks_30d": 39,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 316,
+  "snapshot_count": 317,
   "authenticity": {
-    "organic_confidence": 87.7,
+    "organic_confidence": 88.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "1,826 forks for 17,047 stars (10.7%)."
+        "detail": "1,826 forks for 17,062 stars (10.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.3,
+        "score": 79.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 24 stars (3 forks, 2.8x the daily average)."
+        "detail": "Largest 24h jump was 24 stars (3 forks, 2.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 76.0,
+        "score": 76.2,
         "weight": 0.12,
-        "detail": "182 open issues for 17,047 stars (1.1%)."
+        "detail": "184 open issues for 17,062 stars (1.1%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +103,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 182 open issues for 17,047 stars (1.1%).",
-      "Burst pattern: Largest 24h jump was 24 stars (3 forks, 2.8x the daily average).",
-      "Fork-to-star ratio: 1,826 forks for 17,047 stars (10.7%)."
+      "Issue engagement: 184 open issues for 17,062 stars (1.1%).",
+      "Burst pattern: Largest 24h jump was 24 stars (3 forks, 2.7x the daily average).",
+      "Fork-to-star ratio: 1,826 forks for 17,062 stars (10.7%)."
     ],
     "red_flags": []
   }

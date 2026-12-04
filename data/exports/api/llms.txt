@@ -1,9 +1,9 @@
 # Open Source AI Radar
 
-> Intelligence platform tracking 10,928 open-source AI repositories
-> (46,554,346 combined stars) with a three-axis score: Impact (40%),
+> Intelligence platform tracking 10,956 open-source AI repositories
+> (46,631,916 combined stars) with a three-axis score: Impact (40%),
 > Velocity (35%), Health (25%). Data refreshes daily via automated
-> GitHub Actions; last export 2026-12-03.
+> GitHub Actions; last export 2026-12-04.
 
 Unlike plain leaderboards, every project carries an explanation of WHY it
 trends: velocity vs its own baseline, breakout detection, anomaly checks,
@@ -11,7 +11,7 @@ and category momentum.
 
 ## Datasets (static JSON, no auth, CC-BY-4.0)
 
-- [All repos](https://radar.bharatdn.com/api/repos.json): 10,928 records — name, description, language, license, stars, forks, timestamps
+- [All repos](https://radar.bharatdn.com/api/repos.json): 10,956 records — name, description, language, license, stars, forks, timestamps
 - [Top ranked](https://radar.bharatdn.com/api/top.json): highest radar scores with axis breakdowns
 - [Trending](https://radar.bharatdn.com/api/trending.json): sorted by velocity (stars/day momentum)
 - [Hidden gems](https://radar.bharatdn.com/api/gems.json): low-star, high-velocity emerging projects
@@ -21,37 +21,37 @@ and category momentum.
 - [Stats](https://radar.bharatdn.com/api/stats.json): summary counts
 - [RSS feed](https://radar.bharatdn.com/api/feed.xml): top 20 trending projects
 
-## Categories (2026-12-03)
+## Categories (2026-12-04)
 
-- [AI Coding Tools](https://radar.bharatdn.com/api/categories.json): 2222 projects, trend declining
-- [MCP](https://radar.bharatdn.com/api/categories.json): 1319 projects, trend declining
+- [AI Coding Tools](https://radar.bharatdn.com/api/categories.json): 2229 projects, trend declining
+- [MCP](https://radar.bharatdn.com/api/categories.json): 1323 projects, trend declining
 - [AI Agents](https://radar.bharatdn.com/api/categories.json): 1939 projects, trend declining
-- [Local AI](https://radar.bharatdn.com/api/categories.json): 1278 projects, trend declining
+- [Local AI](https://radar.bharatdn.com/api/categories.json): 1282 projects, trend declining
 - [Generative AI](https://radar.bharatdn.com/api/categories.json): 318 projects, trend declining
-- [RAG](https://radar.bharatdn.com/api/categories.json): 880 projects, trend declining
-- [Evaluation & Benchmarks](https://radar.bharatdn.com/api/categories.json): 126 projects, trend declining
-- [Multimodal AI](https://radar.bharatdn.com/api/categories.json): 162 projects, trend declining
-- [LLM Frameworks](https://radar.bharatdn.com/api/categories.json): 1429 projects, trend declining
+- [RAG](https://radar.bharatdn.com/api/categories.json): 881 projects, trend declining
+- [Evaluation & Benchmarks](https://radar.bharatdn.com/api/categories.json): 127 projects, trend declining
+- [Multimodal AI](https://radar.bharatdn.com/api/categories.json): 164 projects, trend declining
+- [LLM Frameworks](https://radar.bharatdn.com/api/categories.json): 1432 projects, trend declining
 - [AI Infrastructure](https://radar.bharatdn.com/api/categories.json): 693 projects, trend declining
 - [AI Safety & Alignment](https://radar.bharatdn.com/api/categories.json): 103 projects, trend declining
 
 ## Top projects right now
 
-- [ZhuLinsen/daily_stock_analysis](https://radar.bharatdn.com/project/ZhuLinsen/daily_stock_analysis): 75,816 stars, radar 83.2/100 — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system wi
-- [BaaRai/ARTEX](https://radar.bharatdn.com/project/BaaRai/ARTEX): 30,653 stars, radar 82.8/100 — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin
-- [morluto/rea](https://radar.bharatdn.com/project/morluto/rea): 488,111 stars, radar 82.1/100 — Reverse engineer anything with agents, from app behavior down to native binaries.
-- [nanocoai/nanoclaw](https://radar.bharatdn.com/project/nanocoai/nanoclaw): 31,208 stars, radar 81.8/100 — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own c
-- [claude-code-best/claude-code](https://radar.bharatdn.com/project/claude-code-best/claude-code): 23,558 stars, radar 81.6/100 — 原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复
-- [paperclipai/paperclip](https://radar.bharatdn.com/project/paperclipai/paperclip): 119,138 stars, radar 81.2/100 — The open-source app everyone uses to manage agents at work
-- [career-ops-hq/career-ops](https://radar.bharatdn.com/project/career-ops-hq/career-ops): 86,289 stars, radar 81.0/100 — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV 
-- [cheaper-inference/OmniRoute](https://radar.bharatdn.com/project/cheaper-inference/OmniRoute): 91,977 stars, radar 80.9/100 — OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers 
-- [pingdotgg/t3code](https://radar.bharatdn.com/project/pingdotgg/t3code): 88,144 stars, radar 80.8/100 — The best way to control Claude Code, Codex and more from any computer or phone
-- [koala73/worldmonitor](https://radar.bharatdn.com/project/koala73/worldmonitor): 91,447 stars, radar 80.8/100 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co
-- [openclaw/openclaw](https://radar.bharatdn.com/project/openclaw/openclaw): 395,608 stars, radar 80.6/100 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-- [HKUDS/nanobot](https://radar.bharatdn.com/project/HKUDS/nanobot): 50,524 stars, radar 80.5/100 — Your lightweight open-source personal agent.
-- [NanmiCoder/cc-haha](https://radar.bharatdn.com/project/NanmiCoder/cc-haha): 15,711 stars, radar 80.5/100 — 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微
-- [huggingface/transformers](https://radar.bharatdn.com/project/huggingface/transformers): 169,571 stars, radar 80.4/100 — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text,
-- [VoltAgent/awesome-design-md](https://radar.bharatdn.com/project/VoltAgent/awesome-design-md): 131,939 stars, radar 80.4/100 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project
+- [ZhuLinsen/daily_stock_analysis](https://radar.bharatdn.com/project/ZhuLinsen/daily_stock_analysis): 75,906 stars, radar 83.2/100 — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system wi
+- [BaaRai/ARTEX](https://radar.bharatdn.com/project/BaaRai/ARTEX): 31,634 stars, radar 82.8/100 — ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin
+- [morluto/rea](https://radar.bharatdn.com/project/morluto/rea): 488,904 stars, radar 82.1/100 — Reverse engineer anything with agents, from app behavior down to native binaries.
+- [nanocoai/nanoclaw](https://radar.bharatdn.com/project/nanocoai/nanoclaw): 31,216 stars, radar 81.8/100 — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own c
+- [claude-code-best/claude-code](https://radar.bharatdn.com/project/claude-code-best/claude-code): 23,565 stars, radar 81.6/100 — 原汁原昧 Claude Code 可运行,可构建, 可调试版; 生产级工程化, 企业级可靠性; 安全无毒, 内存泄露修复
+- [paperclipai/paperclip](https://radar.bharatdn.com/project/paperclipai/paperclip): 119,318 stars, radar 81.2/100 — The open-source app everyone uses to manage agents at work
+- [career-ops-hq/career-ops](https://radar.bharatdn.com/project/career-ops-hq/career-ops): 86,415 stars, radar 81.0/100 — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV 
+- [cheaper-inference/OmniRoute](https://radar.bharatdn.com/project/cheaper-inference/OmniRoute): 92,125 stars, radar 80.9/100 — OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers 
+- [pingdotgg/t3code](https://radar.bharatdn.com/project/pingdotgg/t3code): 88,882 stars, radar 80.8/100 — The best way to control Claude Code, Codex and more from any computer or phone
+- [koala73/worldmonitor](https://radar.bharatdn.com/project/koala73/worldmonitor): 91,470 stars, radar 80.8/100 — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, co
+- [openclaw/openclaw](https://radar.bharatdn.com/project/openclaw/openclaw): 395,633 stars, radar 80.6/100 — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+- [HKUDS/nanobot](https://radar.bharatdn.com/project/HKUDS/nanobot): 50,541 stars, radar 80.5/100 — Your lightweight open-source personal agent.
+- [NanmiCoder/cc-haha](https://radar.bharatdn.com/project/NanmiCoder/cc-haha): 15,717 stars, radar 80.5/100 — 本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微
+- [huggingface/transformers](https://radar.bharatdn.com/project/huggingface/transformers): 169,613 stars, radar 80.4/100 — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text,
+- [VoltAgent/awesome-design-md](https://radar.bharatdn.com/project/VoltAgent/awesome-design-md): 132,331 stars, radar 80.4/100 — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project
 
 ## Scoring model
 

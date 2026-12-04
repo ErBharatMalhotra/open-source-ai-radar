@@ -4,37 +4,58 @@
   "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 9701,
-  "forks": 913,
-  "open_issues": 15,
+  "topics": [
+    "pytorch",
+    "llm",
+    "artificial-intelligence",
+    "machine-learning",
+    "whisper",
+    "inference",
+    "openai-api",
+    "gemma",
+    "llamacpp",
+    "vllm",
+    "qwen",
+    "diffusers",
+    "glm",
+    "glm-5-3",
+    "kimi",
+    "kimi-k3",
+    "llama-cpp",
+    "sglang",
+    "transformers",
+    "mlx"
+  ],
+  "stars": 9704,
+  "forks": 914,
+  "open_issues": 11,
   "watchers": 57,
   "created_at": "2023-06-14T07:05:04Z",
-  "pushed_at": "2026-12-04T04:03:12Z",
+  "pushed_at": "2026-12-04T16:50:17Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/xorbitsai.png",
-  "radar_score": 69.04,
-  "impact": 90.29,
-  "velocity": 52.39,
-  "health": 58.35,
-  "global_percentile": 24.43,
+  "radar_score": 70.55,
+  "impact": 90.3,
+  "velocity": 52.82,
+  "health": 63.75,
+  "global_percentile": 26.43,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Open-source inference platform for language, vision, embedding, reranking, image, audio, and video models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
   "maturity": "Unknown",
-  "stars_7d": 15,
-  "stars_30d": 50,
-  "stars_90d": 78,
-  "star_growth_rate_7d": 3.75,
-  "star_growth_rate_30d": 1.6666666666666667,
-  "star_growth_acceleration": 2.25,
-  "forks_7d": 5,
-  "forks_30d": 17,
+  "stars_7d": 30,
+  "stars_30d": 64,
+  "stars_90d": 97,
+  "star_growth_rate_7d": 4.285714285714286,
+  "star_growth_rate_30d": 2.1333333333333333,
+  "star_growth_acceleration": 2.0089285714285716,
+  "forks_7d": 8,
+  "forks_30d": 22,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 224,
+  "snapshot_count": 225,
   "authenticity": {
-    "organic_confidence": 85.6,
+    "organic_confidence": 86.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.9,
         "weight": 0.22,
-        "detail": "913 forks for 9,701 stars (9.4%)."
+        "detail": "914 forks for 9,704 stars (9.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.8,
+        "score": 94.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 3 stars (1 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 3 stars (1 forks, 1.5x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 40.5,
+        "score": 36.3,
         "weight": 0.12,
-        "detail": "15 open issues for 9,701 stars (0.2%)."
+        "detail": "11 open issues for 9,704 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,10 +103,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 913 forks for 9,701 stars (9.4%).",
+      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 1.5x the daily average).",
+      "Fork-to-star ratio: 914 forks for 9,704 stars (9.4%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 11 open issues for 9,704 stars (0.1%)."
+    ]
   }
 }

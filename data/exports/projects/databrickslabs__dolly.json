@@ -4,9 +4,14 @@
   "description": "Databricks\u2019 Dolly, a large language model trained on the Databricks Machine Learning Platform",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "databricks",
+    "gpt",
+    "chatbot",
+    "dolly"
+  ],
   "stars": 10802,
-  "forks": 1125,
+  "forks": 1124,
   "open_issues": 5,
   "watchers": 131,
   "created_at": "2023-03-24T16:15:53Z",
@@ -14,25 +19,25 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/databrickslabs.png",
   "radar_score": 58.46,
-  "impact": 92.24,
+  "impact": 92.26,
   "velocity": 37.78,
   "health": 33.35,
-  "global_percentile": 0.57,
+  "global_percentile": 1.43,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "Databricks\u2019 Dolly, a large language model trained on the Databricks Machine Learning Platform",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": -4,
-  "stars_90d": 1,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": -0.18181818181818182,
+  "stars_7d": -4,
+  "stars_30d": -7,
+  "stars_90d": -3,
+  "star_growth_rate_7d": -0.5714285714285714,
+  "star_growth_rate_30d": -0.25925925925925924,
   "star_growth_acceleration": 1.0,
   "forks_7d": -1,
   "forks_30d": -4,
-  "days_since_last_push": 1247,
-  "freshness_score": 3.8401466576407195e-06,
-  "snapshot_count": 45,
+  "days_since_last_push": 1253,
+  "freshness_score": 3.6165139259281224e-06,
+  "snapshot_count": 46,
   "authenticity": {
     "organic_confidence": 76.5,
     "verdict": "likely_organic",
@@ -43,7 +48,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "1,125 forks for 10,802 stars (10.4%)."
+        "detail": "1,124 forks for 10,802 stars (10.4%)."
       },
       {
         "key": "burst",
@@ -78,15 +83,15 @@
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 1252 days ago."
+        "detail": "Last push 1253 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,125 forks for 10,802 stars (10.4%).",
+      "Fork-to-star ratio: 1,124 forks for 10,802 stars (10.4%).",
       "Burst pattern: Largest 24h jump was 1 stars (0 forks, 1.0x the daily average)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 1252 days ago.",
+      "Maintenance cadence: Last push 1253 days ago.",
       "Issue engagement: 5 open issues for 10,802 stars (0.0%)."
     ]
   }

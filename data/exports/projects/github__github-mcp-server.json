@@ -4,9 +4,13 @@
   "description": "GitHub's official MCP Server",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
-  "stars": 34988,
-  "forks": 5474,
+  "topics": [
+    "github",
+    "mcp",
+    "mcp-server"
+  ],
+  "stars": 34991,
+  "forks": 5476,
   "open_issues": 256,
   "watchers": 420,
   "created_at": "2025-03-04T16:42:04Z",
@@ -17,22 +21,22 @@
   "impact": 97.75,
   "velocity": 68.32,
   "health": 63.75,
-  "global_percentile": 88.14,
+  "global_percentile": 87.86,
   "category": "MCP",
   "sub_category": "server",
   "summary": "GitHub's official MCP Server",
   "maturity": "Unknown",
-  "stars_7d": 192,
-  "stars_30d": 699,
-  "stars_90d": 699,
-  "star_growth_rate_7d": 27.428571428571427,
-  "star_growth_rate_30d": 24.964285714285715,
-  "star_growth_acceleration": 1.0987124463519313,
-  "forks_7d": 48,
-  "forks_30d": 181,
+  "stars_7d": 189,
+  "stars_30d": 706,
+  "stars_90d": 706,
+  "star_growth_rate_7d": 27.0,
+  "star_growth_rate_30d": 25.214285714285715,
+  "star_growth_acceleration": 1.0708215297450425,
+  "forks_7d": 44,
+  "forks_30d": 182,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 392,
+  "snapshot_count": 393,
   "authenticity": {
     "organic_confidence": 92.6,
     "verdict": "organic",
@@ -43,12 +47,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "5,475 forks for 34,983 stars (15.7%)."
+        "detail": "5,476 forks for 34,991 stars (15.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 96.7,
+        "score": 96.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 33 stars (8 forks, 1.3x the daily average)."
       },
@@ -69,9 +73,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 67.0,
+        "score": 66.9,
         "weight": 0.12,
-        "detail": "256 open issues for 34,983 stars (0.7%)."
+        "detail": "256 open issues for 34,991 stars (0.7%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +87,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 33 stars (8 forks, 1.3x the daily average).",
-      "Fork-to-star ratio: 5,475 forks for 34,983 stars (15.7%).",
+      "Fork-to-star ratio: 5,476 forks for 34,991 stars (15.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

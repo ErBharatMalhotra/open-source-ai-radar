@@ -4,7 +4,22 @@
   "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "attention-mechanism",
+    "deep-learning",
+    "gpt",
+    "gpt-2",
+    "gpt-3",
+    "language-model",
+    "linear-attention",
+    "lstm",
+    "pytorch",
+    "rnn",
+    "transformer",
+    "transformers",
+    "rwkv",
+    "chatgpt"
+  ],
   "stars": 14795,
   "forks": 1028,
   "open_issues": 127,
@@ -13,26 +28,26 @@
   "pushed_at": "2026-11-04T10:19:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/BlinkDL.png",
-  "radar_score": 67.54,
-  "impact": 93.07,
-  "velocity": 47.37,
-  "health": 54.93,
-  "global_percentile": 11.57,
+  "radar_score": 66.37,
+  "impact": 93.08,
+  "velocity": 44.36,
+  "health": 54.45,
+  "global_percentile": 8.14,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infini",
   "maturity": "Unknown",
-  "stars_7d": 1,
-  "stars_30d": 25,
-  "stars_90d": 66,
-  "star_growth_rate_7d": 0.14285714285714285,
-  "star_growth_rate_30d": 0.8333333333333334,
-  "star_growth_acceleration": 0.1714285714285714,
+  "stars_7d": -3,
+  "stars_30d": 24,
+  "stars_90d": 64,
+  "star_growth_rate_7d": -0.42857142857142855,
+  "star_growth_rate_30d": 0.8,
+  "star_growth_acceleration": -0.5357142857142857,
   "forks_7d": -1,
   "forks_30d": 2,
-  "days_since_last_push": 29,
-  "freshness_score": 0.7482635675785653,
-  "snapshot_count": 148,
+  "days_since_last_push": 31,
+  "freshness_score": 0.7334469562242892,
+  "snapshot_count": 149,
   "authenticity": {
     "organic_confidence": 72.1,
     "verdict": "likely_organic",
@@ -43,7 +58,7 @@
         "label": "Fork-to-star ratio",
         "score": 89.0,
         "weight": 0.22,
-        "detail": "1,028 forks for 14,796 stars (6.9%)."
+        "detail": "1,028 forks for 14,795 stars (6.9%)."
       },
       {
         "key": "burst",
@@ -71,19 +86,19 @@
         "label": "Issue engagement",
         "score": 70.8,
         "weight": 0.12,
-        "detail": "127 open issues for 14,796 stars (0.9%)."
+        "detail": "127 open issues for 14,795 stars (0.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.0,
+        "score": 84.8,
         "weight": 0.1,
-        "detail": "Last push 30 days ago."
+        "detail": "Last push 31 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 30 days ago.",
-      "Fork-to-star ratio: 1,028 forks for 14,796 stars (6.9%)."
+      "Maintenance cadence: Last push 31 days ago.",
+      "Fork-to-star ratio: 1,028 forks for 14,795 stars (6.9%)."
     ],
     "red_flags": []
   }

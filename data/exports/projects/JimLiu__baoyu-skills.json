@@ -4,8 +4,13 @@
   "description": "",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 28230,
+  "topics": [
+    "agent-skills",
+    "claude-skills",
+    "codex-skills",
+    "openclaw-skills"
+  ],
+  "stars": 28231,
   "forks": 3054,
   "open_issues": 3,
   "watchers": 110,
@@ -13,28 +18,28 @@
   "pushed_at": "2026-11-20T05:47:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/JimLiu.png",
-  "radar_score": 71.76,
+  "radar_score": 70.9,
   "impact": 95.63,
-  "velocity": 57.44,
-  "health": 53.61,
-  "global_percentile": 24.86,
+  "velocity": 55.19,
+  "health": 53.31,
+  "global_percentile": 22.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "",
   "maturity": "Unknown",
-  "stars_7d": 307,
-  "stars_30d": 954,
-  "stars_90d": 1032,
-  "star_growth_rate_7d": 43.857142857142854,
-  "star_growth_rate_30d": 31.8,
-  "star_growth_acceleration": 1.3791554357592093,
-  "forks_7d": 30,
-  "forks_30d": 79,
-  "days_since_last_push": 14,
-  "freshness_score": 0.8693582353988059,
-  "snapshot_count": 316,
+  "stars_7d": 298,
+  "stars_30d": 951,
+  "stars_90d": 1027,
+  "star_growth_rate_7d": 42.57142857142857,
+  "star_growth_rate_30d": 31.7,
+  "star_growth_acceleration": 1.3429472735466426,
+  "forks_7d": 33,
+  "forks_30d": 82,
+  "days_since_last_push": 15,
+  "freshness_score": 0.8607079764250578,
+  "snapshot_count": 317,
   "authenticity": {
-    "organic_confidence": 80.5,
+    "organic_confidence": 80.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +48,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.8,
         "weight": 0.22,
-        "detail": "3,050 forks for 28,223 stars (10.8%)."
+        "detail": "3,054 forks for 28,231 stars (10.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.1,
+        "score": 84.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 72 stars (8 forks, 2.3x the daily average)."
+        "detail": "Largest 24h jump was 72 stars (8 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,23 +76,23 @@
         "label": "Issue engagement",
         "score": 26.1,
         "weight": 0.12,
-        "detail": "3 open issues for 28,223 stars (0.0%)."
+        "detail": "3 open issues for 28,231 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 92.0,
+        "score": 91.5,
         "weight": 0.1,
-        "detail": "Last push 14 days ago."
+        "detail": "Last push 15 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 72 stars (8 forks, 2.3x the daily average).",
-      "Maintenance cadence: Last push 14 days ago.",
-      "Fork-to-star ratio: 3,050 forks for 28,223 stars (10.8%)."
+      "Burst pattern: Largest 24h jump was 72 stars (8 forks, 2.4x the daily average).",
+      "Maintenance cadence: Last push 15 days ago.",
+      "Fork-to-star ratio: 3,054 forks for 28,231 stars (10.8%)."
     ],
     "red_flags": [
-      "Issue engagement: 3 open issues for 28,223 stars (0.0%)."
+      "Issue engagement: 3 open issues for 28,231 stars (0.0%)."
     ]
   }
 }

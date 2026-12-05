@@ -4,8 +4,16 @@
   "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 29343,
+  "topics": [
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cli",
+    "plugin",
+    "statusline",
+    "typescript"
+  ],
+  "stars": 29342,
   "forks": 1354,
   "open_issues": 7,
   "watchers": 37,
@@ -13,28 +21,28 @@
   "pushed_at": "2026-12-05T05:23:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jarrodwatts.png",
-  "radar_score": 72.96,
-  "impact": 92.93,
-  "velocity": 63.84,
+  "radar_score": 72.89,
+  "impact": 92.98,
+  "velocity": 63.56,
   "health": 53.8,
-  "global_percentile": 30.71,
+  "global_percentile": 30.57,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "maturity": "Unknown",
-  "stars_7d": 31,
-  "stars_30d": 245,
-  "stars_90d": 269,
-  "star_growth_rate_7d": 4.428571428571429,
-  "star_growth_rate_30d": 8.166666666666666,
-  "star_growth_acceleration": 0.5422740524781342,
-  "forks_7d": 5,
+  "stars_7d": 24,
+  "stars_30d": 240,
+  "stars_90d": 267,
+  "star_growth_rate_7d": 3.4285714285714284,
+  "star_growth_rate_30d": 8.0,
+  "star_growth_acceleration": 0.42857142857142855,
+  "forks_7d": 4,
   "forks_30d": 23,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 322,
+  "snapshot_count": 323,
   "authenticity": {
-    "organic_confidence": 75.4,
+    "organic_confidence": 75.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +56,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.3,
+        "score": 84.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 18 stars (2 forks, 2.3x the daily average)."
+        "detail": "Largest 24h jump was 18 stars (2 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +77,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 27.7,
+        "score": 27.4,
         "weight": 0.12,
-        "detail": "8 open issues for 29,342 stars (0.0%)."
+        "detail": "7 open issues for 29,342 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +91,11 @@
     ],
     "reasons": [
       "Fork-to-star ratio: 1,354 forks for 29,342 stars (4.6%).",
-      "Burst pattern: Largest 24h jump was 18 stars (2 forks, 2.3x the daily average).",
+      "Burst pattern: Largest 24h jump was 18 stars (2 forks, 2.4x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 8 open issues for 29,342 stars (0.0%)."
+      "Issue engagement: 7 open issues for 29,342 stars (0.0%)."
     ]
   }
 }

@@ -4,37 +4,43 @@
   "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 15202,
+  "topics": [
+    "blackwell",
+    "cuda",
+    "moe",
+    "pytorch",
+    "llm-serving"
+  ],
+  "stars": 15203,
   "forks": 3001,
-  "open_issues": 781,
+  "open_issues": 780,
   "watchers": 117,
   "created_at": "2023-08-16T17:14:27Z",
-  "pushed_at": "2026-12-05T09:33:45Z",
+  "pushed_at": "2026-12-05T12:43:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 74.45,
-  "impact": 94.35,
-  "velocity": 64.07,
+  "radar_score": 74.46,
+  "impact": 94.36,
+  "velocity": 64.08,
   "health": 57.15,
-  "global_percentile": 42.86,
+  "global_percentile": 43.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execut",
   "maturity": "Unknown",
-  "stars_7d": 62,
-  "stars_30d": 201,
-  "stars_90d": 201,
-  "star_growth_rate_7d": 8.857142857142858,
-  "star_growth_rate_30d": 6.7,
-  "star_growth_acceleration": 1.3219616204690832,
-  "forks_7d": 37,
-  "forks_30d": 95,
+  "stars_7d": 58,
+  "stars_30d": 198,
+  "stars_90d": 198,
+  "star_growth_rate_7d": 8.285714285714286,
+  "star_growth_rate_30d": 6.6,
+  "star_growth_acceleration": 1.2554112554112555,
+  "forks_7d": 36,
+  "forks_30d": 96,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 343,
+  "snapshot_count": 344,
   "authenticity": {
-    "organic_confidence": 94.5,
+    "organic_confidence": 94.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +49,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.1,
         "weight": 0.22,
-        "detail": "3,000 forks for 15,201 stars (19.7%)."
+        "detail": "3,001 forks for 15,203 stars (19.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 86.2,
+        "score": 85.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 14 stars (2 forks, 2.3x the daily average)."
       },
@@ -71,7 +77,7 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "782 open issues for 15,201 stars (5.1%)."
+        "detail": "780 open issues for 15,203 stars (5.1%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +89,8 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 14 stars (2 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 3,000 forks for 15,201 stars (19.7%).",
-      "Issue engagement: 782 open issues for 15,201 stars (5.1%)."
+      "Fork-to-star ratio: 3,001 forks for 15,203 stars (19.7%).",
+      "Issue engagement: 780 open issues for 15,203 stars (5.1%)."
     ],
     "red_flags": []
   }

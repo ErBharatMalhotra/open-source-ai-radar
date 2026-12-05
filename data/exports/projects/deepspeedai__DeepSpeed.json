@@ -4,7 +4,21 @@
   "description": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "deep-learning",
+    "pytorch",
+    "gpu",
+    "machine-learning",
+    "billion-parameters",
+    "data-parallelism",
+    "model-parallelism",
+    "inference",
+    "pipeline-parallelism",
+    "compression",
+    "mixture-of-experts",
+    "trillion-parameters",
+    "zero"
+  ],
   "stars": 43387,
   "forks": 5109,
   "open_issues": 1231,
@@ -17,24 +31,24 @@
   "impact": 98.08,
   "velocity": 64.26,
   "health": 63.75,
-  "global_percentile": 74.14,
+  "global_percentile": 74.0,
   "category": "AI Infrastructure",
   "sub_category": "model serving",
   "summary": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
   "maturity": "Unknown",
-  "stars_7d": 21,
-  "stars_30d": 93,
-  "stars_90d": 93,
-  "star_growth_rate_7d": 3.0,
-  "star_growth_rate_30d": 3.1,
-  "star_growth_acceleration": 0.9677419354838709,
-  "forks_7d": 19,
-  "forks_30d": 45,
+  "stars_7d": 17,
+  "stars_30d": 92,
+  "stars_90d": 92,
+  "star_growth_rate_7d": 2.4285714285714284,
+  "star_growth_rate_30d": 3.066666666666667,
+  "star_growth_acceleration": 0.7919254658385092,
+  "forks_7d": 17,
+  "forks_30d": 46,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 328,
+  "snapshot_count": 329,
   "authenticity": {
-    "organic_confidence": 88.3,
+    "organic_confidence": 88.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +57,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.6,
         "weight": 0.22,
-        "detail": "5,108 forks for 43,388 stars (11.8%)."
+        "detail": "5,109 forks for 43,387 stars (11.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 70.8,
+        "score": 71.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 10 stars (7 forks, 3.4x the daily average)."
+        "detail": "Largest 24h jump was 10 stars (7 forks, 3.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +85,7 @@
         "label": "Issue engagement",
         "score": 92.8,
         "weight": 0.12,
-        "detail": "1,231 open issues for 43,388 stars (2.8%)."
+        "detail": "1,231 open issues for 43,387 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +96,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 1,231 open issues for 43,388 stars (2.8%).",
-      "Fork-to-star ratio: 5,108 forks for 43,388 stars (11.8%).",
+      "Issue engagement: 1,231 open issues for 43,387 stars (2.8%).",
+      "Fork-to-star ratio: 5,109 forks for 43,387 stars (11.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

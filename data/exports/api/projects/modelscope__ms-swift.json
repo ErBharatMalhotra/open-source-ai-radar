@@ -4,37 +4,57 @@
   "description": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llm",
+    "lora",
+    "sft",
+    "multimodal",
+    "peft",
+    "liger",
+    "embedding",
+    "grpo",
+    "megatron",
+    "qwen3",
+    "reranker",
+    "moe",
+    "qwen3-vl",
+    "qwen3-omni",
+    "deepseek",
+    "glm",
+    "kimi",
+    "qwen",
+    "jev"
+  ],
   "stars": 16236,
-  "forks": 1853,
-  "open_issues": 414,
+  "forks": 1854,
+  "open_issues": 416,
   "watchers": 55,
   "created_at": "2023-08-01T15:06:39Z",
   "pushed_at": "2026-12-04T16:50:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/modelscope.png",
-  "radar_score": 74.73,
-  "impact": 92.89,
+  "radar_score": 74.74,
+  "impact": 92.9,
   "velocity": 61.83,
   "health": 63.75,
-  "global_percentile": 53.0,
+  "global_percentile": 46.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
   "maturity": "Unknown",
-  "stars_7d": 55,
-  "stars_30d": 207,
+  "stars_7d": 52,
+  "stars_30d": 200,
   "stars_90d": 251,
-  "star_growth_rate_7d": 7.857142857142857,
-  "star_growth_rate_30d": 6.9,
-  "star_growth_acceleration": 1.1387163561076603,
-  "forks_7d": 18,
-  "forks_30d": 68,
+  "star_growth_rate_7d": 7.428571428571429,
+  "star_growth_rate_30d": 6.666666666666667,
+  "star_growth_acceleration": 1.1142857142857143,
+  "forks_7d": 19,
+  "forks_30d": 69,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 298,
+  "snapshot_count": 299,
   "authenticity": {
-    "organic_confidence": 93.6,
+    "organic_confidence": 95.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +63,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "1,853 forks for 16,236 stars (11.4%)."
+        "detail": "1,854 forks for 16,236 stars (11.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 86.2,
+        "score": 90.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 15 stars (3 forks, 2.3x the daily average)."
+        "detail": "Largest 24h jump was 12 stars (1 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +89,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 91.8,
+        "score": 91.9,
         "weight": 0.12,
-        "detail": "414 open issues for 16,236 stars (2.5%)."
+        "detail": "416 open issues for 16,236 stars (2.6%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +102,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 15 stars (3 forks, 2.3x the daily average).",
-      "Issue engagement: 414 open issues for 16,236 stars (2.5%).",
-      "Fork-to-star ratio: 1,853 forks for 16,236 stars (11.4%)."
+      "Burst pattern: Largest 24h jump was 12 stars (1 forks, 1.9x the daily average).",
+      "Issue engagement: 416 open issues for 16,236 stars (2.6%).",
+      "Fork-to-star ratio: 1,854 forks for 16,236 stars (11.4%)."
     ],
     "red_flags": []
   }

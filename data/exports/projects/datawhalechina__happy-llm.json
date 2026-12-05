@@ -4,7 +4,11 @@
   "description": "\ud83d\udcda \u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u5927\u6a21\u578b",
   "language": "Jupyter Notebook",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agent",
+    "llm",
+    "rag"
+  ],
   "stars": 35213,
   "forks": 3349,
   "open_issues": 57,
@@ -17,38 +21,38 @@
   "impact": 96.1,
   "velocity": 52.16,
   "health": 40.01,
-  "global_percentile": 14.43,
+  "global_percentile": 8.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\ud83d\udcda \u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u5927\u6a21\u578b",
   "maturity": "Unknown",
-  "stars_7d": 101,
-  "stars_30d": 464,
-  "stars_90d": 558,
-  "star_growth_rate_7d": 14.428571428571429,
-  "star_growth_rate_30d": 15.466666666666667,
-  "star_growth_acceleration": 0.9328817733990148,
+  "stars_7d": 96,
+  "stars_30d": 457,
+  "stars_90d": 554,
+  "star_growth_rate_7d": 13.714285714285714,
+  "star_growth_rate_30d": 15.233333333333333,
+  "star_growth_acceleration": 0.9002813379180994,
   "forks_7d": 23,
-  "forks_30d": 65,
+  "forks_30d": 64,
   "days_since_last_push": 118,
   "freshness_score": 0.30727873860113125,
-  "snapshot_count": 292,
+  "snapshot_count": 293,
   "authenticity": {
-    "organic_confidence": 80.1,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 79.9,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 98.2,
         "weight": 0.22,
-        "detail": "3,349 forks for 35,214 stars (9.5%)."
+        "detail": "3,349 forks for 35,213 stars (9.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.3,
+        "score": 89.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 30 stars (11 forks, 2.0x the daily average)."
       },
@@ -71,7 +75,7 @@
         "label": "Issue engagement",
         "score": 41.2,
         "weight": 0.12,
-        "detail": "57 open issues for 35,214 stars (0.2%)."
+        "detail": "57 open issues for 35,213 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +87,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 30 stars (11 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 3,349 forks for 35,214 stars (9.5%)."
+      "Fork-to-star ratio: 3,349 forks for 35,213 stars (9.5%)."
     ],
     "red_flags": []
   }

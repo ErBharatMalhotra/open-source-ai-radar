@@ -4,37 +4,50 @@
   "description": "Self-hosted, plugin-based server management.",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "docker",
+    "self-hosted",
+    "ssh",
+    "termix",
+    "rdp",
+    "terminal",
+    "vnc",
+    "homelab",
+    "plugins",
+    "remote-desktop",
+    "server-management",
+    "sftp"
+  ],
   "stars": 16185,
-  "forks": 789,
+  "forks": 788,
   "open_issues": 26,
   "watchers": 51,
   "created_at": "2024-11-25T02:46:36Z",
   "pushed_at": "2026-12-04T15:04:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Termix-SSH.png",
-  "radar_score": 71.99,
+  "radar_score": 72.78,
   "impact": 91.36,
-  "velocity": 59.52,
-  "health": 58.46,
-  "global_percentile": 26.43,
+  "velocity": 61.23,
+  "health": 59.2,
+  "global_percentile": 29.43,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Self-hosted, plugin-based server management.",
   "maturity": "Unknown",
-  "stars_7d": 54,
-  "stars_30d": 369,
-  "stars_90d": 369,
-  "star_growth_rate_7d": 7.714285714285714,
-  "star_growth_rate_30d": 12.3,
-  "star_growth_acceleration": 0.627177700348432,
-  "forks_7d": 7,
-  "forks_30d": 23,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 346,
+  "stars_7d": 52,
+  "stars_30d": 370,
+  "stars_90d": 372,
+  "star_growth_rate_7d": 7.428571428571429,
+  "star_growth_rate_30d": 12.333333333333334,
+  "star_growth_acceleration": 0.6023166023166023,
+  "forks_7d": 8,
+  "forks_30d": 25,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 347,
   "authenticity": {
-    "organic_confidence": 77.6,
+    "organic_confidence": 77.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +56,14 @@
         "label": "Fork-to-star ratio",
         "score": 81.1,
         "weight": 0.22,
-        "detail": "788 forks for 16,179 stars (4.9%)."
+        "detail": "788 forks for 16,185 stars (4.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 84.8,
+        "score": 83.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 28 stars (2 forks, 2.3x the daily average)."
+        "detail": "Largest 24h jump was 28 stars (2 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,25 +82,23 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 39.2,
+        "score": 41.1,
         "weight": 0.12,
-        "detail": "23 open issues for 16,179 stars (0.1%)."
+        "detail": "26 open issues for 16,185 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 788 forks for 16,179 stars (4.9%).",
-      "Burst pattern: Largest 24h jump was 28 stars (2 forks, 2.3x the daily average).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Fork-to-star ratio: 788 forks for 16,185 stars (4.9%).",
+      "Burst pattern: Largest 24h jump was 28 stars (2 forks, 2.4x the daily average).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": [
-      "Issue engagement: 23 open issues for 16,179 stars (0.1%)."
-    ]
+    "red_flags": []
   }
 }

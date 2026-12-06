@@ -4,17 +4,38 @@
   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 157411,
-  "forks": 15141,
-  "open_issues": 854,
+  "topics": [
+    "claude-code",
+    "graphrag",
+    "knowledge-graph",
+    "codex",
+    "openclaw",
+    "skills",
+    "antigravity",
+    "gemini",
+    "leiden",
+    "rag",
+    "tree-sitter",
+    "ai-agents",
+    "ast",
+    "code-analysis",
+    "code-search",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "graphify"
+  ],
+  "stars": 157448,
+  "forks": 15148,
+  "open_issues": 860,
   "watchers": 441,
   "created_at": "2026-04-03T15:49:07Z",
   "pushed_at": "2026-12-05T17:45:45Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Graphify-Labs.png",
   "radar_score": 80.39,
-  "impact": 99.53,
+  "impact": 99.52,
   "velocity": 70.42,
   "health": 63.75,
   "global_percentile": 97.14,
@@ -22,17 +43,17 @@
   "sub_category": "cli tool",
   "summary": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
   "maturity": "Unknown",
-  "stars_7d": 3130,
-  "stars_30d": 13478,
-  "stars_90d": 13478,
-  "star_growth_rate_7d": 447.14285714285717,
-  "star_growth_rate_30d": 481.35714285714283,
-  "star_growth_acceleration": 0.9289212049265471,
-  "forks_7d": 294,
-  "forks_30d": 1372,
+  "stars_7d": 3065,
+  "stars_30d": 13445,
+  "stars_90d": 13445,
+  "star_growth_rate_7d": 437.85714285714283,
+  "star_growth_rate_30d": 480.17857142857144,
+  "star_growth_acceleration": 0.9118631461509854,
+  "forks_7d": 295,
+  "forks_30d": 1368,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 404,
+  "snapshot_count": 405,
   "why_trending": "Strong momentum with 2208 new stars this week. Above-average growth velocity. High developer adoption with 172 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
     "organic_confidence": 91.9,
@@ -44,14 +65,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "15,141 forks for 157,409 stars (9.6%)."
+        "detail": "15,148 forks for 157,448 stars (9.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 97.6,
+        "score": 97.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 600 stars (66 forks, 1.2x the daily average)."
+        "detail": "Largest 24h jump was 600 stars (66 forks, 1.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 61.3,
+        "score": 61.4,
         "weight": 0.12,
-        "detail": "854 open issues for 157,409 stars (0.5%)."
+        "detail": "860 open issues for 157,448 stars (0.5%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +104,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 600 stars (66 forks, 1.2x the daily average).",
-      "Fork-to-star ratio: 15,141 forks for 157,409 stars (9.6%).",
+      "Burst pattern: Largest 24h jump was 600 stars (66 forks, 1.3x the daily average).",
+      "Fork-to-star ratio: 15,148 forks for 157,448 stars (9.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -4,38 +4,59 @@
   "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 11066,
-  "forks": 1837,
-  "open_issues": 157,
+  "topics": [
+    "python",
+    "fine-tuning",
+    "gguf",
+    "huggingface",
+    "llm",
+    "lora",
+    "ollama",
+    "peft",
+    "qlora",
+    "cli",
+    "dpo",
+    "llmops",
+    "local-llm",
+    "machine-learning",
+    "sft",
+    "transformers",
+    "pytorch",
+    "consumer-gpu",
+    "local-ai",
+    "low-vram"
+  ],
+  "stars": 11071,
+  "forks": 1839,
+  "open_issues": 158,
   "watchers": 64,
   "created_at": "2026-02-20T11:05:01Z",
   "pushed_at": "2026-12-05T19:00:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/MakazhanAlpamys.png",
-  "radar_score": 77.88,
+  "radar_score": 77.8,
   "impact": 92.03,
-  "velocity": 71.81,
-  "health": 63.75,
-  "global_percentile": 77.0,
+  "velocity": 71.82,
+  "health": 63.38,
+  "global_percentile": 76.86,
   "category": "AI Infrastructure",
   "sub_category": "gpu management",
   "summary": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
   "maturity": "Unknown",
-  "stars_7d": 218,
-  "stars_30d": 869,
-  "stars_90d": 1442,
-  "star_growth_rate_7d": 31.142857142857142,
-  "star_growth_rate_30d": 28.966666666666665,
-  "star_growth_acceleration": 1.0751274042413284,
-  "forks_7d": 33,
-  "forks_30d": 154,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 184,
-  "why_trending": "Strong momentum with 218 new stars this week. Above-average growth velocity. High developer adoption with 33 new forks this week. Active in the AI Infrastructure category.",
+  "stars_7d": 144,
+  "stars_30d": 860,
+  "stars_90d": 1436,
+  "star_growth_rate_7d": 20.571428571428573,
+  "star_growth_rate_30d": 28.666666666666668,
+  "star_growth_acceleration": 0.717607973421927,
+  "forks_7d": 28,
+  "forks_30d": 155,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 185,
+  "why_trending": "Strong momentum with 144 new stars this week. Above-average growth velocity. High developer adoption with 28 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 88.1,
+    "organic_confidence": 87.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +65,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.7,
         "weight": 0.22,
-        "detail": "1,837 forks for 11,066 stars (16.6%)."
+        "detail": "1,839 forks for 11,071 stars (16.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.7,
+        "score": 75.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 80 stars (7 forks, 2.9x the daily average)."
+        "detail": "Largest 24h jump was 80 stars (7 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,22 +91,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 81.3,
+        "score": 81.4,
         "weight": 0.12,
-        "detail": "157 open issues for 11,066 stars (1.4%)."
+        "detail": "158 open issues for 11,071 stars (1.4%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 80 stars (7 forks, 2.9x the daily average).",
-      "Issue engagement: 157 open issues for 11,066 stars (1.4%).",
-      "Fork-to-star ratio: 1,837 forks for 11,066 stars (16.6%)."
+      "Burst pattern: Largest 24h jump was 80 stars (7 forks, 3.0x the daily average).",
+      "Issue engagement: 158 open issues for 11,071 stars (1.4%).",
+      "Fork-to-star ratio: 1,839 forks for 11,071 stars (16.6%)."
     ],
     "red_flags": []
   }

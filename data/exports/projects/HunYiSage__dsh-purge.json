@@ -43,9 +43,9 @@
   "snapshot_count": 15,
   "why_trending": "Strong momentum with 3397 new stars this week. Above-average growth velocity. High developer adoption with 877 new forks this week. Active in the AI Safety & Alignment category.",
   "authenticity": {
-    "organic_confidence": 84.7,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 76.3,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
@@ -57,9 +57,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 483 stars (109 forks, 0.7x the daily average)."
+        "detail": "History window too short."
       },
       {
         "key": "alignment",
@@ -92,8 +92,7 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 29 days ago.",
-      "Fork-to-star ratio: 4,813 forks for 20,441 stars (23.5%).",
-      "Burst pattern: Largest 24h jump was 483 stars (109 forks, 0.7x the daily average)."
+      "Fork-to-star ratio: 4,813 forks for 20,441 stars (23.5%)."
     ],
     "red_flags": [
       "Issue engagement: 11 open issues for 20,441 stars (0.1%)."

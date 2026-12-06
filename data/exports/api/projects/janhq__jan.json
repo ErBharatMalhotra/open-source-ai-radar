@@ -4,51 +4,60 @@
   "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
   "language": "Rust",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 46482,
-  "forks": 3339,
-  "open_issues": 383,
+  "topics": [
+    "llamacpp",
+    "localai",
+    "self-hosted",
+    "gpt",
+    "tauri",
+    "chatgpt",
+    "llm",
+    "open-source"
+  ],
+  "stars": 46484,
+  "forks": 3341,
+  "open_issues": 386,
   "watchers": 233,
   "created_at": "2023-08-17T02:17:10Z",
   "pushed_at": "2026-11-23T07:01:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/janhq.png",
-  "radar_score": 74.16,
+  "radar_score": 74.08,
   "impact": 97.52,
-  "velocity": 59.98,
-  "health": 56.63,
+  "velocity": 59.99,
+  "health": 56.32,
   "global_percentile": 40.29,
   "category": "Local AI",
   "sub_category": "",
   "summary": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
   "maturity": "Unknown",
-  "stars_7d": 216,
-  "stars_30d": 942,
-  "stars_90d": 942,
-  "star_growth_rate_7d": 30.857142857142858,
-  "star_growth_rate_30d": 32.48275862068966,
-  "star_growth_acceleration": 0.9499545040946314,
-  "forks_7d": 48,
-  "forks_30d": 181,
-  "days_since_last_push": 12,
-  "freshness_score": 0.8869204367171575,
-  "snapshot_count": 363,
+  "stars_7d": 224,
+  "stars_30d": 948,
+  "stars_90d": 948,
+  "star_growth_rate_7d": 32.0,
+  "star_growth_rate_30d": 32.689655172413794,
+  "star_growth_acceleration": 0.9789029535864979,
+  "forks_7d": 55,
+  "forks_30d": 187,
+  "days_since_last_push": 13,
+  "freshness_score": 0.8780954309205613,
+  "snapshot_count": 364,
   "authenticity": {
-    "organic_confidence": 82.1,
+    "organic_confidence": 82.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 89.8,
+        "score": 89.9,
         "weight": 0.22,
-        "detail": "3,335 forks for 46,469 stars (7.2%)."
+        "detail": "3,341 forks for 46,484 stars (7.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.7,
+        "score": 76.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 93 stars (24 forks, 2.9x the daily average)."
       },
@@ -69,22 +78,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 69.7,
+        "score": 69.9,
         "weight": 0.12,
-        "detail": "382 open issues for 46,469 stars (0.8%)."
+        "detail": "386 open issues for 46,484 stars (0.8%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 92.8,
+        "score": 92.4,
         "weight": 0.1,
-        "detail": "Last push 12 days ago."
+        "detail": "Last push 13 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 93 stars (24 forks, 2.9x the daily average).",
-      "Fork-to-star ratio: 3,335 forks for 46,469 stars (7.2%).",
-      "Maintenance cadence: Last push 12 days ago."
+      "Fork-to-star ratio: 3,341 forks for 46,484 stars (7.2%).",
+      "Maintenance cadence: Last push 13 days ago."
     ],
     "red_flags": []
   }

@@ -4,7 +4,26 @@
   "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "anns",
+    "nearest-neighbor-search",
+    "faiss",
+    "vector-search",
+    "image-search",
+    "hnsw",
+    "vector-database",
+    "embedding-database",
+    "embedding-store",
+    "vector-store",
+    "vector-similarity",
+    "embedding-similarity",
+    "distributed",
+    "golang",
+    "llm",
+    "cloud-native",
+    "diskann",
+    "rag"
+  ],
   "stars": 46817,
   "forks": 4359,
   "open_issues": 1084,
@@ -17,24 +36,24 @@
   "impact": 98.0,
   "velocity": 63.71,
   "health": 63.75,
-  "global_percentile": 71.71,
+  "global_percentile": 72.14,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
   "maturity": "Unknown",
-  "stars_7d": 63,
-  "stars_30d": 217,
-  "stars_90d": 246,
-  "star_growth_rate_7d": 9.0,
-  "star_growth_rate_30d": 7.233333333333333,
-  "star_growth_acceleration": 1.2442396313364055,
-  "forks_7d": 7,
-  "forks_30d": 28,
+  "stars_7d": 62,
+  "stars_30d": 214,
+  "stars_90d": 247,
+  "star_growth_rate_7d": 8.857142857142858,
+  "star_growth_rate_30d": 7.133333333333334,
+  "star_growth_acceleration": 1.2416555407209613,
+  "forks_7d": 9,
+  "forks_30d": 30,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 332,
+  "snapshot_count": 333,
   "authenticity": {
-    "organic_confidence": 94.0,
+    "organic_confidence": 94.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +62,12 @@
         "label": "Fork-to-star ratio",
         "score": 97.5,
         "weight": 0.22,
-        "detail": "4,357 forks for 46,817 stars (9.3%)."
+        "detail": "4,359 forks for 46,817 stars (9.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.8,
+        "score": 90.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 14 stars (1 forks, 2.0x the daily average)."
       },
@@ -84,7 +103,7 @@
     "reasons": [
       "Burst pattern: Largest 24h jump was 14 stars (1 forks, 2.0x the daily average).",
       "Issue engagement: 1,084 open issues for 46,817 stars (2.3%).",
-      "Fork-to-star ratio: 4,357 forks for 46,817 stars (9.3%)."
+      "Fork-to-star ratio: 4,359 forks for 46,817 stars (9.3%)."
     ],
     "red_flags": []
   }

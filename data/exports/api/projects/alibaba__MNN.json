@@ -4,7 +4,19 @@
   "description": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
   "language": "C++",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "mnn",
+    "convolution",
+    "vulkan",
+    "embedded-devices",
+    "winograd-algorithm",
+    "machine-learning",
+    "deep-learning",
+    "ml",
+    "arm",
+    "llm",
+    "transformer"
+  ],
   "stars": 16724,
   "forks": 2565,
   "open_issues": 56,
@@ -13,28 +25,28 @@
   "pushed_at": "2026-12-03T01:40:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
-  "radar_score": 72.66,
+  "radar_score": 72.67,
   "impact": 95.15,
-  "velocity": 54.11,
+  "velocity": 54.14,
   "health": 62.65,
-  "global_percentile": 29.0,
+  "global_percentile": 29.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "MNN: A blazing-fast, lightweight inference engine battle-tested by Alibaba, powering high-performance on-device LLMs and Edge AI.",
   "maturity": "Unknown",
-  "stars_7d": 81,
-  "stars_30d": 364,
-  "stars_90d": 398,
-  "star_growth_rate_7d": 11.571428571428571,
-  "star_growth_rate_30d": 12.133333333333333,
-  "star_growth_acceleration": 0.9536891679748822,
-  "forks_7d": 10,
-  "forks_30d": 63,
+  "stars_7d": 80,
+  "stars_30d": 365,
+  "stars_90d": 386,
+  "star_growth_rate_7d": 11.428571428571429,
+  "star_growth_rate_30d": 12.166666666666666,
+  "star_growth_acceleration": 0.939334637964775,
+  "forks_7d": 8,
+  "forks_30d": 62,
   "days_since_last_push": 3,
   "freshness_score": 0.9704455335485082,
-  "snapshot_count": 283,
+  "snapshot_count": 284,
   "authenticity": {
-    "organic_confidence": 85.8,
+    "organic_confidence": 85.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +55,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,566 forks for 16,722 stars (15.3%)."
+        "detail": "2,565 forks for 16,724 stars (15.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.8,
+        "score": 85.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 25 stars (6 forks, 2.3x the daily average)."
       },
@@ -69,9 +81,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 51.4,
+        "score": 51.7,
         "weight": 0.12,
-        "detail": "55 open issues for 16,722 stars (0.3%)."
+        "detail": "56 open issues for 16,724 stars (0.3%)."
       },
       {
         "key": "maintenance",
@@ -84,7 +96,7 @@
     "reasons": [
       "Burst pattern: Largest 24h jump was 25 stars (6 forks, 2.3x the daily average).",
       "Maintenance cadence: Last push 3 days ago.",
-      "Fork-to-star ratio: 2,566 forks for 16,722 stars (15.3%)."
+      "Fork-to-star ratio: 2,565 forks for 16,724 stars (15.3%)."
     ],
     "red_flags": []
   }

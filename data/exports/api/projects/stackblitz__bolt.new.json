@@ -4,7 +4,12 @@
   "description": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "anthropic",
+    "chatbot",
+    "webcontainers-api",
+    "ai-playground"
+  ],
   "stars": 16625,
   "forks": 14853,
   "open_issues": 0,
@@ -14,10 +19,10 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/stackblitz.png",
   "radar_score": 64.72,
-  "impact": 95.92,
+  "impact": 95.93,
   "velocity": 53.31,
   "health": 30.75,
-  "global_percentile": 3.57,
+  "global_percentile": 5.0,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz",
@@ -28,13 +33,13 @@
   "star_growth_rate_7d": 1.8571428571428572,
   "star_growth_rate_30d": 1.2,
   "star_growth_acceleration": 1.5476190476190477,
-  "forks_7d": 7,
-  "forks_30d": 24,
-  "days_since_last_push": 718,
-  "freshness_score": 0.0007616678421508473,
-  "snapshot_count": 281,
+  "forks_7d": 8,
+  "forks_30d": 22,
+  "days_since_last_push": 719,
+  "freshness_score": 0.0007540891204935333,
+  "snapshot_count": 282,
   "authenticity": {
-    "organic_confidence": 55.4,
+    "organic_confidence": 55.3,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -43,12 +48,12 @@
         "label": "Fork-to-star ratio",
         "score": 95,
         "weight": 0.22,
-        "detail": "14,854 forks for 16,625 stars (89.3%)."
+        "detail": "14,853 forks for 16,625 stars (89.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 46.9,
+        "score": 46.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 7 stars (2 forks, 5.8x the daily average)."
       },
@@ -78,15 +83,15 @@
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 718 days ago."
+        "detail": "Last push 719 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 14,854 forks for 16,625 stars (89.3%)."
+      "Fork-to-star ratio: 14,853 forks for 16,625 stars (89.3%)."
     ],
     "red_flags": [
       "Issue engagement: 0 open issues for 16,625 stars (0.0%).",
-      "Maintenance cadence: Last push 718 days ago."
+      "Maintenance cadence: Last push 719 days ago."
     ]
   }
 }

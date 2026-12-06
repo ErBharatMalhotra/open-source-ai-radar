@@ -4,37 +4,45 @@
   "description": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "language": "Go",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 29035,
-  "forks": 3942,
+  "topics": [
+    "file-sharing",
+    "file",
+    "cloud",
+    "file-manager",
+    "cloud-storage",
+    "cloudreve",
+    "golang"
+  ],
+  "stars": 29036,
+  "forks": 3941,
   "open_issues": 140,
   "watchers": 237,
   "created_at": "2018-02-04T04:56:38Z",
   "pushed_at": "2026-11-27T07:12:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cloudreve.png",
-  "radar_score": 72.46,
+  "radar_score": 72.37,
   "impact": 96.77,
   "velocity": 52.9,
-  "health": 60.92,
-  "global_percentile": 27.86,
+  "health": 60.59,
+  "global_percentile": 28.29,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "maturity": "Unknown",
   "stars_7d": 16,
-  "stars_30d": 101,
-  "stars_90d": 135,
+  "stars_30d": 100,
+  "stars_90d": 134,
   "star_growth_rate_7d": 2.2857142857142856,
-  "star_growth_rate_30d": 3.3666666666666667,
-  "star_growth_acceleration": 0.6789250353606788,
+  "star_growth_rate_30d": 3.3333333333333335,
+  "star_growth_acceleration": 0.6857142857142856,
   "forks_7d": 8,
   "forks_30d": 7,
-  "days_since_last_push": 8,
-  "freshness_score": 0.9231163463866358,
-  "snapshot_count": 281,
+  "days_since_last_push": 9,
+  "freshness_score": 0.9139311852712282,
+  "snapshot_count": 282,
   "authenticity": {
-    "organic_confidence": 81.6,
+    "organic_confidence": 82.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +56,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 71.3,
+        "score": 72.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 11 stars (-1 forks, 3.3x the daily average)."
+        "detail": "Largest 24h jump was 11 stars (-1 forks, 3.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -76,13 +84,13 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 94.6,
+        "score": 94.1,
         "weight": 0.1,
-        "detail": "Last push 8 days ago."
+        "detail": "Last push 9 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 8 days ago.",
+      "Maintenance cadence: Last push 9 days ago.",
       "Fork-to-star ratio: 3,941 forks for 29,036 stars (13.6%)."
     ],
     "red_flags": []

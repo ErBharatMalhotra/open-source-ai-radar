@@ -4,8 +4,22 @@
   "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 93859,
+  "topics": [
+    "ocr",
+    "chineseocr",
+    "pdf2markdown",
+    "pp-ocr",
+    "pp-structure",
+    "document-parsing",
+    "document-translation",
+    "kie",
+    "ai4science",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "rag",
+    "paddleocr-vl"
+  ],
+  "stars": 93864,
   "forks": 11767,
   "open_issues": 183,
   "watchers": 570,
@@ -13,28 +27,28 @@
   "pushed_at": "2026-12-03T07:14:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/PaddlePaddle.png",
-  "radar_score": 78.47,
+  "radar_score": 78.38,
   "impact": 99.31,
   "velocity": 65.69,
-  "health": 63.01,
-  "global_percentile": 83.71,
+  "health": 62.65,
+  "global_percentile": 83.57,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
   "maturity": "Unknown",
-  "stars_7d": 439,
-  "stars_30d": 1475,
-  "stars_90d": 1475,
-  "star_growth_rate_7d": 62.714285714285715,
-  "star_growth_rate_30d": 50.86206896551724,
-  "star_growth_acceleration": 1.2330266343825667,
-  "forks_7d": 49,
-  "forks_30d": 140,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 391,
+  "stars_7d": 447,
+  "stars_30d": 1469,
+  "stars_90d": 1469,
+  "star_growth_rate_7d": 63.857142857142854,
+  "star_growth_rate_30d": 50.6551724137931,
+  "star_growth_acceleration": 1.2606243314207914,
+  "forks_7d": 48,
+  "forks_30d": 139,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 392,
   "authenticity": {
-    "organic_confidence": 87.9,
+    "organic_confidence": 87.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +57,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "11,766 forks for 93,852 stars (12.5%)."
+        "detail": "11,767 forks for 93,864 stars (12.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 94.5,
+        "score": 94.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 78 stars (17 forks, 1.6x the daily average)."
       },
@@ -71,20 +85,20 @@
         "label": "Issue engagement",
         "score": 44.5,
         "weight": 0.12,
-        "detail": "183 open issues for 93,852 stars (0.2%)."
+        "detail": "183 open issues for 93,864 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 78 stars (17 forks, 1.6x the daily average).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 11,766 forks for 93,852 stars (12.5%)."
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 11,767 forks for 93,864 stars (12.5%)."
     ],
     "red_flags": []
   }

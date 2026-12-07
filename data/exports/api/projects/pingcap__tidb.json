@@ -4,37 +4,57 @@
   "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 40808,
-  "forks": 6327,
-  "open_issues": 5662,
-  "watchers": 1223,
+  "topics": [
+    "distributed-database",
+    "distributed-transactions",
+    "tidb",
+    "database",
+    "scale",
+    "mysql",
+    "htap",
+    "sql",
+    "cloud-native",
+    "serverless",
+    "mysql-compatibility",
+    "go",
+    "hacktoberfest",
+    "agent",
+    "agent-context",
+    "agent-memory",
+    "agentic",
+    "ai",
+    "memory"
+  ],
+  "stars": 40809,
+  "forks": 6326,
+  "open_issues": 5665,
+  "watchers": 1222,
   "created_at": "2015-09-06T04:01:52Z",
-  "pushed_at": "2026-12-07T10:27:20Z",
+  "pushed_at": "2026-12-07T14:36:47Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/pingcap.png",
   "radar_score": 75.76,
   "impact": 98.34,
   "velocity": 61.1,
   "health": 60.15,
-  "global_percentile": 54.43,
+  "global_percentile": 53.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
   "maturity": "Unknown",
-  "stars_7d": 22,
-  "stars_30d": 90,
-  "stars_90d": 90,
-  "star_growth_rate_7d": 3.142857142857143,
-  "star_growth_rate_30d": 3.103448275862069,
-  "star_growth_acceleration": 1.0126984126984127,
-  "forks_7d": 11,
-  "forks_30d": 36,
+  "stars_7d": 18,
+  "stars_30d": 91,
+  "stars_90d": 91,
+  "star_growth_rate_7d": 2.5714285714285716,
+  "star_growth_rate_30d": 3.1379310344827585,
+  "star_growth_acceleration": 0.8194662480376768,
+  "forks_7d": 4,
+  "forks_30d": 34,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 360,
+  "snapshot_count": 361,
   "authenticity": {
-    "organic_confidence": 91.3,
+    "organic_confidence": 90.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +63,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "6,328 forks for 40,809 stars (15.5%)."
+        "detail": "6,326 forks for 40,809 stars (15.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.5,
+        "score": 75.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 9 stars (5 forks, 2.9x the daily average)."
+        "detail": "Largest 24h jump was 9 stars (5 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +91,7 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "5,657 open issues for 40,809 stars (13.9%)."
+        "detail": "5,665 open issues for 40,809 stars (13.9%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +102,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 9 stars (5 forks, 2.9x the daily average).",
-      "Fork-to-star ratio: 6,328 forks for 40,809 stars (15.5%).",
-      "Issue engagement: 5,657 open issues for 40,809 stars (13.9%)."
+      "Burst pattern: Largest 24h jump was 9 stars (5 forks, 3.0x the daily average).",
+      "Fork-to-star ratio: 6,326 forks for 40,809 stars (15.5%).",
+      "Issue engagement: 5,665 open issues for 40,809 stars (13.9%)."
     ],
     "red_flags": []
   }

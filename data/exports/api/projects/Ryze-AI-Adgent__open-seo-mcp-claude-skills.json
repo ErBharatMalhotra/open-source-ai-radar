@@ -4,74 +4,95 @@
   "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "language": "Shell",
   "license": "MIT",
-  "topics": [],
-  "stars": 11731,
+  "topics": [
+    "ai-seo",
+    "backlinks",
+    "claude",
+    "claude-skills",
+    "dataforseo",
+    "generative-engine-optimization",
+    "geo",
+    "keyword-research",
+    "mcp",
+    "mcp-server",
+    "open-source-seo",
+    "rank-tracking",
+    "seo",
+    "seo-audit",
+    "ai-visibility",
+    "claude-code",
+    "geo-mcp",
+    "llm-seo",
+    "seo-mcp",
+    "seo-mcp-server"
+  ],
+  "stars": 11754,
   "forks": 416,
-  "open_issues": 5,
+  "open_issues": 4,
   "watchers": 10,
   "created_at": "2026-08-29T23:37:01Z",
   "pushed_at": "2026-12-03T00:16:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Ryze-AI-Adgent.png",
-  "radar_score": 67.43,
-  "impact": 84.47,
-  "velocity": 58.72,
+  "radar_score": 67.25,
+  "impact": 84.49,
+  "velocity": 58.19,
   "health": 52.34,
-  "global_percentile": 10.29,
+  "global_percentile": 11.14,
   "category": "MCP",
   "sub_category": "client",
   "summary": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
   "maturity": "Unknown",
-  "stars_7d": 430,
-  "stars_30d": 430,
-  "stars_90d": 430,
-  "star_growth_rate_7d": 215.0,
-  "star_growth_rate_30d": 215.0,
+  "stars_7d": 506,
+  "stars_30d": 506,
+  "stars_90d": 506,
+  "star_growth_rate_7d": 253.0,
+  "star_growth_rate_30d": 253.0,
   "star_growth_acceleration": 1.0,
   "forks_7d": 3,
   "forks_30d": 3,
   "days_since_last_push": 4,
   "freshness_score": 0.9607894391523232,
-  "snapshot_count": 7,
+  "snapshot_count": 8,
   "authenticity": {
-    "organic_confidence": 77.9,
+    "organic_confidence": 71.3,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 72.4,
+        "score": 72.3,
         "weight": 0.22,
-        "detail": "416 forks for 11,678 stars (3.6%)."
+        "detail": "416 forks for 11,754 stars (3.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 99.1,
+        "score": 98.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 199 stars (1 forks, 1.1x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 29.0,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+506 stars vs +3 forks this week (expected ~18 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 95.0,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 1.00x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 29.3,
+        "score": 28.4,
         "weight": 0.12,
-        "detail": "5 open issues for 11,678 stars (0.0%)."
+        "detail": "4 open issues for 11,754 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,11 +103,13 @@
       }
     ],
     "reasons": [
+      "Growth acceleration: Weekly growth is 1.00x the monthly baseline.",
       "Maintenance cadence: Last push 4 days ago.",
       "Burst pattern: Largest 24h jump was 199 stars (1 forks, 1.1x the daily average)."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 11,678 stars (0.0%)."
+      "Issue engagement: 4 open issues for 11,754 stars (0.0%).",
+      "Star/fork velocity alignment: +506 stars vs +3 forks this week (expected ~18 forks)."
     ]
   }
 }

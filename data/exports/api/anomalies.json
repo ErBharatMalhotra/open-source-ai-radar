@@ -1,16 +1,49 @@
 {
-  "detected_at": "2026-12-07T11:19:10.142897+00:00",
-  "total_anomalies": 0,
+  "detected_at": "2026-12-07T15:00:24.927434+00:00",
+  "total_anomalies": 2,
   "by_type": {
     "star_spikes": 0,
-    "fork_spikes": 0,
-    "score_jumps": 0,
+    "fork_spikes": 1,
+    "score_jumps": 1,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
   "star_spikes": [],
-  "fork_spikes": [],
-  "score_jumps": [],
+  "fork_spikes": [
+    {
+      "repo_full_name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "stars": 11754,
+      "forks": 416,
+      "language": "Shell",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "radar_score": 67.25,
+      "metric": "forks",
+      "current_rate": 0.4,
+      "normal_rate": 0.1,
+      "deviation": 4.3,
+      "forks_7d": 3,
+      "forks_30d": 3,
+      "anomaly_type": "fork_spikes"
+    }
+  ],
+  "score_jumps": [
+    {
+      "repo_full_name": "datawhalechina/llm-cookbook",
+      "stars": 24983,
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/datawhalechina/llm-cookbook",
+      "metric": "radar_score",
+      "previous_score": 60.7,
+      "current_score": 71.9,
+      "change": 11.1,
+      "direction": "up",
+      "cause": "Impact surge, Velocity acceleration, Health improvement",
+      "impact": 95.9,
+      "velocity": 58.4,
+      "health": 52.4,
+      "anomaly_type": "score_jumps"
+    }
+  ],
   "velocity_anomalies": [],
   "health_drops": []
 }

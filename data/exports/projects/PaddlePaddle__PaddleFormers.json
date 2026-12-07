@@ -4,7 +4,9 @@
   "description": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "model"
+  ],
   "stars": 12964,
   "forks": 2175,
   "open_issues": 6,
@@ -13,28 +15,28 @@
   "pushed_at": "2026-12-07T07:52:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/PaddlePaddle.png",
-  "radar_score": 69.03,
-  "impact": 94.01,
-  "velocity": 48.63,
-  "health": 57.61,
-  "global_percentile": 14.43,
+  "radar_score": 69.74,
+  "impact": 94.02,
+  "velocity": 50.12,
+  "health": 58.35,
+  "global_percentile": 17.0,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle.",
   "maturity": "Unknown",
-  "stars_7d": -3,
-  "stars_30d": -6,
-  "stars_90d": -16,
-  "star_growth_rate_7d": -0.42857142857142855,
-  "star_growth_rate_30d": -0.2222222222222222,
+  "stars_7d": -2,
+  "stars_30d": -5,
+  "stars_90d": -15,
+  "star_growth_rate_7d": -0.2857142857142857,
+  "star_growth_rate_30d": -0.17857142857142858,
   "star_growth_acceleration": 1.0,
   "forks_7d": -1,
   "forks_30d": -8,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 170,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 171,
   "authenticity": {
-    "organic_confidence": 83.4,
+    "organic_confidence": 87.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +45,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "2,175 forks for 12,963 stars (16.8%)."
+        "detail": "2,175 forks for 12,964 stars (16.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": 100.0,
         "weight": 0.24,
-        "detail": "No single-day star surge in the last 30 days."
+        "detail": "Largest 24h jump was 1 stars (0 forks, 1.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,23 +73,23 @@
         "label": "Issue engagement",
         "score": 29.6,
         "weight": 0.12,
-        "detail": "6 open issues for 12,963 stars (0.0%)."
+        "detail": "6 open issues for 12,964 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: No single-day star surge in the last 30 days.",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,175 forks for 12,963 stars (16.8%)."
+      "Fork-to-star ratio: 2,175 forks for 12,964 stars (16.8%).",
+      "Burst pattern: Largest 24h jump was 1 stars (0 forks, 1.0x the daily average).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 6 open issues for 12,963 stars (0.0%)."
+      "Issue engagement: 6 open issues for 12,964 stars (0.0%)."
     ]
   }
 }

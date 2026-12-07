@@ -4,38 +4,59 @@
   "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "language": "Go",
   "license": "AGPL-3.0",
-  "topics": [],
-  "stars": 33767,
-  "forks": 12198,
+  "topics": [
+    "rea",
+    "ai",
+    "ai-agents",
+    "autonomous-agents",
+    "bug-bounty",
+    "docker",
+    "golang",
+    "linux",
+    "llm",
+    "mcp",
+    "nextjs",
+    "penetration-testing",
+    "pentest",
+    "postgresql",
+    "red-team",
+    "security",
+    "security-automation",
+    "sqlite",
+    "typescript",
+    "artex"
+  ],
+  "stars": 33889,
+  "forks": 12249,
   "open_issues": 49,
-  "watchers": 216,
+  "watchers": 215,
   "created_at": "2026-10-08T21:14:39Z",
-  "pushed_at": "2026-12-07T10:59:14Z",
+  "pushed_at": "2026-12-07T13:08:50Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/BaaRai.png",
-  "radar_score": 83.07,
-  "impact": 97.6,
-  "velocity": 82.11,
+  "radar_score": 83.08,
+  "impact": 97.63,
+  "velocity": 82.1,
   "health": 61.15,
   "global_percentile": 99.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
   "maturity": "Unknown",
-  "stars_7d": 8659,
-  "stars_30d": 19932,
-  "stars_90d": 19932,
-  "star_growth_rate_7d": 1237.0,
-  "star_growth_rate_30d": 1245.75,
-  "star_growth_acceleration": 0.9929761188039333,
-  "forks_7d": 2906,
-  "forks_30d": 6722,
+  "stars_7d": 8544,
+  "stars_30d": 20296,
+  "stars_90d": 20296,
+  "star_growth_rate_7d": 1220.5714285714287,
+  "star_growth_rate_30d": 1268.5,
+  "star_growth_acceleration": 0.962216341010192,
+  "forks_7d": 2971,
+  "forks_30d": 6896,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 42,
-  "why_trending": "Strong momentum with 8659 new stars this week. Among the fastest-growing projects in its category. High developer adoption with 2906 new forks this week. Active in the Local AI category.",
+  "snapshot_count": 43,
+  "why_trending": "Strong momentum with 8544 new stars this week. Among the fastest-growing projects in its category. High developer adoption with 2971 new forks this week. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 86.9,
+    "organic_confidence": 86.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +65,12 @@
         "label": "Fork-to-star ratio",
         "score": 95,
         "weight": 0.22,
-        "detail": "12,075 forks for 33,525 stars (36.0%)."
+        "detail": "12,249 forks for 33,889 stars (36.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 97.2,
+        "score": 97.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 1,567 stars (548 forks, 1.3x the daily average)."
       },
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 40.2,
+        "score": 39.5,
         "weight": 0.12,
-        "detail": "51 open issues for 33,525 stars (0.2%)."
+        "detail": "49 open issues for 33,889 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,10 +104,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 12,075 forks for 33,525 stars (36.0%).",
+      "Fork-to-star ratio: 12,249 forks for 33,889 stars (36.1%).",
       "Burst pattern: Largest 24h jump was 1,567 stars (548 forks, 1.3x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 49 open issues for 33,889 stars (0.1%)."
+    ]
   }
 }

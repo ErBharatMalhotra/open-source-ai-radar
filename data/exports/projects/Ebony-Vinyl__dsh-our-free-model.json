@@ -4,10 +4,21 @@
   "description": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
   "language": "JavaScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 95506,
-  "forks": 2730,
-  "open_issues": 102,
+  "topics": [
+    "ai-agents",
+    "deepseek",
+    "deepseek-harness",
+    "developer-tools",
+    "dsh",
+    "dsh-plugin",
+    "free-model",
+    "llm",
+    "model-provider",
+    "openai-compatible"
+  ],
+  "stars": 95578,
+  "forks": 2734,
+  "open_issues": 101,
   "watchers": 97,
   "created_at": "2026-09-24T16:17:19Z",
   "pushed_at": "2026-12-07T10:34:36Z",
@@ -17,25 +28,25 @@
   "impact": 97.01,
   "velocity": 72.93,
   "health": 56.2,
-  "global_percentile": 84.14,
+  "global_percentile": 83.14,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "\u5728 dsh \u91cc\u88c5\u4e0a\u8fd9\u4e2a\u63d2\u4ef6\u5373\u53ef\uff0c\u65e0\u9700\u767b\u5f55\u3001\u6ce8\u518c\u6216\u586b API Key\uff0c\u5c31\u80fd\u4f7f\u7528\u5305\u62ec DeepSeek V4.1 Flash\u3001Kimi K3 \u5728\u5185\u7684\u524d\u6cbf\u6a21\u578b\u2014\u2014\u5b8c\u5168\u514d\u8d39\uff0c\u4e0d\u9650\u91cf\u3002 All you do is install this plugin in dsh: no login, no sign-up, no API key \u2014 the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
   "maturity": "Unknown",
-  "stars_7d": 4839,
-  "stars_30d": 29902,
-  "stars_90d": 29902,
-  "star_growth_rate_7d": 691.2857142857143,
-  "star_growth_rate_30d": 1031.103448275862,
-  "star_growth_acceleration": 0.6704329380738986,
-  "forks_7d": 154,
-  "forks_30d": 966,
+  "stars_7d": 5095,
+  "stars_30d": 29677,
+  "stars_90d": 29677,
+  "star_growth_rate_7d": 727.8571428571429,
+  "star_growth_rate_30d": 1023.3448275862069,
+  "star_growth_acceleration": 0.7112530627373772,
+  "forks_7d": 166,
+  "forks_30d": 963,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 205,
-  "why_trending": "Strong momentum with 4839 new stars this week. Above-average growth velocity. High developer adoption with 154 new forks this week. Active in the LLM Frameworks category.",
+  "snapshot_count": 206,
+  "why_trending": "Strong momentum with 5095 new stars this week. Above-average growth velocity. High developer adoption with 166 new forks this week. Active in the LLM Frameworks category.",
   "authenticity": {
-    "organic_confidence": 76.5,
+    "organic_confidence": 76.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,12 +55,12 @@
         "label": "Fork-to-star ratio",
         "score": 67.7,
         "weight": 0.22,
-        "detail": "2,722 forks for 95,322 stars (2.9%)."
+        "detail": "2,734 forks for 95,578 stars (2.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.1,
+        "score": 94.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 1,534 stars (57 forks, 1.5x the daily average)."
       },
@@ -70,9 +81,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 35.7,
+        "score": 35.6,
         "weight": 0.12,
-        "detail": "102 open issues for 95,322 stars (0.1%)."
+        "detail": "101 open issues for 95,578 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -87,7 +98,7 @@
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 102 open issues for 95,322 stars (0.1%)."
+      "Issue engagement: 101 open issues for 95,578 stars (0.1%)."
     ]
   }
 }

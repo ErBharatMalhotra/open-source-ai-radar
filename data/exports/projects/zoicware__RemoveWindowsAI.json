@@ -50,9 +50,9 @@
   "freshness_score": 0.9900498337491681,
   "snapshot_count": 239,
   "authenticity": {
-    "organic_confidence": 76.5,
-    "verdict": "likely_organic",
-    "label": "Moderate Confidence",
+    "organic_confidence": 63.8,
+    "verdict": "mixed",
+    "label": "Mixed Signals",
     "signals": [
       {
         "key": "fork_ratio",
@@ -64,9 +64,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 0.8x the daily average)."
+        "detail": "History window too short."
       },
       {
         "key": "alignment",
@@ -98,8 +98,7 @@
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 30 days ago.",
-      "Burst pattern: Largest 24h jump was 8 stars (0 forks, 0.8x the daily average)."
+      "Maintenance cadence: Last push 30 days ago."
     ],
     "red_flags": [
       "Issue engagement: 8 open issues for 13,612 stars (0.1%)."

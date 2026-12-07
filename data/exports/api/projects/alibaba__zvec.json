@@ -4,39 +4,55 @@
   "description": "A lightweight, lightning-fast, in-process vector database",
   "language": "C++",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "rag",
+    "agent-skills",
+    "embedded",
+    "faiss",
+    "hnsw",
+    "llm-memory",
+    "search-engine",
+    "semantic-search",
+    "similarity-search",
+    "vector-database",
+    "local",
+    "db",
+    "vector-db",
+    "fts",
+    "fulltext-search"
+  ],
   "stars": 16321,
   "forks": 1029,
   "open_issues": 45,
   "watchers": 70,
   "created_at": "2025-12-05T07:45:38Z",
-  "pushed_at": "2026-12-04T08:39:21Z",
+  "pushed_at": "2026-12-07T02:55:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
-  "radar_score": 74.58,
-  "impact": 92.44,
-  "velocity": 62.43,
-  "health": 63.01,
-  "global_percentile": 44.29,
+  "radar_score": 75.29,
+  "impact": 92.45,
+  "velocity": 63.93,
+  "health": 63.75,
+  "global_percentile": 50.14,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "A lightweight, lightning-fast, in-process vector database",
   "maturity": "Unknown",
-  "stars_7d": 19,
-  "stars_30d": 131,
-  "stars_90d": 160,
-  "star_growth_rate_7d": 2.7142857142857144,
-  "star_growth_rate_30d": 4.366666666666666,
-  "star_growth_acceleration": 0.6215921483097057,
-  "forks_7d": 1,
+  "stars_7d": 17,
+  "stars_30d": 129,
+  "stars_90d": 159,
+  "star_growth_rate_7d": 2.4285714285714284,
+  "star_growth_rate_30d": 4.3,
+  "star_growth_acceleration": 0.5647840531561461,
+  "forks_7d": 2,
   "forks_30d": 10,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 266,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 267,
   "authenticity": {
-    "organic_confidence": 80.0,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 79.6,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
@@ -48,9 +64,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 81.7,
+        "score": 79.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 10 stars (2 forks, 2.6x the daily average)."
+        "detail": "Largest 24h jump was 10 stars (2 forks, 2.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -76,15 +92,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 10 stars (2 forks, 2.6x the daily average).",
+      "Burst pattern: Largest 24h jump was 10 stars (2 forks, 2.7x the daily average).",
       "Fork-to-star ratio: 1,029 forks for 16,321 stars (6.3%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

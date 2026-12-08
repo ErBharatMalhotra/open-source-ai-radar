@@ -4,8 +4,14 @@
   "description": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 9218,
+  "topics": [
+    "knowledge-graph",
+    "large-language-model",
+    "logical-reasoning",
+    "multi-hop-question-answering",
+    "trustfulness"
+  ],
+  "stars": 9219,
   "forks": 730,
   "open_issues": 164,
   "watchers": 75,
@@ -13,28 +19,28 @@
   "pushed_at": "2026-11-19T09:02:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenSPG.png",
-  "radar_score": 68.4,
-  "impact": 90.16,
-  "velocity": 50.87,
-  "health": 58.12,
-  "global_percentile": 13.29,
+  "radar_score": 68.25,
+  "impact": 90.17,
+  "velocity": 50.85,
+  "health": 57.55,
+  "global_percentile": 12.86,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation",
   "maturity": "Unknown",
-  "stars_7d": 12,
-  "stars_30d": 65,
-  "stars_90d": 159,
-  "star_growth_rate_7d": 2.0,
-  "star_growth_rate_30d": 2.1666666666666665,
-  "star_growth_acceleration": 0.9230769230769231,
-  "forks_7d": 2,
-  "forks_30d": 12,
-  "days_since_last_push": 17,
-  "freshness_score": 0.8436648165963837,
-  "snapshot_count": 137,
+  "stars_7d": 7,
+  "stars_30d": 62,
+  "stars_90d": 162,
+  "star_growth_rate_7d": 2.3333333333333335,
+  "star_growth_rate_30d": 2.066666666666667,
+  "star_growth_acceleration": 1.129032258064516,
+  "forks_7d": 1,
+  "forks_30d": 11,
+  "days_since_last_push": 19,
+  "freshness_score": 0.8269591339433623,
+  "snapshot_count": 138,
   "authenticity": {
-    "organic_confidence": 90.5,
+    "organic_confidence": 90.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +49,14 @@
         "label": "Fork-to-star ratio",
         "score": 92.5,
         "weight": 0.22,
-        "detail": "730 forks for 9,218 stars (7.9%)."
+        "detail": "730 forks for 9,219 stars (7.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.7,
+        "score": 89.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 4 stars (1 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 4 stars (1 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,20 +77,20 @@
         "label": "Issue engagement",
         "score": 86.7,
         "weight": 0.12,
-        "detail": "164 open issues for 9,218 stars (1.8%)."
+        "detail": "164 open issues for 9,219 stars (1.8%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 90.2,
+        "score": 89.8,
         "weight": 0.1,
-        "detail": "Last push 18 days ago."
+        "detail": "Last push 19 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 164 open issues for 9,218 stars (1.8%).",
-      "Maintenance cadence: Last push 18 days ago.",
-      "Burst pattern: Largest 24h jump was 4 stars (1 forks, 1.9x the daily average)."
+      "Issue engagement: 164 open issues for 9,219 stars (1.8%).",
+      "Burst pattern: Largest 24h jump was 4 stars (1 forks, 2.0x the daily average).",
+      "Maintenance cadence: Last push 19 days ago."
     ],
     "red_flags": []
   }

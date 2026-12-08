@@ -50,7 +50,7 @@
   "freshness_score": 0.9900498337491681,
   "snapshot_count": 239,
   "authenticity": {
-    "organic_confidence": 63.8,
+    "organic_confidence": 63.7,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -66,7 +66,7 @@
         "label": "Burst pattern",
         "score": null,
         "weight": 0.24,
-        "detail": "History window too short."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -92,13 +92,13 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.0,
+        "score": 84.8,
         "weight": 0.1,
-        "detail": "Last push 30 days ago."
+        "detail": "Last push 31 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 30 days ago."
+      "Maintenance cadence: Last push 31 days ago."
     ],
     "red_flags": [
       "Issue engagement: 8 open issues for 13,612 stars (0.1%)."

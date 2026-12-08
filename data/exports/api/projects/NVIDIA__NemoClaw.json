@@ -4,38 +4,47 @@
   "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai-agents",
+    "nvidia",
+    "openclaw",
+    "openshell",
+    "sandboxing",
+    "typescript",
+    "hermes",
+    "deep-agents"
+  ],
   "stars": 23165,
   "forks": 3247,
-  "open_issues": 201,
+  "open_issues": 197,
   "watchers": 112,
   "created_at": "2026-03-15T17:04:09Z",
-  "pushed_at": "2026-12-08T03:29:05Z",
+  "pushed_at": "2026-12-08T04:58:19Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 79.01,
-  "impact": 95.34,
-  "velocity": 71.24,
+  "radar_score": 79.0,
+  "impact": 95.35,
+  "velocity": 71.2,
   "health": 63.75,
-  "global_percentile": 88.71,
+  "global_percentile": 88.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
   "maturity": "Unknown",
   "stars_7d": 50,
-  "stars_30d": 182,
-  "stars_90d": 182,
+  "stars_30d": 181,
+  "stars_90d": 181,
   "star_growth_rate_7d": 7.142857142857143,
-  "star_growth_rate_30d": 6.275862068965517,
-  "star_growth_acceleration": 1.1381475667189953,
+  "star_growth_rate_30d": 6.241379310344827,
+  "star_growth_acceleration": 1.1444356748224151,
   "forks_7d": 9,
-  "forks_30d": 44,
+  "forks_30d": 43,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 395,
+  "snapshot_count": 396,
   "why_trending": "Steady growth with 50 new stars this week. Above-average growth velocity. Active in the AI Agents category.",
   "authenticity": {
-    "organic_confidence": 89.1,
+    "organic_confidence": 88.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +53,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.2,
         "weight": 0.22,
-        "detail": "3,248 forks for 23,162 stars (14.0%)."
+        "detail": "3,247 forks for 23,165 stars (14.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.6,
+        "score": 83.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 15 stars (1 forks, 2.4x the daily average)."
       },
@@ -70,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 72.7,
+        "score": 70.5,
         "weight": 0.12,
-        "detail": "214 open issues for 23,162 stars (0.9%)."
+        "detail": "197 open issues for 23,165 stars (0.9%)."
       },
       {
         "key": "maintenance",
@@ -84,7 +93,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 15 stars (1 forks, 2.4x the daily average).",
-      "Fork-to-star ratio: 3,248 forks for 23,162 stars (14.0%).",
+      "Fork-to-star ratio: 3,247 forks for 23,165 stars (14.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

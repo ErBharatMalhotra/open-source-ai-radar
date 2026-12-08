@@ -4,53 +4,63 @@
   "description": "The headless browser for AI agents and web scraping",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 39277,
-  "forks": 3174,
+  "topics": [
+    "antidetect",
+    "antidetect-browser",
+    "browser",
+    "browser-automation",
+    "cdp",
+    "headless",
+    "playwright",
+    "puppeteer",
+    "rust"
+  ],
+  "stars": 39290,
+  "forks": 3175,
   "open_issues": 164,
   "watchers": 107,
   "created_at": "2026-04-13T10:31:41Z",
   "pushed_at": "2026-12-07T17:33:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/h4ckf0r0day.png",
-  "radar_score": 78.72,
-  "impact": 96.34,
-  "velocity": 69.27,
+  "radar_score": 78.73,
+  "impact": 96.35,
+  "velocity": 69.29,
   "health": 63.75,
-  "global_percentile": 85.57,
+  "global_percentile": 86.0,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "The headless browser for AI agents and web scraping",
   "maturity": "Unknown",
-  "stars_7d": 1111,
-  "stars_30d": 8567,
-  "stars_90d": 8567,
-  "star_growth_rate_7d": 158.71428571428572,
-  "star_growth_rate_30d": 305.9642857142857,
-  "star_growth_acceleration": 0.518734679584452,
-  "forks_7d": 109,
-  "forks_30d": 841,
+  "stars_7d": 1072,
+  "stars_30d": 8199,
+  "stars_90d": 8199,
+  "star_growth_rate_7d": 153.14285714285714,
+  "star_growth_rate_30d": 292.82142857142856,
+  "star_growth_acceleration": 0.5229906086108063,
+  "forks_7d": 112,
+  "forks_30d": 823,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 394,
+  "snapshot_count": 395,
   "authenticity": {
-    "organic_confidence": 72.7,
+    "organic_confidence": 72.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 93.0,
+        "score": 93.1,
         "weight": 0.22,
-        "detail": "3,160 forks for 39,190 stars (8.1%)."
+        "detail": "3,175 forks for 39,290 stars (8.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 51.2,
+        "score": 51.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,483 stars (104 forks, 5.1x the daily average)."
+        "detail": "Largest 24h jump was 1,483 stars (104 forks, 5.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 55.8,
+        "score": 55.9,
         "weight": 0.12,
-        "detail": "163 open issues for 39,190 stars (0.4%)."
+        "detail": "164 open issues for 39,290 stars (0.4%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +92,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 3,160 forks for 39,190 stars (8.1%).",
+      "Fork-to-star ratio: 3,175 forks for 39,290 stars (8.1%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

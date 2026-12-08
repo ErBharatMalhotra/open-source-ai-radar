@@ -4,17 +4,28 @@
   "description": "LlamaIndex is the document processing platform for AI",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "agents",
+    "application",
+    "data",
+    "fine-tuning",
+    "framework",
+    "llamaindex",
+    "llm",
+    "rag",
+    "vector-database",
+    "multi-agents"
+  ],
   "stars": 53187,
-  "forks": 8754,
-  "open_issues": 489,
+  "forks": 8755,
+  "open_issues": 490,
   "watchers": 301,
   "created_at": "2022-11-02T04:24:54Z",
   "pushed_at": "2026-12-08T02:45:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/run-llama.png",
-  "radar_score": 79.41,
-  "impact": 98.44,
+  "radar_score": 79.42,
+  "impact": 98.46,
   "velocity": 68.84,
   "health": 63.75,
   "global_percentile": 92.0,
@@ -22,19 +33,19 @@
   "sub_category": "",
   "summary": "LlamaIndex is the document processing platform for AI",
   "maturity": "Unknown",
-  "stars_7d": 114,
-  "stars_30d": 343,
-  "stars_90d": 343,
-  "star_growth_rate_7d": 16.285714285714285,
-  "star_growth_rate_30d": 11.433333333333334,
-  "star_growth_acceleration": 1.4244064972927946,
-  "forks_7d": 77,
-  "forks_30d": 223,
+  "stars_7d": 109,
+  "stars_30d": 348,
+  "stars_90d": 352,
+  "star_growth_rate_7d": 15.571428571428571,
+  "star_growth_rate_30d": 11.6,
+  "star_growth_acceleration": 1.3423645320197044,
+  "forks_7d": 75,
+  "forks_30d": 224,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 376,
+  "snapshot_count": 377,
   "authenticity": {
-    "organic_confidence": 91.0,
+    "organic_confidence": 91.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +54,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.7,
         "weight": 0.22,
-        "detail": "8,751 forks for 53,178 stars (16.5%)."
+        "detail": "8,755 forks for 53,187 stars (16.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.4,
+        "score": 90.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 23 stars (10 forks, 2.0x the daily average)."
       },
@@ -69,9 +80,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 72.5,
+        "score": 72.6,
         "weight": 0.12,
-        "detail": "488 open issues for 53,178 stars (0.9%)."
+        "detail": "490 open issues for 53,187 stars (0.9%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +94,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 23 stars (10 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 8,751 forks for 53,178 stars (16.5%).",
+      "Fork-to-star ratio: 8,755 forks for 53,187 stars (16.5%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

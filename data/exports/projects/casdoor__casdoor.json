@@ -4,37 +4,58 @@
   "description": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 15048,
-  "forks": 1947,
+  "topics": [
+    "oidc",
+    "sso",
+    "oauth",
+    "iam",
+    "saml",
+    "webauthn",
+    "mfa",
+    "single-sign-on",
+    "radius",
+    "scim",
+    "auth",
+    "authentication",
+    "mcp-gateway",
+    "ai-gateway",
+    "mcp",
+    "agent",
+    "openclaw",
+    "agentic-ai",
+    "agi",
+    "llm"
+  ],
+  "stars": 15051,
+  "forks": 1948,
   "open_issues": 83,
   "watchers": 79,
   "created_at": "2020-10-22T14:40:03Z",
   "pushed_at": "2026-12-07T17:27:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/casdoor.png",
-  "radar_score": 72.91,
+  "radar_score": 72.92,
   "impact": 93.31,
-  "velocity": 56.15,
+  "velocity": 56.17,
   "health": 63.75,
-  "global_percentile": 31.29,
+  "global_percentile": 31.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
   "maturity": "Unknown",
-  "stars_7d": 66,
-  "stars_30d": 272,
-  "stars_90d": 296,
-  "star_growth_rate_7d": 9.428571428571429,
-  "star_growth_rate_30d": 9.066666666666666,
-  "star_growth_acceleration": 1.0399159663865547,
-  "forks_7d": 7,
+  "stars_7d": 60,
+  "stars_30d": 273,
+  "stars_90d": 297,
+  "star_growth_rate_7d": 8.571428571428571,
+  "star_growth_rate_30d": 9.1,
+  "star_growth_acceleration": 0.9419152276295134,
+  "forks_7d": 8,
   "forks_30d": 52,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 327,
+  "snapshot_count": 328,
   "authenticity": {
-    "organic_confidence": 83.1,
+    "organic_confidence": 83.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.4,
         "weight": 0.22,
-        "detail": "1,947 forks for 15,046 stars (12.9%)."
+        "detail": "1,948 forks for 15,051 stars (12.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 72.1,
+        "score": 72.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 29 stars (3 forks, 3.3x the daily average)."
+        "detail": "Largest 24h jump was 29 stars (3 forks, 3.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 61.3,
+        "score": 61.5,
         "weight": 0.12,
-        "detail": "82 open issues for 15,046 stars (0.5%)."
+        "detail": "83 open issues for 15,051 stars (0.6%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +103,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,947 forks for 15,046 stars (12.9%).",
+      "Fork-to-star ratio: 1,948 forks for 15,051 stars (12.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

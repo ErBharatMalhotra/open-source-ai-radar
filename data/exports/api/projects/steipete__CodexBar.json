@@ -4,37 +4,42 @@
   "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
   "language": "Swift",
   "license": "MIT",
-  "topics": [],
-  "stars": 23657,
-  "forks": 2313,
-  "open_issues": 31,
+  "topics": [
+    "ai",
+    "codex",
+    "swift",
+    "claude-code"
+  ],
+  "stars": 23659,
+  "forks": 2315,
+  "open_issues": 28,
   "watchers": 56,
   "created_at": "2025-11-16T17:00:44Z",
-  "pushed_at": "2026-12-09T14:30:51Z",
+  "pushed_at": "2026-12-09T17:01:59Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/steipete.png",
-  "radar_score": 76.27,
-  "impact": 94.02,
-  "velocity": 64.92,
+  "radar_score": 76.05,
+  "impact": 94.05,
+  "velocity": 64.28,
   "health": 63.75,
-  "global_percentile": 58.57,
+  "global_percentile": 58.14,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
   "maturity": "Unknown",
-  "stars_7d": 150,
-  "stars_30d": 594,
-  "stars_90d": 608,
-  "star_growth_rate_7d": 21.428571428571427,
-  "star_growth_rate_30d": 19.8,
-  "star_growth_acceleration": 1.0822510822510822,
-  "forks_7d": 29,
-  "forks_30d": 103,
+  "stars_7d": 129,
+  "stars_30d": 598,
+  "stars_90d": 614,
+  "star_growth_rate_7d": 18.428571428571427,
+  "star_growth_rate_30d": 19.933333333333334,
+  "star_growth_acceleration": 0.9245102723363592,
+  "forks_7d": 31,
+  "forks_30d": 105,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 382,
+  "snapshot_count": 383,
   "authenticity": {
-    "organic_confidence": 84.4,
+    "organic_confidence": 83.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +48,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.2,
         "weight": 0.22,
-        "detail": "2,312 forks for 23,650 stars (9.8%)."
+        "detail": "2,315 forks for 23,659 stars (9.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.1,
+        "score": 85.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 45 stars (3 forks, 2.3x the daily average)."
       },
@@ -69,9 +74,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 43.2,
+        "score": 36.8,
         "weight": 0.12,
-        "detail": "43 open issues for 23,650 stars (0.2%)."
+        "detail": "28 open issues for 23,659 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +88,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 45 stars (3 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 2,312 forks for 23,650 stars (9.8%).",
+      "Fork-to-star ratio: 2,315 forks for 23,659 stars (9.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 28 open issues for 23,659 stars (0.1%)."
+    ]
   }
 }

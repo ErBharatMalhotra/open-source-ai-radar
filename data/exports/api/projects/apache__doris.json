@@ -4,7 +4,26 @@
   "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "olap",
+    "database",
+    "hudi",
+    "iceberg",
+    "real-time",
+    "sql",
+    "bigquery",
+    "delta-lake",
+    "lakehouse",
+    "query-engine",
+    "redshift",
+    "snowflake",
+    "agent",
+    "ai",
+    "paimon",
+    "observability",
+    "search",
+    "vector"
+  ],
   "stars": 16297,
   "forks": 4054,
   "open_issues": 494,
@@ -13,8 +32,8 @@
   "pushed_at": "2026-12-09T11:10:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/apache.png",
-  "radar_score": 74.71,
-  "impact": 95.66,
+  "radar_score": 74.72,
+  "impact": 95.68,
   "velocity": 58.6,
   "health": 63.75,
   "global_percentile": 43.71,
@@ -23,18 +42,18 @@
   "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "maturity": "Unknown",
   "stars_7d": 11,
-  "stars_30d": 95,
-  "stars_90d": 328,
+  "stars_30d": 98,
+  "stars_90d": 133,
   "star_growth_rate_7d": 1.5714285714285714,
-  "star_growth_rate_30d": 3.2758620689655173,
-  "star_growth_acceleration": 0.47969924812030074,
-  "forks_7d": 7,
-  "forks_30d": 39,
+  "star_growth_rate_30d": 3.2666666666666666,
+  "star_growth_acceleration": 0.48104956268221577,
+  "forks_7d": 6,
+  "forks_30d": 38,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 129,
+  "snapshot_count": 130,
   "authenticity": {
-    "organic_confidence": 93.4,
+    "organic_confidence": 93.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +62,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.0,
         "weight": 0.22,
-        "detail": "4,055 forks for 16,294 stars (24.9%)."
+        "detail": "4,054 forks for 16,297 stars (24.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 87.3,
+        "score": 88.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 7 stars (0 forks, 2.2x the daily average)."
+        "detail": "Largest 24h jump was 7 stars (0 forks, 2.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +88,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 93.5,
+        "score": 93.4,
         "weight": 0.12,
-        "detail": "497 open issues for 16,294 stars (3.1%)."
+        "detail": "494 open issues for 16,297 stars (3.0%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +101,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 7 stars (0 forks, 2.2x the daily average).",
-      "Issue engagement: 497 open issues for 16,294 stars (3.1%).",
-      "Fork-to-star ratio: 4,055 forks for 16,294 stars (24.9%)."
+      "Burst pattern: Largest 24h jump was 7 stars (0 forks, 2.1x the daily average).",
+      "Issue engagement: 494 open issues for 16,297 stars (3.0%).",
+      "Fork-to-star ratio: 4,054 forks for 16,297 stars (24.9%)."
     ],
     "red_flags": []
   }

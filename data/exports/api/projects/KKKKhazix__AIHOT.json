@@ -4,38 +4,51 @@
   "description": "\u4e00\u4e2a\u81ea\u5df1\u627e\u70ed\u70b9\u3001\u81ea\u5df1\u5199\u65e5\u62a5\u7684\u7f51\u7ad9\u6846\u67b6\u3002\u628a\u4fe1\u6e90\u548c\u7cbe\u9009\u6807\u51c6\u6362\u6210\u4f60\u7684\uff0c\u5b83\u5c31\u662f\u4f60\u7684\u884c\u4e1a\u70ed\u70b9\u7ad9\u3002",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 11988,
+  "topics": [
+    "ai",
+    "llm",
+    "mcp",
+    "news-aggregator",
+    "rss",
+    "self-hosted",
+    "content-curation",
+    "typescript",
+    "chinese",
+    "daily-digest",
+    "docker-compose",
+    "postgresql"
+  ],
+  "stars": 11995,
   "forks": 2757,
   "open_issues": 1,
   "watchers": 29,
   "created_at": "2026-09-28T23:40:05Z",
-  "pushed_at": "2026-12-09T10:45:56Z",
+  "pushed_at": "2026-12-09T17:50:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/KKKKhazix.png",
-  "radar_score": 73.85,
-  "impact": 91.15,
-  "velocity": 65.16,
+  "radar_score": 75.58,
+  "impact": 91.18,
+  "velocity": 70.06,
   "health": 58.35,
-  "global_percentile": 37.29,
+  "global_percentile": 52.14,
   "category": "Generative AI",
   "sub_category": "",
   "summary": "\u4e00\u4e2a\u81ea\u5df1\u627e\u70ed\u70b9\u3001\u81ea\u5df1\u5199\u65e5\u62a5\u7684\u7f51\u7ad9\u6846\u67b6\u3002\u628a\u4fe1\u6e90\u548c\u7cbe\u9009\u6807\u51c6\u6362\u6210\u4f60\u7684\uff0c\u5b83\u5c31\u662f\u4f60\u7684\u884c\u4e1a\u70ed\u70b9\u7ad9\u3002",
   "maturity": "Unknown",
-  "stars_7d": 325,
-  "stars_30d": 2234,
-  "stars_90d": 2993,
-  "star_growth_rate_7d": 46.42857142857143,
-  "star_growth_rate_30d": 74.46666666666667,
-  "star_growth_acceleration": 0.6234812635886943,
-  "forks_7d": 64,
-  "forks_30d": 475,
+  "stars_7d": 187,
+  "stars_30d": 2238,
+  "stars_90d": 2992,
+  "star_growth_rate_7d": 46.75,
+  "star_growth_rate_30d": 74.6,
+  "star_growth_acceleration": 0.6266756032171582,
+  "forks_7d": 26,
+  "forks_30d": 469,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 135,
+  "snapshot_count": 136,
   "why_trending": "Strong momentum with 995 new stars this week. Above-average growth velocity. High developer adoption with 216 new forks this week. Active in the Uncategorized category.",
   "authenticity": {
-    "organic_confidence": 76.0,
+    "organic_confidence": 78.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,35 +57,35 @@
         "label": "Fork-to-star ratio",
         "score": 97.4,
         "weight": 0.22,
-        "detail": "2,758 forks for 11,974 stars (23.0%)."
+        "detail": "2,757 forks for 11,995 stars (23.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 71.8,
+        "score": 71.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 215 stars (48 forks, 3.3x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 73.0,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+187 stars vs +26 forks this week (expected ~43 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 96.9,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 0.63x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 25,
+        "score": 25.8,
         "weight": 0.12,
-        "detail": "0 open issues for 11,974 stars (0.0%)."
+        "detail": "1 open issues for 11,995 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +96,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,758 forks for 11,974 stars (23.0%).",
+      "Growth acceleration: Weekly growth is 0.63x the monthly baseline.",
+      "Fork-to-star ratio: 2,757 forks for 11,995 stars (23.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 0 open issues for 11,974 stars (0.0%)."
+      "Issue engagement: 1 open issues for 11,995 stars (0.0%)."
     ]
   }
 }

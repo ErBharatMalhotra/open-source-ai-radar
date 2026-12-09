@@ -4,7 +4,12 @@
   "description": "A code-completion engine for Vim",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "vim",
+    "code-completion",
+    "code-analysis",
+    "semantic-engine"
+  ],
   "stars": 25874,
   "forks": 2734,
   "open_issues": 23,
@@ -13,26 +18,26 @@
   "pushed_at": "2026-11-17T09:50:56Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ycm-core.png",
-  "radar_score": 66.71,
-  "impact": 96.52,
-  "velocity": 43.23,
-  "health": 51.87,
-  "global_percentile": 9.43,
+  "radar_score": 66.58,
+  "impact": 96.53,
+  "velocity": 43.25,
+  "health": 51.32,
+  "global_percentile": 9.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "A code-completion engine for Vim",
   "maturity": "Unknown",
-  "stars_7d": -6,
-  "stars_30d": 0,
-  "stars_90d": -16,
-  "star_growth_rate_7d": -1.0,
-  "star_growth_rate_30d": 0.0,
+  "stars_7d": -8,
+  "stars_30d": -1,
+  "stars_90d": -17,
+  "star_growth_rate_7d": -1.6,
+  "star_growth_rate_30d": -0.03333333333333333,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -3,
+  "forks_7d": -2,
   "forks_30d": -6,
-  "days_since_last_push": 20,
-  "freshness_score": 0.8187307530779818,
-  "snapshot_count": 103,
+  "days_since_last_push": 22,
+  "freshness_score": 0.8025187979624785,
+  "snapshot_count": 104,
   "authenticity": {
     "organic_confidence": 77.8,
     "verdict": "likely_organic",
@@ -43,7 +48,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "2,734 forks for 25,875 stars (10.6%)."
+        "detail": "2,734 forks for 25,874 stars (10.6%)."
       },
       {
         "key": "burst",
@@ -71,23 +76,23 @@
         "label": "Issue engagement",
         "score": 33.9,
         "weight": 0.12,
-        "detail": "23 open issues for 25,875 stars (0.1%)."
+        "detail": "23 open issues for 25,874 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 88.9,
+        "score": 88.5,
         "weight": 0.1,
-        "detail": "Last push 21 days ago."
+        "detail": "Last push 22 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 3 stars (0 forks, 3.0x the daily average).",
-      "Maintenance cadence: Last push 21 days ago.",
-      "Fork-to-star ratio: 2,734 forks for 25,875 stars (10.6%)."
+      "Maintenance cadence: Last push 22 days ago.",
+      "Fork-to-star ratio: 2,734 forks for 25,874 stars (10.6%)."
     ],
     "red_flags": [
-      "Issue engagement: 23 open issues for 25,875 stars (0.1%)."
+      "Issue engagement: 23 open issues for 25,874 stars (0.1%)."
     ]
   }
 }

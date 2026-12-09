@@ -4,7 +4,13 @@
   "description": "IronClaw is an Agent OS focused on privacy, security and extensibility",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "codeact",
+    "openclaw",
+    "rlm",
+    "rust",
+    "wasm"
+  ],
   "stars": 12720,
   "forks": 1488,
   "open_issues": 1375,
@@ -13,26 +19,26 @@
   "pushed_at": "2026-11-09T17:36:48Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nearai.png",
-  "radar_score": 71.79,
-  "impact": 92.4,
+  "radar_score": 71.74,
+  "impact": 92.43,
   "velocity": 62.85,
-  "health": 51.33,
-  "global_percentile": 25.86,
+  "health": 51.09,
+  "global_percentile": 26.0,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "IronClaw is an Agent OS focused on privacy, security and extensibility",
   "maturity": "Unknown",
   "stars_7d": 1,
   "stars_30d": 4,
-  "stars_90d": 48,
-  "star_growth_rate_7d": 0.16666666666666666,
-  "star_growth_rate_30d": 0.13793103448275862,
-  "star_growth_acceleration": 1.2083333333333333,
-  "forks_7d": 0,
-  "forks_30d": 2,
-  "days_since_last_push": 29,
-  "freshness_score": 0.7482635675785653,
-  "snapshot_count": 247,
+  "stars_90d": 46,
+  "star_growth_rate_7d": 0.14285714285714285,
+  "star_growth_rate_30d": 0.13333333333333333,
+  "star_growth_acceleration": 1.0714285714285714,
+  "forks_7d": -2,
+  "forks_30d": 0,
+  "days_since_last_push": 30,
+  "freshness_score": 0.7408182206817179,
+  "snapshot_count": 248,
   "why_trending": "Above-average growth velocity. Active in the Uncategorized category.",
   "authenticity": {
     "organic_confidence": 88.9,
@@ -44,7 +50,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "1,490 forks for 12,720 stars (11.7%)."
+        "detail": "1,488 forks for 12,720 stars (11.7%)."
       },
       {
         "key": "burst",
@@ -77,15 +83,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.4,
+        "score": 85.0,
         "weight": 0.1,
-        "detail": "Last push 29 days ago."
+        "detail": "Last push 30 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 3 stars (1 forks, 3.0x the daily average).",
-      "Maintenance cadence: Last push 29 days ago.",
-      "Fork-to-star ratio: 1,490 forks for 12,720 stars (11.7%)."
+      "Maintenance cadence: Last push 30 days ago.",
+      "Fork-to-star ratio: 1,488 forks for 12,720 stars (11.7%)."
     ],
     "red_flags": []
   }

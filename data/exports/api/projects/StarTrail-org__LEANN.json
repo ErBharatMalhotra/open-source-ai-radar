@@ -4,37 +4,54 @@
   "description": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 13859,
-  "forks": 1300,
-  "open_issues": 38,
+  "topics": [
+    "ai",
+    "faiss",
+    "langchain",
+    "llama-index",
+    "llm",
+    "localstorage",
+    "offline-first",
+    "ollama",
+    "privacy",
+    "python",
+    "rag",
+    "retrieval-augmented-generation",
+    "vector-database",
+    "vector-search",
+    "vectors",
+    "gpt-oss"
+  ],
+  "stars": 13862,
+  "forks": 1301,
+  "open_issues": 40,
   "watchers": 77,
   "created_at": "2025-06-09T06:52:59Z",
   "pushed_at": "2026-12-08T00:06:46Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/StarTrail-org.png",
-  "radar_score": 75.5,
-  "impact": 92.53,
-  "velocity": 64.42,
-  "health": 63.75,
-  "global_percentile": 50.71,
+  "radar_score": 75.41,
+  "impact": 92.51,
+  "velocity": 64.48,
+  "health": 63.38,
+  "global_percentile": 50.14,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
   "maturity": "Unknown",
-  "stars_7d": 10,
+  "stars_7d": 15,
   "stars_30d": 78,
-  "stars_90d": 223,
-  "star_growth_rate_7d": 1.4285714285714286,
-  "star_growth_rate_30d": 2.6,
-  "star_growth_acceleration": 0.5494505494505495,
-  "forks_7d": 5,
-  "forks_30d": 17,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 239,
+  "stars_90d": 210,
+  "star_growth_rate_7d": 2.142857142857143,
+  "star_growth_rate_30d": 2.689655172413793,
+  "star_growth_acceleration": 0.7967032967032966,
+  "forks_7d": 7,
+  "forks_30d": 19,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 240,
   "authenticity": {
-    "organic_confidence": 63.4,
+    "organic_confidence": 64.0,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -43,14 +60,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.8,
         "weight": 0.22,
-        "detail": "1,299 forks for 13,856 stars (9.4%)."
+        "detail": "1,301 forks for 13,862 stars (9.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 24.1,
+        "score": 25.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 27 stars (1 forks, 10.8x the daily average)."
+        "detail": "Largest 24h jump was 27 stars (1 forks, 10.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,24 +86,24 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 48.7,
+        "score": 49.4,
         "weight": 0.12,
-        "detail": "38 open issues for 13,856 stars (0.3%)."
+        "detail": "40 open issues for 13,862 stars (0.3%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,299 forks for 13,856 stars (9.4%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Fork-to-star ratio: 1,301 forks for 13,862 stars (9.4%).",
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 27 stars (1 forks, 10.8x the daily average)."
+      "Burst pattern: Largest 24h jump was 27 stars (1 forks, 10.3x the daily average)."
     ]
   }
 }

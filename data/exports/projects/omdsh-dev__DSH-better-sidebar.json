@@ -35,7 +35,7 @@
   "snapshot_count": 4,
   "why_trending": "Strong momentum with 177 new stars this week. Above-average growth velocity. High developer adoption with 14 new forks this week. Active in the Uncategorized category.",
   "authenticity": {
-    "organic_confidence": 95.3,
+    "organic_confidence": 98.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +44,14 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "552 forks for 5,445 stars (10.1%)."
+        "detail": "552 forks for 5,449 stars (10.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "No single-day star surge in the last 30 days."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -70,9 +70,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 93.9,
+        "score": 94.0,
         "weight": 0.12,
-        "detail": "172 open issues for 5,445 stars (3.2%)."
+        "detail": "174 open issues for 5,449 stars (3.2%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +83,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: No single-day star surge in the last 30 days.",
-      "Issue engagement: 172 open issues for 5,445 stars (3.2%).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Issue engagement: 174 open issues for 5,449 stars (3.2%).",
+      "Maintenance cadence: Last push 1 days ago.",
+      "Fork-to-star ratio: 552 forks for 5,449 stars (10.1%)."
     ],
     "red_flags": []
   }

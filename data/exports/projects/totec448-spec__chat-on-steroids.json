@@ -35,7 +35,7 @@
   "snapshot_count": 9,
   "why_trending": "Steady growth with 47 new stars this week. Above-average growth velocity. Active in the MCP category.",
   "authenticity": {
-    "organic_confidence": 89.4,
+    "organic_confidence": 88.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +44,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.4,
         "weight": 0.22,
-        "detail": "762 forks for 5,914 stars (12.9%)."
+        "detail": "760 forks for 5,915 stars (12.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "No single-day star surge in the last 30 days."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -70,9 +70,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 61.2,
+        "score": 60.2,
         "weight": 0.12,
-        "detail": "32 open issues for 5,914 stars (0.5%)."
+        "detail": "30 open issues for 5,915 stars (0.5%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +83,7 @@
       }
     ],
     "reasons": [
-      "Burst pattern: No single-day star surge in the last 30 days.",
-      "Fork-to-star ratio: 762 forks for 5,914 stars (12.9%).",
+      "Fork-to-star ratio: 760 forks for 5,915 stars (12.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -35,7 +35,7 @@
   "snapshot_count": 35,
   "why_trending": "Above-average growth velocity. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 91.2,
+    "organic_confidence": 86.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +44,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.0,
         "weight": 0.22,
-        "detail": "830 forks for 5,543 stars (15.0%)."
+        "detail": "832 forks for 5,550 stars (15.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 2 stars (0 forks, 0.2x the daily average)."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -72,7 +72,7 @@
         "label": "Issue engagement",
         "score": 52.1,
         "weight": 0.12,
-        "detail": "19 open issues for 5,543 stars (0.3%)."
+        "detail": "19 open issues for 5,550 stars (0.3%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +83,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 830 forks for 5,543 stars (15.0%).",
-      "Burst pattern: Largest 24h jump was 2 stars (0 forks, 0.2x the daily average).",
+      "Fork-to-star ratio: 832 forks for 5,550 stars (15.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

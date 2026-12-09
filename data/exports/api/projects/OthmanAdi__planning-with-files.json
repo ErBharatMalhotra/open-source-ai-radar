@@ -4,37 +4,58 @@
   "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
   "language": "Shell",
   "license": "MIT",
-  "topics": [],
-  "stars": 28437,
+  "topics": [
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "manus",
+    "agent-skills",
+    "planning",
+    "autonomous-agents",
+    "codex",
+    "cursor",
+    "multi-agent-systems",
+    "coding-agent",
+    "context-engineering",
+    "github-copilot",
+    "llm-agents",
+    "long-running-agents",
+    "claude-code-skills",
+    "context-rot",
+    "session-recovery",
+    "hermes-plugin",
+    "hermes-skill"
+  ],
+  "stars": 28446,
   "forks": 2347,
   "open_issues": 13,
-  "watchers": 113,
+  "watchers": 115,
   "created_at": "2026-01-03T07:37:28Z",
   "pushed_at": "2026-12-08T18:59:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OthmanAdi.png",
-  "radar_score": 75.77,
-  "impact": 95.42,
-  "velocity": 65.77,
+  "radar_score": 75.85,
+  "impact": 95.46,
+  "velocity": 65.92,
   "health": 58.35,
-  "global_percentile": 56.29,
+  "global_percentile": 54.57,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx sk",
   "maturity": "Unknown",
-  "stars_7d": 126,
-  "stars_30d": 494,
-  "stars_90d": 512,
-  "star_growth_rate_7d": 18.0,
-  "star_growth_rate_30d": 16.466666666666665,
-  "star_growth_acceleration": 1.0931174089068827,
-  "forks_7d": 2,
-  "forks_30d": 33,
+  "stars_7d": 136,
+  "stars_30d": 497,
+  "stars_90d": 521,
+  "star_growth_rate_7d": 19.428571428571427,
+  "star_growth_rate_30d": 16.566666666666666,
+  "star_growth_acceleration": 1.1727507904570278,
+  "forks_7d": 1,
+  "forks_30d": 34,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 363,
+  "snapshot_count": 364,
   "authenticity": {
-    "organic_confidence": 83.3,
+    "organic_confidence": 83.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 93.7,
         "weight": 0.22,
-        "detail": "2,347 forks for 28,434 stars (8.3%)."
+        "detail": "2,347 forks for 28,446 stars (8.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.8,
+        "score": 94.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 26 stars (0 forks, 1.6x the daily average)."
       },
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 29.2,
+        "score": 29.6,
         "weight": 0.12,
-        "detail": "12 open issues for 28,434 stars (0.0%)."
+        "detail": "13 open issues for 28,446 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,347 forks for 28,434 stars (8.3%).",
+      "Fork-to-star ratio: 2,347 forks for 28,446 stars (8.3%).",
       "Burst pattern: Largest 24h jump was 26 stars (0 forks, 1.6x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 12 open issues for 28,434 stars (0.0%)."
+      "Issue engagement: 13 open issues for 28,446 stars (0.0%)."
     ]
   }
 }

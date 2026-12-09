@@ -4,7 +4,17 @@
   "description": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java\u8bca\u65ad\u5229\u5668Arthas",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "java",
+    "agent",
+    "trace",
+    "jvm",
+    "arthas",
+    "trouble-shooting",
+    "diagnosis",
+    "classloader",
+    "alibaba"
+  ],
   "stars": 37654,
   "forks": 7645,
   "open_issues": 391,
@@ -13,28 +23,28 @@
   "pushed_at": "2026-12-01T09:53:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
-  "radar_score": 75.76,
+  "radar_score": 75.68,
   "impact": 98.22,
-  "velocity": 60.22,
-  "health": 61.6,
-  "global_percentile": 53.71,
+  "velocity": 60.21,
+  "health": 61.26,
+  "global_percentile": 52.57,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Alibaba Java Diagnostic Tool Arthas/Alibaba Java\u8bca\u65ad\u5229\u5668Arthas",
   "maturity": "Unknown",
-  "stars_7d": 11,
+  "stars_7d": 4,
   "stars_30d": 41,
   "stars_90d": 72,
-  "star_growth_rate_7d": 1.5714285714285714,
-  "star_growth_rate_30d": 1.3666666666666667,
-  "star_growth_acceleration": 1.1498257839721253,
-  "forks_7d": 2,
-  "forks_30d": 0,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 179,
+  "star_growth_rate_7d": 0.5714285714285714,
+  "star_growth_rate_30d": 1.4137931034482758,
+  "star_growth_acceleration": 0.40418118466898956,
+  "forks_7d": 4,
+  "forks_30d": 2,
+  "days_since_last_push": 7,
+  "freshness_score": 0.9323938199059483,
+  "snapshot_count": 180,
   "authenticity": {
-    "organic_confidence": 77.8,
+    "organic_confidence": 77.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +53,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.9,
         "weight": 0.22,
-        "detail": "7,644 forks for 37,654 stars (20.3%)."
+        "detail": "7,645 forks for 37,654 stars (20.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 53.2,
+        "score": 51.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 7 stars (-1 forks, 4.9x the daily average)."
+        "detail": "Largest 24h jump was 7 stars (-1 forks, 5.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -84,7 +94,7 @@
     "reasons": [
       "Issue engagement: 391 open issues for 37,654 stars (1.0%).",
       "Maintenance cadence: Last push 7 days ago.",
-      "Fork-to-star ratio: 7,644 forks for 37,654 stars (20.3%)."
+      "Fork-to-star ratio: 7,645 forks for 37,654 stars (20.3%)."
     ],
     "red_flags": []
   }

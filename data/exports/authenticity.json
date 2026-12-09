@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T03:33:04.374013+00:00",
-  "total_scored": 7693,
+  "generated_at": "2026-12-09T14:37:09.373297+00:00",
+  "total_scored": 7710,
   "buckets": {
-    "organic": 4026,
-    "likely_organic": 2898,
-    "mixed": 571,
-    "suspicious": 198
+    "organic": 4034,
+    "likely_organic": 2907,
+    "mixed": 570,
+    "suspicious": 199
   },
   "most_suspicious": [
     {
       "repo_full_name": "sanath-kumar-s/CleverWick",
-      "stars": 102,
+      "stars": 103,
       "forks": 0,
       "stars_7d": 0,
       "fork_ratio": 0.0,
@@ -24,7 +24,7 @@
           "label": "Fork-to-star ratio",
           "score": 5,
           "weight": 0.22,
-          "detail": "0 forks for 102 stars (0.0%)."
+          "detail": "0 forks for 103 stars (0.0%)."
         },
         {
           "key": "burst",
@@ -52,7 +52,7 @@
           "label": "Issue engagement",
           "score": 25,
           "weight": 0.12,
-          "detail": "0 open issues for 102 stars (0.0%)."
+          "detail": "0 open issues for 103 stars (0.0%)."
         },
         {
           "key": "maintenance",
@@ -64,11 +64,11 @@
       ],
       "reasons": [],
       "red_flags": [
-        "Fork-to-star ratio: 0 forks for 102 stars (0.0%).",
-        "Issue engagement: 0 open issues for 102 stars (0.0%).",
+        "Fork-to-star ratio: 0 forks for 103 stars (0.0%).",
+        "Issue engagement: 0 open issues for 103 stars (0.0%).",
         "Maintenance cadence: Last push 253 days ago."
       ],
-      "computed_at": "2026-12-09T03:33:04.011978+00:00"
+      "computed_at": "2026-12-09T14:37:09.016295+00:00"
     },
     {
       "repo_full_name": "FrankHui/paragents",
@@ -129,7 +129,7 @@
         "Fork-to-star ratio: 0 forks for 241 stars (0.0%).",
         "Issue engagement: 0 open issues for 241 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.976097+00:00"
+      "computed_at": "2026-12-09T14:37:08.988854+00:00"
     },
     {
       "repo_full_name": "syfr512/SweetrollLM",
@@ -137,7 +137,7 @@
       "forks": 0,
       "stars_7d": 0,
       "fork_ratio": 0.0,
-      "organic_confidence": 20.6,
+      "organic_confidence": 20.5,
       "label": "Low Confidence",
       "verdict": "suspicious",
       "summary": "Pattern matches known star inflation.",
@@ -180,9 +180,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 49.4,
+          "score": 49.2,
           "weight": 0.1,
-          "detail": "Last push 164 days ago."
+          "detail": "Last push 165 days ago."
         }
       ],
       "reasons": [],
@@ -190,7 +190,7 @@
         "Fork-to-star ratio: 0 forks for 148 stars (0.0%).",
         "Issue engagement: 0 open issues for 148 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.997384+00:00"
+      "computed_at": "2026-12-09T14:37:09.005382+00:00"
     },
     {
       "repo_full_name": "usedotai/dot-loom",
@@ -251,7 +251,68 @@
         "Fork-to-star ratio: 0 forks for 136 stars (0.0%).",
         "Issue engagement: 0 open issues for 136 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.000851+00:00"
+      "computed_at": "2026-12-09T14:37:09.007948+00:00"
+    },
+    {
+      "repo_full_name": "AhmadHassan-BTed/B",
+      "stars": 5142,
+      "forks": 4,
+      "stars_7d": 0,
+      "fork_ratio": 0.0008,
+      "organic_confidence": 24.0,
+      "label": "Low Confidence",
+      "verdict": "suspicious",
+      "summary": "Pattern matches known star inflation.",
+      "signals": [
+        {
+          "key": "fork_ratio",
+          "label": "Fork-to-star ratio",
+          "score": 10.8,
+          "weight": 0.22,
+          "detail": "4 forks for 5,142 stars (0.1%)."
+        },
+        {
+          "key": "burst",
+          "label": "Burst pattern",
+          "score": null,
+          "weight": 0.24,
+          "detail": "Not enough snapshots yet."
+        },
+        {
+          "key": "alignment",
+          "label": "Star/fork velocity alignment",
+          "score": null,
+          "weight": 0.18,
+          "detail": "Weekly star growth too small to compare."
+        },
+        {
+          "key": "acceleration",
+          "label": "Growth acceleration",
+          "score": null,
+          "weight": 0.14,
+          "detail": "No acceleration data."
+        },
+        {
+          "key": "engagement",
+          "label": "Issue engagement",
+          "score": 25,
+          "weight": 0.12,
+          "detail": "0 open issues for 5,142 stars (0.0%)."
+        },
+        {
+          "key": "maintenance",
+          "label": "Maintenance cadence",
+          "score": 51.9,
+          "weight": 0.1,
+          "detail": "Last push 155 days ago."
+        }
+      ],
+      "reasons": [],
+      "red_flags": [
+        "Fork-to-star ratio: 4 forks for 5,142 stars (0.1%).",
+        "Issue engagement: 0 open issues for 5,142 stars (0.0%)."
+      ],
+      "computed_at": "2026-12-09T14:37:08.900565+00:00"
     },
     {
       "repo_full_name": "endend2003-cmd/Tactical-Matrix-Console",
@@ -302,9 +363,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 64.7,
+          "score": 64.4,
           "weight": 0.1,
-          "detail": "Last push 109 days ago."
+          "detail": "Last push 110 days ago."
         }
       ],
       "reasons": [],
@@ -312,7 +373,7 @@
         "Fork-to-star ratio: 0 forks for 117 stars (0.0%).",
         "Issue engagement: 0 open issues for 117 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.006660+00:00"
+      "computed_at": "2026-12-09T14:37:09.012419+00:00"
     },
     {
       "repo_full_name": "rafaelmateo123/Arena-of-Autonomous-Threads",
@@ -363,9 +424,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 64.7,
+          "score": 64.4,
           "weight": 0.1,
-          "detail": "Last push 109 days ago."
+          "detail": "Last push 110 days ago."
         }
       ],
       "reasons": [],
@@ -373,7 +434,7 @@
         "Fork-to-star ratio: 0 forks for 117 stars (0.0%).",
         "Issue engagement: 0 open issues for 117 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.006749+00:00"
+      "computed_at": "2026-12-09T14:37:09.012434+00:00"
     },
     {
       "repo_full_name": "charan820/PhantomCrowd-Simulacra",
@@ -424,9 +485,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 64.7,
+          "score": 64.4,
           "weight": 0.1,
-          "detail": "Last push 109 days ago."
+          "detail": "Last push 110 days ago."
         }
       ],
       "reasons": [],
@@ -434,7 +495,7 @@
         "Fork-to-star ratio: 0 forks for 116 stars (0.0%).",
         "Issue engagement: 0 open issues for 116 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.007139+00:00"
+      "computed_at": "2026-12-09T14:37:09.012734+00:00"
     },
     {
       "repo_full_name": "Atrayee-dev/secure-ai-agent-boundary",
@@ -485,9 +546,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 64.7,
+          "score": 64.4,
           "weight": 0.1,
-          "detail": "Last push 109 days ago."
+          "detail": "Last push 110 days ago."
         }
       ],
       "reasons": [],
@@ -495,7 +556,7 @@
         "Fork-to-star ratio: 0 forks for 115 stars (0.0%).",
         "Issue engagement: 0 open issues for 115 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.007461+00:00"
+      "computed_at": "2026-12-09T14:37:09.012963+00:00"
     },
     {
       "repo_full_name": "janaador0827-commits/simulacra-forge",
@@ -546,9 +607,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 64.7,
+          "score": 64.4,
           "weight": 0.1,
-          "detail": "Last push 109 days ago."
+          "detail": "Last push 110 days ago."
         }
       ],
       "reasons": [],
@@ -556,68 +617,7 @@
         "Fork-to-star ratio: 0 forks for 115 stars (0.0%).",
         "Issue engagement: 0 open issues for 115 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.007483+00:00"
-    },
-    {
-      "repo_full_name": "AhmadHassan-BTed/B",
-      "stars": 5144,
-      "forks": 4,
-      "stars_7d": 0,
-      "fork_ratio": 0.0008,
-      "organic_confidence": 24.1,
-      "label": "Low Confidence",
-      "verdict": "suspicious",
-      "summary": "Pattern matches known star inflation.",
-      "signals": [
-        {
-          "key": "fork_ratio",
-          "label": "Fork-to-star ratio",
-          "score": 10.8,
-          "weight": 0.22,
-          "detail": "4 forks for 5,144 stars (0.1%)."
-        },
-        {
-          "key": "burst",
-          "label": "Burst pattern",
-          "score": null,
-          "weight": 0.24,
-          "detail": "Not enough snapshots yet."
-        },
-        {
-          "key": "alignment",
-          "label": "Star/fork velocity alignment",
-          "score": null,
-          "weight": 0.18,
-          "detail": "Weekly star growth too small to compare."
-        },
-        {
-          "key": "acceleration",
-          "label": "Growth acceleration",
-          "score": null,
-          "weight": 0.14,
-          "detail": "No acceleration data."
-        },
-        {
-          "key": "engagement",
-          "label": "Issue engagement",
-          "score": 25,
-          "weight": 0.12,
-          "detail": "0 open issues for 5,144 stars (0.0%)."
-        },
-        {
-          "key": "maintenance",
-          "label": "Maintenance cadence",
-          "score": 52.2,
-          "weight": 0.1,
-          "detail": "Last push 154 days ago."
-        }
-      ],
-      "reasons": [],
-      "red_flags": [
-        "Fork-to-star ratio: 4 forks for 5,144 stars (0.1%).",
-        "Issue engagement: 0 open issues for 5,144 stars (0.0%)."
-      ],
-      "computed_at": "2026-12-09T03:33:03.861900+00:00"
+      "computed_at": "2026-12-09T14:37:09.012978+00:00"
     },
     {
       "repo_full_name": "CoordClaw/CoordClaw",
@@ -625,7 +625,7 @@
       "forks": 0,
       "stars_7d": 0,
       "fork_ratio": 0.0,
-      "organic_confidence": 24.2,
+      "organic_confidence": 24.1,
       "label": "Low Confidence",
       "verdict": "suspicious",
       "summary": "Pattern matches known star inflation.",
@@ -668,9 +668,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 65.3,
+          "score": 65.0,
           "weight": 0.1,
-          "detail": "Last push 107 days ago."
+          "detail": "Last push 108 days ago."
         }
       ],
       "reasons": [],
@@ -678,7 +678,68 @@
         "Fork-to-star ratio: 0 forks for 162 stars (0.0%).",
         "Issue engagement: 0 open issues for 162 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.993615+00:00"
+      "computed_at": "2026-12-09T14:37:09.001640+00:00"
+    },
+    {
+      "repo_full_name": "ChaoYuZhang001/CaoGen",
+      "stars": 121,
+      "forks": 0,
+      "stars_7d": 0,
+      "fork_ratio": 0.0,
+      "organic_confidence": 24.4,
+      "label": "Low Confidence",
+      "verdict": "suspicious",
+      "summary": "Pattern matches known star inflation.",
+      "signals": [
+        {
+          "key": "fork_ratio",
+          "label": "Fork-to-star ratio",
+          "score": 5,
+          "weight": 0.22,
+          "detail": "0 forks for 121 stars (0.0%)."
+        },
+        {
+          "key": "burst",
+          "label": "Burst pattern",
+          "score": null,
+          "weight": 0.24,
+          "detail": "Not enough snapshots yet."
+        },
+        {
+          "key": "alignment",
+          "label": "Star/fork velocity alignment",
+          "score": null,
+          "weight": 0.18,
+          "detail": "Weekly star growth too small to compare."
+        },
+        {
+          "key": "acceleration",
+          "label": "Growth acceleration",
+          "score": null,
+          "weight": 0.14,
+          "detail": "No acceleration data."
+        },
+        {
+          "key": "engagement",
+          "label": "Issue engagement",
+          "score": 25,
+          "weight": 0.12,
+          "detail": "0 open issues for 121 stars (0.0%)."
+        },
+        {
+          "key": "maintenance",
+          "label": "Maintenance cadence",
+          "score": 66.4,
+          "weight": 0.1,
+          "detail": "Last push 103 days ago."
+        }
+      ],
+      "reasons": [],
+      "red_flags": [
+        "Fork-to-star ratio: 0 forks for 121 stars (0.0%).",
+        "Issue engagement: 0 open issues for 121 stars (0.0%)."
+      ],
+      "computed_at": "2026-12-09T14:37:09.011648+00:00"
     },
     {
       "repo_full_name": "nil-sakariya/uninstall-copilot",
@@ -739,7 +800,7 @@
         "Fork-to-star ratio: 0 forks for 150 stars (0.0%).",
         "Issue engagement: 0 open issues for 150 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.996886+00:00"
+      "computed_at": "2026-12-09T14:37:09.005037+00:00"
     },
     {
       "repo_full_name": "DDGTESTDEV-IONICS/ollama-gui-simple",
@@ -800,7 +861,7 @@
         "Fork-to-star ratio: 0 forks for 150 stars (0.0%).",
         "Issue engagement: 0 open issues for 150 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.996909+00:00"
+      "computed_at": "2026-12-09T14:37:09.005056+00:00"
     },
     {
       "repo_full_name": "nooour2/buzz-transcriber-alt",
@@ -861,7 +922,7 @@
         "Fork-to-star ratio: 0 forks for 150 stars (0.0%).",
         "Issue engagement: 0 open issues for 150 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.996930+00:00"
+      "computed_at": "2026-12-09T14:37:09.005071+00:00"
     },
     {
       "repo_full_name": "24vojo-coder/rembg-gui-batch",
@@ -922,7 +983,7 @@
         "Fork-to-star ratio: 0 forks for 150 stars (0.0%).",
         "Issue engagement: 0 open issues for 150 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.996950+00:00"
+      "computed_at": "2026-12-09T14:37:09.005088+00:00"
     },
     {
       "repo_full_name": "claudiosequeida81-maker/whisper-gui-windows",
@@ -983,68 +1044,7 @@
         "Fork-to-star ratio: 0 forks for 150 stars (0.0%).",
         "Issue engagement: 0 open issues for 150 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.996969+00:00"
-    },
-    {
-      "repo_full_name": "ChaoYuZhang001/CaoGen",
-      "stars": 121,
-      "forks": 0,
-      "stars_7d": 0,
-      "fork_ratio": 0.0,
-      "organic_confidence": 24.5,
-      "label": "Low Confidence",
-      "verdict": "suspicious",
-      "summary": "Pattern matches known star inflation.",
-      "signals": [
-        {
-          "key": "fork_ratio",
-          "label": "Fork-to-star ratio",
-          "score": 5,
-          "weight": 0.22,
-          "detail": "0 forks for 121 stars (0.0%)."
-        },
-        {
-          "key": "burst",
-          "label": "Burst pattern",
-          "score": null,
-          "weight": 0.24,
-          "detail": "Not enough snapshots yet."
-        },
-        {
-          "key": "alignment",
-          "label": "Star/fork velocity alignment",
-          "score": null,
-          "weight": 0.18,
-          "detail": "Weekly star growth too small to compare."
-        },
-        {
-          "key": "acceleration",
-          "label": "Growth acceleration",
-          "score": null,
-          "weight": 0.14,
-          "detail": "No acceleration data."
-        },
-        {
-          "key": "engagement",
-          "label": "Issue engagement",
-          "score": 25,
-          "weight": 0.12,
-          "detail": "0 open issues for 121 stars (0.0%)."
-        },
-        {
-          "key": "maintenance",
-          "label": "Maintenance cadence",
-          "score": 66.7,
-          "weight": 0.1,
-          "detail": "Last push 102 days ago."
-        }
-      ],
-      "reasons": [],
-      "red_flags": [
-        "Fork-to-star ratio: 0 forks for 121 stars (0.0%).",
-        "Issue engagement: 0 open issues for 121 stars (0.0%)."
-      ],
-      "computed_at": "2026-12-09T03:33:04.005593+00:00"
+      "computed_at": "2026-12-09T14:37:09.005104+00:00"
     },
     {
       "repo_full_name": "allouacheelias/disable-copilot-gui",
@@ -1105,7 +1105,7 @@
         "Fork-to-star ratio: 0 forks for 119 stars (0.0%).",
         "Issue engagement: 0 open issues for 119 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:04.006388+00:00"
+      "computed_at": "2026-12-09T14:37:09.012191+00:00"
     },
     {
       "repo_full_name": "Powertracall/local-llm-suite",
@@ -1166,7 +1166,7 @@
         "Fork-to-star ratio: 0 forks for 287 stars (0.0%).",
         "Issue engagement: 0 open issues for 287 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.969189+00:00"
+      "computed_at": "2026-12-09T14:37:08.983539+00:00"
     },
     {
       "repo_full_name": "tudoumashu/ai-memory-skillpack",
@@ -1174,7 +1174,7 @@
       "forks": 0,
       "stars_7d": 0,
       "fork_ratio": 0.0,
-      "organic_confidence": 25.2,
+      "organic_confidence": 25.1,
       "label": "Low Confidence",
       "verdict": "suspicious",
       "summary": "Pattern matches known star inflation.",
@@ -1217,9 +1217,9 @@
         {
           "key": "maintenance",
           "label": "Maintenance cadence",
-          "score": 69.7,
+          "score": 69.4,
           "weight": 0.1,
-          "detail": "Last push 91 days ago."
+          "detail": "Last push 92 days ago."
         }
       ],
       "reasons": [],
@@ -1227,14 +1227,76 @@
         "Fork-to-star ratio: 0 forks for 491 stars (0.0%).",
         "Issue engagement: 0 open issues for 491 stars (0.0%)."
       ],
-      "computed_at": "2026-12-09T03:33:03.947755+00:00"
+      "computed_at": "2026-12-09T14:37:08.966842+00:00"
     }
   ],
   "most_organic": [
     {
       "repo_full_name": "FuzzyGrim/Yamtrack",
-      "stars": 3911,
-      "forks": 403,
+      "stars": 3914,
+      "forks": 405,
+      "stars_7d": 0,
+      "fork_ratio": 0.1035,
+      "organic_confidence": 100.0,
+      "label": "High Confidence",
+      "verdict": "organic",
+      "summary": "Growth pattern looks organic.",
+      "signals": [
+        {
+          "key": "fork_ratio",
+          "label": "Fork-to-star ratio",
+          "score": 99.9,
+          "weight": 0.22,
+          "detail": "405 forks for 3,914 stars (10.3%)."
+        },
+        {
+          "key": "burst",
+          "label": "Burst pattern",
+          "score": null,
+          "weight": 0.24,
+          "detail": "Not enough snapshots yet."
+        },
+        {
+          "key": "alignment",
+          "label": "Star/fork velocity alignment",
+          "score": null,
+          "weight": 0.18,
+          "detail": "Weekly star growth too small to compare."
+        },
+        {
+          "key": "acceleration",
+          "label": "Growth acceleration",
+          "score": null,
+          "weight": 0.14,
+          "detail": "No acceleration data."
+        },
+        {
+          "key": "engagement",
+          "label": "Issue engagement",
+          "score": 100,
+          "weight": 0.12,
+          "detail": "355 open issues for 3,914 stars (9.1%)."
+        },
+        {
+          "key": "maintenance",
+          "label": "Maintenance cadence",
+          "score": 100,
+          "weight": 0.1,
+          "detail": "Last push 0 days ago."
+        }
+      ],
+      "reasons": [
+        "Fork-to-star ratio: 405 forks for 3,914 stars (10.3%).",
+        "Issue engagement: 355 open issues for 3,914 stars (9.1%).",
+        "Maintenance cadence: Last push 0 days ago."
+      ],
+      "red_flags": [],
+      "computed_at": "2026-12-09T14:37:08.906421+00:00"
+    },
+    {
+      "repo_full_name": "zephium-browser/Zephium",
+      "stars": 1379,
+      "forks": 142,
       "stars_7d": 0,
       "fork_ratio": 0.103,
       "organic_confidence": 100.0,
@@ -1247,7 +1309,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "403 forks for 3,911 stars (10.3%)."
+          "detail": "142 forks for 1,379 stars (10.3%)."
         },
         {
           "key": "burst",
@@ -1275,7 +1337,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "354 open issues for 3,911 stars (9.1%)."
+          "detail": "86 open issues for 1,379 stars (6.2%)."
         },
         {
           "key": "maintenance",
@@ -1286,19 +1348,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 403 forks for 3,911 stars (10.3%).",
-        "Issue engagement: 354 open issues for 3,911 stars (9.1%).",
+        "Fork-to-star ratio: 142 forks for 1,379 stars (10.3%).",
+        "Issue engagement: 86 open issues for 1,379 stars (6.2%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.869420+00:00"
+      "computed_at": "2026-12-09T14:37:08.932846+00:00"
     },
     {
-      "repo_full_name": "zephium-browser/Zephium",
-      "stars": 1380,
-      "forks": 142,
+      "repo_full_name": "strands-agents/box",
+      "stars": 818,
+      "forks": 85,
       "stars_7d": 0,
-      "fork_ratio": 0.1029,
+      "fork_ratio": 0.1039,
       "organic_confidence": 100.0,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1309,7 +1371,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "142 forks for 1,380 stars (10.3%)."
+          "detail": "85 forks for 818 stars (10.4%)."
         },
         {
           "key": "burst",
@@ -1337,7 +1399,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "88 open issues for 1,380 stars (6.4%)."
+          "detail": "141 open issues for 818 stars (17.2%)."
         },
         {
           "key": "maintenance",
@@ -1348,19 +1410,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 142 forks for 1,380 stars (10.3%).",
-        "Issue engagement: 88 open issues for 1,380 stars (6.4%).",
+        "Fork-to-star ratio: 85 forks for 818 stars (10.4%).",
+        "Issue engagement: 141 open issues for 818 stars (17.2%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.903330+00:00"
+      "computed_at": "2026-12-09T14:37:08.949665+00:00"
     },
     {
       "repo_full_name": "vercel/eve",
-      "stars": 6229,
-      "forks": 705,
+      "stars": 6238,
+      "forks": 708,
       "stars_7d": 0,
-      "fork_ratio": 0.1132,
+      "fork_ratio": 0.1135,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1371,7 +1433,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.7,
           "weight": 0.22,
-          "detail": "705 forks for 6,229 stars (11.3%)."
+          "detail": "708 forks for 6,238 stars (11.3%)."
         },
         {
           "key": "burst",
@@ -1399,7 +1461,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "333 open issues for 6,229 stars (5.3%)."
+          "detail": "325 open issues for 6,238 stars (5.2%)."
         },
         {
           "key": "maintenance",
@@ -1410,19 +1472,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 705 forks for 6,229 stars (11.3%).",
+        "Fork-to-star ratio: 708 forks for 6,238 stars (11.3%).",
         "Burst pattern: Largest 24h jump was 1 stars (0 forks, 0.1x the daily average).",
-        "Issue engagement: 333 open issues for 6,229 stars (5.3%)."
+        "Issue engagement: 325 open issues for 6,238 stars (5.2%)."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.857469+00:00"
+      "computed_at": "2026-12-09T14:37:08.897147+00:00"
     },
     {
       "repo_full_name": "github/gh-aw",
-      "stars": 5810,
+      "stars": 5816,
       "forks": 668,
       "stars_7d": 0,
-      "fork_ratio": 0.115,
+      "fork_ratio": 0.1149,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1433,7 +1495,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.7,
           "weight": 0.22,
-          "detail": "668 forks for 5,810 stars (11.5%)."
+          "detail": "668 forks for 5,816 stars (11.5%)."
         },
         {
           "key": "burst",
@@ -1461,7 +1523,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "470 open issues for 5,810 stars (8.1%)."
+          "detail": "491 open issues for 5,816 stars (8.4%)."
         },
         {
           "key": "maintenance",
@@ -1472,16 +1534,16 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 668 forks for 5,810 stars (11.5%).",
+        "Fork-to-star ratio: 668 forks for 5,816 stars (11.5%).",
         "Burst pattern: Largest 24h jump was 2 stars (0 forks, 0.4x the daily average).",
-        "Issue engagement: 470 open issues for 5,810 stars (8.1%)."
+        "Issue engagement: 491 open issues for 5,816 stars (8.4%)."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.859363+00:00"
+      "computed_at": "2026-12-09T14:37:08.898610+00:00"
     },
     {
       "repo_full_name": "edison7009/EchoBird",
-      "stars": 3614,
+      "stars": 3615,
       "forks": 410,
       "stars_7d": 0,
       "fork_ratio": 0.1134,
@@ -1495,7 +1557,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.7,
           "weight": 0.22,
-          "detail": "410 forks for 3,614 stars (11.3%)."
+          "detail": "410 forks for 3,615 stars (11.3%)."
         },
         {
           "key": "burst",
@@ -1523,7 +1585,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "402 open issues for 3,614 stars (11.1%)."
+          "detail": "402 open issues for 3,615 stars (11.1%)."
         },
         {
           "key": "maintenance",
@@ -1534,79 +1596,17 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 410 forks for 3,614 stars (11.3%).",
-        "Issue engagement: 402 open issues for 3,614 stars (11.1%).",
+        "Fork-to-star ratio: 410 forks for 3,615 stars (11.3%).",
+        "Issue engagement: 402 open issues for 3,615 stars (11.1%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.871731+00:00"
-    },
-    {
-      "repo_full_name": "Gentleman-Programming/gentle-shell",
-      "stars": 3298,
-      "forks": 328,
-      "stars_7d": 0,
-      "fork_ratio": 0.0995,
-      "organic_confidence": 99.9,
-      "label": "High Confidence",
-      "verdict": "organic",
-      "summary": "Growth pattern looks organic.",
-      "signals": [
-        {
-          "key": "fork_ratio",
-          "label": "Fork-to-star ratio",
-          "score": 99.8,
-          "weight": 0.22,
-          "detail": "328 forks for 3,298 stars (9.9%)."
-        },
-        {
-          "key": "burst",
-          "label": "Burst pattern",
-          "score": null,
-          "weight": 0.24,
-          "detail": "Not enough snapshots yet."
-        },
-        {
-          "key": "alignment",
-          "label": "Star/fork velocity alignment",
-          "score": null,
-          "weight": 0.18,
-          "detail": "Weekly star growth too small to compare."
-        },
-        {
-          "key": "acceleration",
-          "label": "Growth acceleration",
-          "score": null,
-          "weight": 0.14,
-          "detail": "No acceleration data."
-        },
-        {
-          "key": "engagement",
-          "label": "Issue engagement",
-          "score": 100,
-          "weight": 0.12,
-          "detail": "271 open issues for 3,298 stars (8.2%)."
-        },
-        {
-          "key": "maintenance",
-          "label": "Maintenance cadence",
-          "score": 100,
-          "weight": 0.1,
-          "detail": "Last push 0 days ago."
-        }
-      ],
-      "reasons": [
-        "Fork-to-star ratio: 328 forks for 3,298 stars (9.9%).",
-        "Issue engagement: 271 open issues for 3,298 stars (8.2%).",
-        "Maintenance cadence: Last push 0 days ago."
-      ],
-      "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.875720+00:00"
+      "computed_at": "2026-12-09T14:37:08.908255+00:00"
     },
     {
       "repo_full_name": "zzet/gortex",
-      "stars": 2874,
-      "forks": 302,
+      "stars": 2884,
+      "forks": 303,
       "stars_7d": 0,
       "fork_ratio": 0.1051,
       "organic_confidence": 99.9,
@@ -1619,7 +1619,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "302 forks for 2,874 stars (10.5%)."
+          "detail": "303 forks for 2,884 stars (10.5%)."
         },
         {
           "key": "burst",
@@ -1647,7 +1647,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "246 open issues for 2,874 stars (8.6%)."
+          "detail": "245 open issues for 2,884 stars (8.5%)."
         },
         {
           "key": "maintenance",
@@ -1658,19 +1658,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 302 forks for 2,874 stars (10.5%).",
-        "Issue engagement: 246 open issues for 2,874 stars (8.6%).",
+        "Fork-to-star ratio: 303 forks for 2,884 stars (10.5%).",
+        "Issue engagement: 245 open issues for 2,884 stars (8.5%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.879677+00:00"
+      "computed_at": "2026-12-09T14:37:08.913381+00:00"
     },
     {
       "repo_full_name": "happier-dev/happier",
-      "stars": 2660,
-      "forks": 282,
+      "stars": 2682,
+      "forks": 284,
       "stars_7d": 0,
-      "fork_ratio": 0.106,
+      "fork_ratio": 0.1059,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1681,7 +1681,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "282 forks for 2,660 stars (10.6%)."
+          "detail": "284 forks for 2,682 stars (10.6%)."
         },
         {
           "key": "burst",
@@ -1709,7 +1709,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "322 open issues for 2,660 stars (12.1%)."
+          "detail": "326 open issues for 2,682 stars (12.2%)."
         },
         {
           "key": "maintenance",
@@ -1720,19 +1720,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 282 forks for 2,660 stars (10.6%).",
-        "Issue engagement: 322 open issues for 2,660 stars (12.1%).",
+        "Fork-to-star ratio: 284 forks for 2,682 stars (10.6%).",
+        "Issue engagement: 326 open issues for 2,682 stars (12.2%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.882410+00:00"
+      "computed_at": "2026-12-09T14:37:08.916405+00:00"
     },
     {
       "repo_full_name": "leepokai/Codync",
-      "stars": 2660,
-      "forks": 293,
+      "stars": 2662,
+      "forks": 294,
       "stars_7d": 0,
-      "fork_ratio": 0.1102,
+      "fork_ratio": 0.1104,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1743,7 +1743,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.8,
           "weight": 0.22,
-          "detail": "293 forks for 2,660 stars (11.0%)."
+          "detail": "294 forks for 2,662 stars (11.0%)."
         },
         {
           "key": "burst",
@@ -1769,9 +1769,9 @@
         {
           "key": "engagement",
           "label": "Issue engagement",
-          "score": 99.9,
+          "score": 100,
           "weight": 0.12,
-          "detail": "132 open issues for 2,660 stars (5.0%)."
+          "detail": "134 open issues for 2,662 stars (5.0%)."
         },
         {
           "key": "maintenance",
@@ -1782,19 +1782,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 293 forks for 2,660 stars (11.0%).",
-        "Issue engagement: 132 open issues for 2,660 stars (5.0%).",
+        "Fork-to-star ratio: 294 forks for 2,662 stars (11.0%).",
+        "Issue engagement: 134 open issues for 2,662 stars (5.0%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.882432+00:00"
+      "computed_at": "2026-12-09T14:37:08.916563+00:00"
     },
     {
       "repo_full_name": "LodyAI/Lody",
-      "stars": 1911,
+      "stars": 1918,
       "forks": 212,
       "stars_7d": 0,
-      "fork_ratio": 0.1109,
+      "fork_ratio": 0.1105,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1805,7 +1805,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.8,
           "weight": 0.22,
-          "detail": "212 forks for 1,911 stars (11.1%)."
+          "detail": "212 forks for 1,918 stars (11.1%)."
         },
         {
           "key": "burst",
@@ -1833,7 +1833,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "242 open issues for 1,911 stars (12.7%)."
+          "detail": "241 open issues for 1,918 stars (12.6%)."
         },
         {
           "key": "maintenance",
@@ -1844,19 +1844,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 212 forks for 1,911 stars (11.1%).",
-        "Issue engagement: 242 open issues for 1,911 stars (12.7%).",
+        "Fork-to-star ratio: 212 forks for 1,918 stars (11.1%).",
+        "Issue engagement: 241 open issues for 1,918 stars (12.6%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.892725+00:00"
+      "computed_at": "2026-12-09T14:37:08.924453+00:00"
     },
     {
       "repo_full_name": "reacher-z/Awesome-CUA",
-      "stars": 1562,
+      "stars": 1565,
       "forks": 172,
       "stars_7d": 0,
-      "fork_ratio": 0.1101,
+      "fork_ratio": 0.1099,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1867,7 +1867,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.8,
           "weight": 0.22,
-          "detail": "172 forks for 1,562 stars (11.0%)."
+          "detail": "172 forks for 1,565 stars (11.0%)."
         },
         {
           "key": "burst",
@@ -1895,7 +1895,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "1,293 open issues for 1,562 stars (82.8%)."
+          "detail": "1,293 open issues for 1,565 stars (82.6%)."
         },
         {
           "key": "maintenance",
@@ -1906,19 +1906,81 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 172 forks for 1,562 stars (11.0%).",
-        "Issue engagement: 1,293 open issues for 1,562 stars (82.8%).",
+        "Fork-to-star ratio: 172 forks for 1,565 stars (11.0%).",
+        "Issue engagement: 1,293 open issues for 1,565 stars (82.6%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.899481+00:00"
+      "computed_at": "2026-12-09T14:37:08.929797+00:00"
     },
     {
-      "repo_full_name": "strands-agents/box",
-      "stars": 799,
-      "forks": 85,
+      "repo_full_name": "jjang-ai/vmlx",
+      "stars": 931,
+      "forks": 104,
       "stars_7d": 0,
-      "fork_ratio": 0.1064,
+      "fork_ratio": 0.1117,
+      "organic_confidence": 99.9,
+      "label": "High Confidence",
+      "verdict": "organic",
+      "summary": "Growth pattern looks organic.",
+      "signals": [
+        {
+          "key": "fork_ratio",
+          "label": "Fork-to-star ratio",
+          "score": 99.8,
+          "weight": 0.22,
+          "detail": "104 forks for 931 stars (11.2%)."
+        },
+        {
+          "key": "burst",
+          "label": "Burst pattern",
+          "score": null,
+          "weight": 0.24,
+          "detail": "Not enough snapshots yet."
+        },
+        {
+          "key": "alignment",
+          "label": "Star/fork velocity alignment",
+          "score": null,
+          "weight": 0.18,
+          "detail": "Weekly star growth too small to compare."
+        },
+        {
+          "key": "acceleration",
+          "label": "Growth acceleration",
+          "score": null,
+          "weight": 0.14,
+          "detail": "No acceleration data."
+        },
+        {
+          "key": "engagement",
+          "label": "Issue engagement",
+          "score": 100,
+          "weight": 0.12,
+          "detail": "51 open issues for 931 stars (5.5%)."
+        },
+        {
+          "key": "maintenance",
+          "label": "Maintenance cadence",
+          "score": 100,
+          "weight": 0.1,
+          "detail": "Last push 0 days ago."
+        }
+      ],
+      "reasons": [
+        "Fork-to-star ratio: 104 forks for 931 stars (11.2%).",
+        "Issue engagement: 51 open issues for 931 stars (5.5%).",
+        "Maintenance cadence: Last push 0 days ago."
+      ],
+      "red_flags": [],
+      "computed_at": "2026-12-09T14:37:08.945217+00:00"
+    },
+    {
+      "repo_full_name": "Sentient-OS-Labs/sentient-os",
+      "stars": 812,
+      "forks": 87,
+      "stars_7d": 0,
+      "fork_ratio": 0.1071,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1929,7 +1991,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "85 forks for 799 stars (10.6%)."
+          "detail": "87 forks for 812 stars (10.7%)."
         },
         {
           "key": "burst",
@@ -1957,7 +2019,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "141 open issues for 799 stars (17.6%)."
+          "detail": "73 open issues for 812 stars (9.0%)."
         },
         {
           "key": "maintenance",
@@ -1968,19 +2030,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 85 forks for 799 stars (10.6%).",
-        "Issue engagement: 141 open issues for 799 stars (17.6%).",
+        "Fork-to-star ratio: 87 forks for 812 stars (10.7%).",
+        "Issue engagement: 73 open issues for 812 stars (9.0%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.926100+00:00"
+      "computed_at": "2026-12-09T14:37:08.949878+00:00"
     },
     {
-      "repo_full_name": "editor-code-assistant/eca-emacs",
-      "stars": 543,
-      "forks": 62,
+      "repo_full_name": "imsai-sh/fish-pocket",
+      "stars": 535,
+      "forks": 61,
       "stars_7d": 0,
-      "fork_ratio": 0.1142,
+      "fork_ratio": 0.114,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -1991,7 +2053,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.7,
           "weight": 0.22,
-          "detail": "62 forks for 543 stars (11.4%)."
+          "detail": "61 forks for 535 stars (11.4%)."
         },
         {
           "key": "burst",
@@ -2019,7 +2081,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "37 open issues for 543 stars (6.8%)."
+          "detail": "83 open issues for 535 stars (15.5%)."
         },
         {
           "key": "maintenance",
@@ -2030,81 +2092,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 62 forks for 543 stars (11.4%).",
-        "Issue engagement: 37 open issues for 543 stars (6.8%).",
+        "Fork-to-star ratio: 61 forks for 535 stars (11.4%).",
+        "Issue engagement: 83 open issues for 535 stars (15.5%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.943299+00:00"
-    },
-    {
-      "repo_full_name": "mezmo/aura",
-      "stars": 416,
-      "forks": 47,
-      "stars_7d": 0,
-      "fork_ratio": 0.113,
-      "organic_confidence": 99.9,
-      "label": "High Confidence",
-      "verdict": "organic",
-      "summary": "Growth pattern looks organic.",
-      "signals": [
-        {
-          "key": "fork_ratio",
-          "label": "Fork-to-star ratio",
-          "score": 99.7,
-          "weight": 0.22,
-          "detail": "47 forks for 416 stars (11.3%)."
-        },
-        {
-          "key": "burst",
-          "label": "Burst pattern",
-          "score": null,
-          "weight": 0.24,
-          "detail": "Not enough snapshots yet."
-        },
-        {
-          "key": "alignment",
-          "label": "Star/fork velocity alignment",
-          "score": null,
-          "weight": 0.18,
-          "detail": "Weekly star growth too small to compare."
-        },
-        {
-          "key": "acceleration",
-          "label": "Growth acceleration",
-          "score": null,
-          "weight": 0.14,
-          "detail": "No acceleration data."
-        },
-        {
-          "key": "engagement",
-          "label": "Issue engagement",
-          "score": 100,
-          "weight": 0.12,
-          "detail": "218 open issues for 416 stars (52.4%)."
-        },
-        {
-          "key": "maintenance",
-          "label": "Maintenance cadence",
-          "score": 100,
-          "weight": 0.1,
-          "detail": "Last push 0 days ago."
-        }
-      ],
-      "reasons": [
-        "Fork-to-star ratio: 47 forks for 416 stars (11.3%).",
-        "Issue engagement: 218 open issues for 416 stars (52.4%).",
-        "Maintenance cadence: Last push 0 days ago."
-      ],
-      "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.955007+00:00"
+      "computed_at": "2026-12-09T14:37:08.964068+00:00"
     },
     {
       "repo_full_name": "fsdatalab/quail",
-      "stars": 242,
+      "stars": 246,
       "forks": 26,
       "stars_7d": 0,
-      "fork_ratio": 0.1074,
+      "fork_ratio": 0.1057,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -2115,7 +2115,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.9,
           "weight": 0.22,
-          "detail": "26 forks for 242 stars (10.7%)."
+          "detail": "26 forks for 246 stars (10.6%)."
         },
         {
           "key": "burst",
@@ -2143,7 +2143,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "31 open issues for 242 stars (12.8%)."
+          "detail": "31 open issues for 246 stars (12.6%)."
         },
         {
           "key": "maintenance",
@@ -2154,19 +2154,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 26 forks for 242 stars (10.7%).",
-        "Issue engagement: 31 open issues for 242 stars (12.8%).",
+        "Fork-to-star ratio: 26 forks for 246 stars (10.6%).",
+        "Issue engagement: 31 open issues for 246 stars (12.6%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.976011+00:00"
+      "computed_at": "2026-12-09T14:37:08.988244+00:00"
     },
     {
       "repo_full_name": "suncityldp/zx-bench",
       "stars": 194,
-      "forks": 21,
+      "forks": 22,
       "stars_7d": 0,
-      "fork_ratio": 0.1082,
+      "fork_ratio": 0.1134,
       "organic_confidence": 99.9,
       "label": "High Confidence",
       "verdict": "organic",
@@ -2175,9 +2175,9 @@
         {
           "key": "fork_ratio",
           "label": "Fork-to-star ratio",
-          "score": 99.8,
+          "score": 99.7,
           "weight": 0.22,
-          "detail": "21 forks for 194 stars (10.8%)."
+          "detail": "22 forks for 194 stars (11.3%)."
         },
         {
           "key": "burst",
@@ -2216,12 +2216,12 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 21 forks for 194 stars (10.8%).",
+        "Fork-to-star ratio: 22 forks for 194 stars (11.3%).",
         "Issue engagement: 11 open issues for 194 stars (5.7%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.985170+00:00"
+      "computed_at": "2026-12-09T14:37:08.996045+00:00"
     },
     {
       "repo_full_name": "Blackwellboy/model-serving-minefield",
@@ -2283,14 +2283,14 @@
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.988057+00:00"
+      "computed_at": "2026-12-09T14:37:08.998192+00:00"
     },
     {
       "repo_full_name": "genkit-ai/genkit",
       "stars": 6714,
-      "forks": 910,
+      "forks": 912,
       "stars_7d": 0,
-      "fork_ratio": 0.1355,
+      "fork_ratio": 0.1358,
       "organic_confidence": 99.8,
       "label": "High Confidence",
       "verdict": "organic",
@@ -2301,7 +2301,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.3,
           "weight": 0.22,
-          "detail": "910 forks for 6,714 stars (13.6%)."
+          "detail": "912 forks for 6,714 stars (13.6%)."
         },
         {
           "key": "burst",
@@ -2329,7 +2329,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "392 open issues for 6,714 stars (5.8%)."
+          "detail": "391 open issues for 6,714 stars (5.8%)."
         },
         {
           "key": "maintenance",
@@ -2340,19 +2340,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 910 forks for 6,714 stars (13.6%).",
+        "Fork-to-star ratio: 912 forks for 6,714 stars (13.6%).",
         "Burst pattern: Largest 24h jump was 3 stars (1 forks, 0.9x the daily average).",
-        "Issue engagement: 392 open issues for 6,714 stars (5.8%)."
+        "Issue engagement: 391 open issues for 6,714 stars (5.8%)."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.853928+00:00"
+      "computed_at": "2026-12-09T14:37:08.894529+00:00"
     },
     {
-      "repo_full_name": "ai-timon/timon",
-      "stars": 952,
-      "forks": 115,
+      "repo_full_name": "Gentleman-Programming/gentle-shell",
+      "stars": 3320,
+      "forks": 328,
       "stars_7d": 0,
-      "fork_ratio": 0.1208,
+      "fork_ratio": 0.0988,
       "organic_confidence": 99.8,
       "label": "High Confidence",
       "verdict": "organic",
@@ -2363,7 +2363,7 @@
           "label": "Fork-to-star ratio",
           "score": 99.6,
           "weight": 0.22,
-          "detail": "115 forks for 952 stars (12.1%)."
+          "detail": "328 forks for 3,320 stars (9.9%)."
         },
         {
           "key": "burst",
@@ -2391,7 +2391,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "57 open issues for 952 stars (6.0%)."
+          "detail": "274 open issues for 3,320 stars (8.3%)."
         },
         {
           "key": "maintenance",
@@ -2402,19 +2402,19 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 115 forks for 952 stars (12.1%).",
-        "Issue engagement: 57 open issues for 952 stars (6.0%).",
+        "Fork-to-star ratio: 328 forks for 3,320 stars (9.9%).",
+        "Issue engagement: 274 open issues for 3,320 stars (8.3%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.918536+00:00"
+      "computed_at": "2026-12-09T14:37:08.910192+00:00"
     },
     {
-      "repo_full_name": "alexsergivan/kwant",
-      "stars": 710,
-      "forks": 83,
+      "repo_full_name": "ai-timon/timon",
+      "stars": 956,
+      "forks": 117,
       "stars_7d": 0,
-      "fork_ratio": 0.1169,
+      "fork_ratio": 0.1224,
       "organic_confidence": 99.8,
       "label": "High Confidence",
       "verdict": "organic",
@@ -2423,9 +2423,9 @@
         {
           "key": "fork_ratio",
           "label": "Fork-to-star ratio",
-          "score": 99.7,
+          "score": 99.6,
           "weight": 0.22,
-          "detail": "83 forks for 710 stars (11.7%)."
+          "detail": "117 forks for 956 stars (12.2%)."
         },
         {
           "key": "burst",
@@ -2453,7 +2453,7 @@
           "label": "Issue engagement",
           "score": 100,
           "weight": 0.12,
-          "detail": "41 open issues for 710 stars (5.8%)."
+          "detail": "61 open issues for 956 stars (6.4%)."
         },
         {
           "key": "maintenance",
@@ -2464,12 +2464,12 @@
         }
       ],
       "reasons": [
-        "Fork-to-star ratio: 83 forks for 710 stars (11.7%).",
-        "Issue engagement: 41 open issues for 710 stars (5.8%).",
+        "Fork-to-star ratio: 117 forks for 956 stars (12.2%).",
+        "Issue engagement: 61 open issues for 956 stars (6.4%).",
         "Maintenance cadence: Last push 0 days ago."
       ],
       "red_flags": [],
-      "computed_at": "2026-12-09T03:33:03.930833+00:00"
+      "computed_at": "2026-12-09T14:37:08.944383+00:00"
     }
   ]
 }

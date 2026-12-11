@@ -4,8 +4,14 @@
   "description": "\u4e3aGPT/GLM\u7b49LLM\u5927\u8bed\u8a00\u6a21\u578b\u63d0\u4f9b\u5b9e\u7528\u5316\u4ea4\u4e92\u63a5\u53e3\uff0c\u7279\u522b\u4f18\u5316\u8bba\u6587\u9605\u8bfb/\u6da6\u8272/\u5199\u4f5c\u4f53\u9a8c\uff0c\u6a21\u5757\u5316\u8bbe\u8ba1\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u5feb\u6377\u6309\u94ae&\u51fd\u6570\u63d2\u4ef6\uff0c\u652f\u6301Python\u548cC++\u7b49\u9879\u76ee\u5256\u6790&\u81ea\u8bd1\u89e3\u529f\u80fd\uff0cPDF/LaTex\u8bba\u6587\u7ffb\u8bd1&\u603b\u7ed3\u529f\u80fd\uff0c\u652f\u6301\u5e76\u884c\u95ee\u8be2\u591a\u79cdLLM\u6a21\u578b\uff0c\u652f\u6301chatglm3\u7b49\u672c\u5730\u6a21\u578b\u3002\u63a5\u5165\u901a\u4e49\u5343\u95ee, deepseekcoder, \u8baf\u98de\u661f\u706b, \u6587\u5fc3\u4e00\u8a00, llama2, rwkv, claude2, moss\u7b49\u3002",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 71774,
+  "topics": [
+    "academic",
+    "chatglm-6b",
+    "chatgpt",
+    "large-language-models",
+    "gpt-4"
+  ],
+  "stars": 71771,
   "forks": 8267,
   "open_issues": 298,
   "watchers": 300,
@@ -17,24 +23,24 @@
   "impact": 98.73,
   "velocity": 53.21,
   "health": 38.96,
-  "global_percentile": 13.0,
+  "global_percentile": 13.43,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "\u4e3aGPT/GLM\u7b49LLM\u5927\u8bed\u8a00\u6a21\u578b\u63d0\u4f9b\u5b9e\u7528\u5316\u4ea4\u4e92\u63a5\u53e3\uff0c\u7279\u522b\u4f18\u5316\u8bba\u6587\u9605\u8bfb/\u6da6\u8272/\u5199\u4f5c\u4f53\u9a8c\uff0c\u6a21\u5757\u5316\u8bbe\u8ba1\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u5feb\u6377\u6309\u94ae&\u51fd\u6570\u63d2\u4ef6\uff0c\u652f\u6301Python\u548cC++\u7b49\u9879\u76ee\u5256\u6790&\u81ea\u8bd1\u89e3\u529f\u80fd\uff0cPDF/LaTex\u8bba\u6587\u7ffb\u8bd1&\u603b\u7ed3\u529f\u80fd\uff0c\u652f\u6301\u5e76\u884c\u95ee\u8be2\u591a\u79cdLLM\u6a21\u578b\uff0c\u652f\u6301chatglm3\u7b49\u672c\u5730\u6a21\u578b\u3002\u63a5\u5165\u901a\u4e49\u5343\u95ee, deepseekcoder, \u8baf\u98de\u661f\u706b, \u6587\u5fc3\u4e00\u8a00, llama2, rwkv, claude2, moss\u7b49\u3002",
   "maturity": "Unknown",
-  "stars_7d": 22,
-  "stars_30d": 141,
-  "stars_90d": 186,
-  "star_growth_rate_7d": 3.142857142857143,
-  "star_growth_rate_30d": 4.7,
-  "star_growth_acceleration": 0.668693009118541,
-  "forks_7d": -9,
+  "stars_7d": 17,
+  "stars_30d": 131,
+  "stars_90d": 184,
+  "star_growth_rate_7d": 2.4285714285714284,
+  "star_growth_rate_30d": 4.366666666666666,
+  "star_growth_acceleration": 0.5561613958560524,
+  "forks_7d": -10,
   "forks_30d": -52,
-  "days_since_last_push": 319,
-  "freshness_score": 0.04117187093906774,
-  "snapshot_count": 266,
+  "days_since_last_push": 320,
+  "freshness_score": 0.04076220397836621,
+  "snapshot_count": 267,
   "authenticity": {
-    "organic_confidence": 74.0,
+    "organic_confidence": 72.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +49,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "8,267 forks for 71,773 stars (11.5%)."
+        "detail": "8,267 forks for 71,771 stars (11.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.8,
+        "score": 74.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 12 stars (-2 forks, 2.8x the daily average)."
+        "detail": "Largest 24h jump was 12 stars (-2 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,22 +77,21 @@
         "label": "Issue engagement",
         "score": 55.8,
         "weight": 0.12,
-        "detail": "298 open issues for 71,773 stars (0.4%)."
+        "detail": "298 open issues for 71,771 stars (0.4%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 30.0,
+        "score": 29.9,
         "weight": 0.1,
-        "detail": "Last push 319 days ago."
+        "detail": "Last push 320 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 12 stars (-2 forks, 2.8x the daily average).",
-      "Fork-to-star ratio: 8,267 forks for 71,773 stars (11.5%)."
+      "Fork-to-star ratio: 8,267 forks for 71,771 stars (11.5%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 319 days ago."
+      "Maintenance cadence: Last push 320 days ago."
     ]
   }
 }

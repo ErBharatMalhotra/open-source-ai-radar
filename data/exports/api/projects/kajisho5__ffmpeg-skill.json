@@ -4,52 +4,73 @@
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 15837,
-  "forks": 1206,
+  "topics": [
+    "audio-processing",
+    "captions",
+    "ffmpeg",
+    "subtitles",
+    "video",
+    "video-editing",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "transcoding",
+    "whisper",
+    "gemini-cli-extension"
+  ],
+  "stars": 15943,
+  "forks": 1215,
   "open_issues": 10,
   "watchers": 24,
   "created_at": "2026-09-03T14:33:38Z",
-  "pushed_at": "2026-12-10T18:17:08Z",
+  "pushed_at": "2026-12-11T15:13:25Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kajisho5.png",
-  "radar_score": 73.58,
-  "impact": 90.41,
+  "radar_score": 73.6,
+  "impact": 90.46,
   "velocity": 65.22,
   "health": 58.35,
-  "global_percentile": 35.57,
+  "global_percentile": 35.71,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "maturity": "Unknown",
-  "stars_7d": 1849,
-  "stars_30d": 9829,
-  "stars_90d": 9829,
-  "star_growth_rate_7d": 264.14285714285717,
-  "star_growth_rate_30d": 393.16,
-  "star_growth_acceleration": 0.6718457044024243,
-  "forks_7d": 112,
-  "forks_30d": 684,
+  "stars_7d": 1819,
+  "stars_30d": 10004,
+  "stars_90d": 10004,
+  "star_growth_rate_7d": 259.85714285714283,
+  "star_growth_rate_30d": 400.16,
+  "star_growth_acceleration": 0.6493831039012965,
+  "forks_7d": 107,
+  "forks_30d": 695,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 49,
+  "snapshot_count": 50,
   "why_trending": "Strong momentum with 3165 new stars this week. Above-average growth velocity. High developer adoption with 188 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 81.8,
+    "organic_confidence": 81.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 91.5,
+        "score": 91.4,
         "weight": 0.22,
-        "detail": "1,204 forks for 15,768 stars (7.6%)."
+        "detail": "1,215 forks for 15,943 stars (7.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.5,
+        "score": 90.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 763 stars (97 forks, 2.0x the daily average)."
       },
@@ -72,7 +93,7 @@
         "label": "Issue engagement",
         "score": 31.3,
         "weight": 0.12,
-        "detail": "10 open issues for 15,768 stars (0.1%)."
+        "detail": "10 open issues for 15,943 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -84,11 +105,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 763 stars (97 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 1,204 forks for 15,768 stars (7.6%).",
+      "Fork-to-star ratio: 1,215 forks for 15,943 stars (7.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 10 open issues for 15,768 stars (0.1%)."
+      "Issue engagement: 10 open issues for 15,943 stars (0.1%)."
     ]
   }
 }

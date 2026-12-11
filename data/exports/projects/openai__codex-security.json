@@ -4,38 +4,54 @@
   "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 14671,
+  "topics": [
+    "ai-security",
+    "application-security",
+    "cli",
+    "code-scanning",
+    "codex",
+    "codex-security",
+    "cybersecurity",
+    "devsecops",
+    "nodejs",
+    "npm",
+    "openai",
+    "sdk",
+    "security",
+    "typescript",
+    "vulnerability-scanning"
+  ],
+  "stars": 14680,
   "forks": 1179,
-  "open_issues": 34,
+  "open_issues": 38,
   "watchers": 54,
   "created_at": "2026-07-13T22:00:13Z",
-  "pushed_at": "2026-12-11T07:02:24Z",
+  "pushed_at": "2026-12-11T17:32:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/openai.png",
-  "radar_score": 76.35,
-  "impact": 91.96,
-  "velocity": 67.52,
+  "radar_score": 76.44,
+  "impact": 91.97,
+  "velocity": 67.75,
   "health": 63.75,
-  "global_percentile": 59.57,
+  "global_percentile": 61.29,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "maturity": "Unknown",
-  "stars_7d": 116,
+  "stars_7d": 117,
   "stars_30d": 3318,
-  "stars_90d": 3318,
-  "star_growth_rate_7d": 16.571428571428573,
+  "stars_90d": 3329,
+  "star_growth_rate_7d": 16.714285714285715,
   "star_growth_rate_30d": 110.6,
-  "star_growth_acceleration": 0.14983208473262724,
-  "forks_7d": 11,
-  "forks_30d": 266,
+  "star_growth_acceleration": 0.15112374063549472,
+  "forks_7d": 10,
+  "forks_30d": 264,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 399,
+  "snapshot_count": 400,
   "why_trending": "Strong momentum with 100 new stars this week. Above-average growth velocity. High developer adoption with 20 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 67.4,
+    "organic_confidence": 66.3,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,14 +60,14 @@
         "label": "Fork-to-star ratio",
         "score": 92.9,
         "weight": 0.22,
-        "detail": "1,178 forks for 14,665 stars (8.0%)."
+        "detail": "1,179 forks for 14,680 stars (8.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 41.1,
+        "score": 37.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 730 stars (43 forks, 6.6x the daily average)."
+        "detail": "Largest 24h jump was 730 stars (43 forks, 7.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 46.3,
+        "score": 47.9,
         "weight": 0.12,
-        "detail": "33 open issues for 14,665 stars (0.2%)."
+        "detail": "38 open issues for 14,680 stars (0.3%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +99,11 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,178 forks for 14,665 stars (8.0%).",
+      "Fork-to-star ratio: 1,179 forks for 14,680 stars (8.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Burst pattern: Largest 24h jump was 730 stars (43 forks, 7.2x the daily average)."
+    ]
   }
 }

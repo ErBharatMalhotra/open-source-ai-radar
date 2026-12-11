@@ -34,44 +34,44 @@
   "freshness_score": 1.0,
   "snapshot_count": 240,
   "authenticity": {
-    "organic_confidence": 82.6,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 77.1,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 97.6,
+        "score": 97.7,
         "weight": 0.22,
-        "detail": "1,112 forks for 11,924 stars (9.3%)."
+        "detail": "1,115 forks for 11,928 stars (9.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.7,
+        "score": 74.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 9 stars (2 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 95,
+        "score": null,
         "weight": 0.18,
-        "detail": "+27 stars vs +25 forks this week (expected ~3 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 86.0,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 1.45x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 34.2,
+        "score": 25,
         "weight": 0.12,
-        "detail": "11 open issues for 11,924 stars (0.1%)."
+        "detail": "0 open issues for 11,928 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +82,11 @@
       }
     ],
     "reasons": [
-      "Growth acceleration: Weekly growth is 1.45x the monthly baseline.",
-      "Star/fork velocity alignment: +27 stars vs +25 forks this week (expected ~3 forks).",
-      "Fork-to-star ratio: 1,112 forks for 11,924 stars (9.3%)."
+      "Fork-to-star ratio: 1,115 forks for 11,928 stars (9.3%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 11 open issues for 11,924 stars (0.1%)."
+      "Issue engagement: 0 open issues for 11,928 stars (0.0%)."
     ]
   }
 }

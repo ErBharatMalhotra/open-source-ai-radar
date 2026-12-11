@@ -4,37 +4,56 @@
   "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 46854,
-  "forks": 4366,
-  "open_issues": 1116,
+  "topics": [
+    "anns",
+    "nearest-neighbor-search",
+    "faiss",
+    "vector-search",
+    "image-search",
+    "hnsw",
+    "vector-database",
+    "embedding-database",
+    "embedding-store",
+    "vector-store",
+    "vector-similarity",
+    "embedding-similarity",
+    "distributed",
+    "golang",
+    "llm",
+    "cloud-native",
+    "diskann",
+    "rag"
+  ],
+  "stars": 46853,
+  "forks": 4365,
+  "open_issues": 1120,
   "watchers": 339,
   "created_at": "2019-09-16T06:43:43Z",
-  "pushed_at": "2026-12-11T07:06:22Z",
+  "pushed_at": "2026-12-11T10:44:15Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/milvus-io.png",
   "radar_score": 77.44,
   "impact": 98.01,
-  "velocity": 63.71,
+  "velocity": 63.7,
   "health": 63.75,
-  "global_percentile": 72.0,
+  "global_percentile": 71.29,
   "category": "RAG",
   "sub_category": "vector database",
   "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
   "maturity": "Unknown",
-  "stars_7d": 50,
-  "stars_30d": 228,
+  "stars_7d": 45,
+  "stars_30d": 221,
   "stars_90d": 253,
-  "star_growth_rate_7d": 7.142857142857143,
-  "star_growth_rate_30d": 7.6,
-  "star_growth_acceleration": 0.9398496240601505,
+  "star_growth_rate_7d": 6.428571428571429,
+  "star_growth_rate_30d": 7.366666666666666,
+  "star_growth_acceleration": 0.8726567550096963,
   "forks_7d": 8,
-  "forks_30d": 41,
+  "forks_30d": 39,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 341,
+  "snapshot_count": 342,
   "authenticity": {
-    "organic_confidence": 94.4,
+    "organic_confidence": 94.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +62,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.5,
         "weight": 0.22,
-        "detail": "4,364 forks for 46,850 stars (9.3%)."
+        "detail": "4,365 forks for 46,853 stars (9.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.7,
+        "score": 90.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (2 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 14 stars (2 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +90,7 @@
         "label": "Issue engagement",
         "score": 91.3,
         "weight": 0.12,
-        "detail": "1,114 open issues for 46,850 stars (2.4%)."
+        "detail": "1,120 open issues for 46,853 stars (2.4%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +101,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 14 stars (2 forks, 1.9x the daily average).",
-      "Issue engagement: 1,114 open issues for 46,850 stars (2.4%).",
-      "Fork-to-star ratio: 4,364 forks for 46,850 stars (9.3%)."
+      "Burst pattern: Largest 24h jump was 14 stars (2 forks, 2.0x the daily average).",
+      "Issue engagement: 1,120 open issues for 46,853 stars (2.4%).",
+      "Fork-to-star ratio: 4,365 forks for 46,853 stars (9.3%)."
     ],
     "red_flags": []
   }

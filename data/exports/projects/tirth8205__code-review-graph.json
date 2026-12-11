@@ -4,37 +4,50 @@
   "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 33111,
-  "forks": 3017,
+  "topics": [
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "code-review",
+    "graphrag",
+    "incremental",
+    "knowledge-graph",
+    "llm",
+    "mcp",
+    "python",
+    "static-analysis",
+    "tree-sitter"
+  ],
+  "stars": 33121,
+  "forks": 3018,
   "open_issues": 50,
   "watchers": 90,
   "created_at": "2026-02-26T17:25:13Z",
   "pushed_at": "2026-11-16T21:54:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/tirth8205.png",
-  "radar_score": 73.48,
+  "radar_score": 73.42,
   "impact": 95.77,
-  "velocity": 60.16,
-  "health": 56.46,
-  "global_percentile": 34.29,
+  "velocity": 60.17,
+  "health": 56.19,
+  "global_percentile": 34.71,
   "category": "MCP",
   "sub_category": "tool",
   "summary": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
   "maturity": "Unknown",
-  "stars_7d": 92,
-  "stars_30d": 454,
-  "stars_90d": 491,
-  "star_growth_rate_7d": 13.142857142857142,
-  "star_growth_rate_30d": 15.133333333333333,
-  "star_growth_acceleration": 0.868470736312146,
-  "forks_7d": 14,
-  "forks_30d": 42,
-  "days_since_last_push": 23,
-  "freshness_score": 0.794533602503334,
-  "snapshot_count": 364,
+  "stars_7d": 87,
+  "stars_30d": 438,
+  "stars_90d": 497,
+  "star_growth_rate_7d": 12.428571428571429,
+  "star_growth_rate_30d": 14.6,
+  "star_growth_acceleration": 0.8512720156555773,
+  "forks_7d": 12,
+  "forks_30d": 45,
+  "days_since_last_push": 24,
+  "freshness_score": 0.7866278610665535,
+  "snapshot_count": 365,
   "authenticity": {
-    "organic_confidence": 83.0,
+    "organic_confidence": 83.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +56,14 @@
         "label": "Fork-to-star ratio",
         "score": 96.8,
         "weight": 0.22,
-        "detail": "3,015 forks for 33,110 stars (9.1%)."
+        "detail": "3,018 forks for 33,121 stars (9.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.6,
+        "score": 91.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 29 stars (2 forks, 2.0x the daily average)."
+        "detail": "Largest 24h jump was 26 stars (1 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,20 +84,20 @@
         "label": "Issue engagement",
         "score": 40.1,
         "weight": 0.12,
-        "detail": "50 open issues for 33,110 stars (0.2%)."
+        "detail": "50 open issues for 33,121 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 88.0,
+        "score": 87.6,
         "weight": 0.1,
-        "detail": "Last push 23 days ago."
+        "detail": "Last push 24 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 23 days ago.",
-      "Burst pattern: Largest 24h jump was 29 stars (2 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 3,015 forks for 33,110 stars (9.1%)."
+      "Maintenance cadence: Last push 24 days ago.",
+      "Burst pattern: Largest 24h jump was 26 stars (1 forks, 1.9x the daily average).",
+      "Fork-to-star ratio: 3,018 forks for 33,121 stars (9.1%)."
     ],
     "red_flags": []
   }

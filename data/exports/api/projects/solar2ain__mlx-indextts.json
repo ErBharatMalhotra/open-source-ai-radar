@@ -22,5 +22,61 @@
   "sub_category": "",
   "summary": "MLX implementation of IndexTTS (v1.5, v2.0, and v2.5) \u2014 high-quality text-to-speech with voice cloning and emotion control, optimized for Apple Silicon \uff5c \u9762\u5411 Apple Silicon \u7684 IndexTTS\uff081.5\u30012.0 \u548c 2.5\uff09MLX \u5b9e\u73b0\uff0c\u652f\u6301\u8bed\u97f3\u5408\u6210\u3001\u97f3\u8272\u590d\u523b\u548c\u60c5\u7eea\u63a7\u5236\u3002",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 79.3,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 99.6,
+        "weight": 0.22,
+        "detail": "17 forks for 140 stars (12.1%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 25,
+        "weight": 0.12,
+        "detail": "0 open issues for 140 stars (0.0%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 100,
+        "weight": 0.1,
+        "detail": "Last push 0 days ago."
+      }
+    ],
+    "reasons": [
+      "Fork-to-star ratio: 17 forks for 140 stars (12.1%).",
+      "Maintenance cadence: Last push 0 days ago."
+    ],
+    "red_flags": [
+      "Issue engagement: 0 open issues for 140 stars (0.0%)."
+    ]
+  }
 }

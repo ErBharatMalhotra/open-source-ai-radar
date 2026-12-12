@@ -4,53 +4,74 @@
   "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 23064,
-  "forks": 2221,
-  "open_issues": 50,
-  "watchers": 248,
+  "topics": [
+    "qq",
+    "openai",
+    "agent",
+    "llm",
+    "wechat",
+    "telegram",
+    "dify",
+    "discord",
+    "deepseek",
+    "dingtalk",
+    "feishu",
+    "lark",
+    "ollama",
+    "langbot",
+    "n8n",
+    "plugins",
+    "rag",
+    "line",
+    "coze",
+    "kook"
+  ],
+  "stars": 23407,
+  "forks": 2265,
+  "open_issues": 56,
+  "watchers": 250,
   "created_at": "2022-12-07T08:48:02Z",
-  "pushed_at": "2026-12-11T19:59:16Z",
+  "pushed_at": "2026-12-12T09:15:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/langbot-app.png",
-  "radar_score": 75.53,
-  "impact": 95.71,
-  "velocity": 60.88,
+  "radar_score": 75.69,
+  "impact": 95.8,
+  "velocity": 61.24,
   "health": 63.75,
-  "global_percentile": 52.0,
+  "global_percentile": 53.29,
   "category": "Local AI",
   "sub_category": "",
   "summary": "Production-grade platform for building agentic IM bots - \u751f\u4ea7\u7ea7\u591a\u5e73\u53f0\u667a\u80fd\u673a\u5668\u4eba\u5f00\u53d1\u5e73\u53f0/ Agent\u3001\u77e5\u8bc6\u5e93\u7f16\u6392\u3001\u63d2\u4ef6\u7cfb\u7edf / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlo",
   "maturity": "Unknown",
-  "stars_7d": 3507,
-  "stars_30d": 3985,
-  "stars_90d": 4078,
-  "star_growth_rate_7d": 501.0,
-  "star_growth_rate_30d": 132.83333333333334,
-  "star_growth_acceleration": 3.771643663739021,
-  "forks_7d": 447,
-  "forks_30d": 489,
+  "stars_7d": 4038,
+  "stars_30d": 4499,
+  "stars_90d": 4567,
+  "star_growth_rate_7d": 576.8571428571429,
+  "star_growth_rate_30d": 149.96666666666667,
+  "star_growth_acceleration": 3.8465690788429177,
+  "forks_7d": 522,
+  "forks_30d": 563,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 372,
+  "snapshot_count": 373,
   "authenticity": {
-    "organic_confidence": 65.8,
+    "organic_confidence": 68.1,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 98.4,
+        "score": 98.8,
         "weight": 0.22,
-        "detail": "2,188 forks for 22,868 stars (9.6%)."
+        "detail": "2,265 forks for 23,407 stars (9.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 31.6,
+        "score": 37.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,078 stars (146 forks, 8.1x the daily average)."
+        "detail": "Largest 24h jump was 1,078 stars (146 forks, 7.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 45.9,
+        "score": 47.0,
         "weight": 0.12,
-        "detail": "50 open issues for 22,868 stars (0.2%)."
+        "detail": "56 open issues for 23,407 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,11 +103,11 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,188 forks for 22,868 stars (9.6%).",
+      "Fork-to-star ratio: 2,265 forks for 23,407 stars (9.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 1,078 stars (146 forks, 8.1x the daily average)."
+      "Burst pattern: Largest 24h jump was 1,078 stars (146 forks, 7.2x the daily average)."
     ]
   }
 }

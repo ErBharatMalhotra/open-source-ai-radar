@@ -22,5 +22,61 @@
   "sub_category": "",
   "summary": "\u6f2b\u5267\u8001\u674e \u00b7 MiniMax H3\uff08\u6d77\u87ba 3.0\uff09\u77ed\u5267\u5168\u6d41\u7a0b Skill v2.1.1 \u00b7 forest-laoli-h3 \u2014 \u5267\u672c\u2192\u8d44\u4ea7\u2192H3\u5206\u955c\u2192\u4e09\u5b57\u6bb5/\u516d\u6bb5\u5f0f\u6295\u5582\u7a3f\u2192\u673a\u68c0\u2192\u4ea4\u4ed8\u5305\u3002\u901a\u7528\u578b\u4e0d\u7ed1\u5b9a\u6e32\u67d3\u7aef \u00b7 \u516d\u9879\u9501 + \u94c1\u5f8b + H1~H36\u673a\u68c0 + 29\u7528\u4f8b\u96f6\u653e\u6c34 \u00b7 9:16\u63a8\u8350/16:9\u53ef\u7528 | Platform-agnostic MiniMax H3 short-drama prompt pipeline with machine QC. \u6d4b\u8bd5\u7248\uff0c\u4e8c\u6b21\u4fee\u6539\u6574\u5408\u5f00\u6e90\u5185\u5bb9\u3002",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 74.4,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 97.7,
+        "weight": 0.22,
+        "detail": "28 forks for 130 stars (21.5%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 25,
+        "weight": 0.12,
+        "detail": "0 open issues for 130 stars (0.0%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 82.5,
+        "weight": 0.1,
+        "detail": "Last push 40 days ago."
+      }
+    ],
+    "reasons": [
+      "Maintenance cadence: Last push 40 days ago.",
+      "Fork-to-star ratio: 28 forks for 130 stars (21.5%)."
+    ],
+    "red_flags": [
+      "Issue engagement: 0 open issues for 130 stars (0.0%)."
+    ]
+  }
 }

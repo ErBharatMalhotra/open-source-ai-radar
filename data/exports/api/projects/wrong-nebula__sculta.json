@@ -4,54 +4,63 @@
   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
   "language": "Rust",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 18499,
-  "forks": 1467,
-  "open_issues": 65,
+  "topics": [
+    "3d",
+    "3mf",
+    "ai-agents",
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
+  ],
+  "stars": 18738,
+  "forks": 1478,
+  "open_issues": 61,
   "watchers": 61,
   "created_at": "2026-12-02T18:09:07Z",
-  "pushed_at": "2026-12-12T01:16:29Z",
+  "pushed_at": "2026-12-12T05:47:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/wrong-nebula.png",
   "radar_score": 81.17,
-  "impact": 93.03,
-  "velocity": 80.06,
+  "impact": 93.14,
+  "velocity": 79.92,
   "health": 63.75,
   "global_percentile": 99.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
   "maturity": "Unknown",
-  "stars_7d": 5281,
-  "stars_30d": 5281,
-  "stars_90d": 5281,
-  "star_growth_rate_7d": 1760.3333333333333,
-  "star_growth_rate_30d": 1760.3333333333333,
+  "stars_7d": 5741,
+  "stars_30d": 5741,
+  "stars_90d": 5741,
+  "star_growth_rate_7d": 1435.25,
+  "star_growth_rate_30d": 1435.25,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 406,
-  "forks_30d": 406,
+  "forks_7d": 430,
+  "forks_30d": 430,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 7,
-  "why_trending": "Strong momentum with 5281 new stars this week. Among the fastest-growing projects in its category. High developer adoption with 406 new forks this week. Active in the MCP category.",
+  "snapshot_count": 8,
+  "why_trending": "Strong momentum with 5741 new stars this week. Above-average growth velocity. High developer adoption with 430 new forks this week. Active in the MCP category.",
   "authenticity": {
-    "organic_confidence": 89.0,
+    "organic_confidence": 88.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 92.6,
+        "score": 92.4,
         "weight": 0.22,
-        "detail": "1,454 forks for 18,278 stars (8.0%)."
+        "detail": "1,478 forks for 18,738 stars (7.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 98.8,
+        "score": 97.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,672 stars (136 forks, 1.1x the daily average)."
+        "detail": "Largest 24h jump was 1,672 stars (136 forks, 1.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 53.6,
+        "score": 51.3,
         "weight": 0.12,
-        "detail": "68 open issues for 18,278 stars (0.4%)."
+        "detail": "61 open issues for 18,738 stars (0.3%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +92,8 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,454 forks for 18,278 stars (8.0%).",
-      "Burst pattern: Largest 24h jump was 1,672 stars (136 forks, 1.1x the daily average).",
+      "Fork-to-star ratio: 1,478 forks for 18,738 stars (7.9%).",
+      "Burst pattern: Largest 24h jump was 1,672 stars (136 forks, 1.2x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

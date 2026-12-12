@@ -4,53 +4,72 @@
   "description": "the runtime your coding agents live on",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 55225,
-  "forks": 4462,
-  "open_issues": 552,
-  "watchers": 122,
+  "topics": [
+    "agent",
+    "agent-orchestration",
+    "ai",
+    "ai-agents",
+    "claude-code",
+    "cli",
+    "codex",
+    "coding-agents",
+    "developer-tools",
+    "devtools",
+    "multiplexer",
+    "rust",
+    "terminal",
+    "terminal-multiplexer",
+    "terminal-ui",
+    "tmux",
+    "tui",
+    "workspace-manager"
+  ],
+  "stars": 55243,
+  "forks": 4448,
+  "open_issues": 555,
+  "watchers": 118,
   "created_at": "2026-03-27T17:54:33Z",
   "pushed_at": "2026-12-05T21:06:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/herdrdev.png",
-  "radar_score": 77.57,
-  "impact": 97.35,
-  "velocity": 66.11,
-  "health": 61.94,
-  "global_percentile": 73.57,
+  "radar_score": 77.46,
+  "impact": 97.31,
+  "velocity": 66.1,
+  "health": 61.6,
+  "global_percentile": 72.14,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "the runtime your coding agents live on",
   "maturity": "Unknown",
-  "stars_7d": 1046,
-  "stars_30d": 5213,
-  "stars_90d": 5213,
-  "star_growth_rate_7d": 149.42857142857142,
-  "star_growth_rate_30d": 173.76666666666668,
-  "star_growth_acceleration": 0.8599380669206105,
-  "forks_7d": 80,
-  "forks_30d": 417,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 413,
+  "stars_7d": 1017,
+  "stars_30d": 5101,
+  "stars_90d": 5220,
+  "star_growth_rate_7d": 145.28571428571428,
+  "star_growth_rate_30d": 170.03333333333333,
+  "star_growth_acceleration": 0.8544543086789704,
+  "forks_7d": 66,
+  "forks_30d": 396,
+  "days_since_last_push": 6,
+  "freshness_score": 0.9417645335842487,
+  "snapshot_count": 414,
   "authenticity": {
-    "organic_confidence": 90.3,
+    "organic_confidence": 90.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 93.1,
+        "score": 93.0,
         "weight": 0.22,
-        "detail": "4,456 forks for 55,207 stars (8.1%)."
+        "detail": "4,448 forks for 55,243 stars (8.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.9,
+        "score": 94.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 282 stars (21 forks, 1.7x the daily average)."
+        "detail": "Largest 24h jump was 245 stars (21 forks, 1.5x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,22 +88,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 74.9,
+        "score": 75.1,
         "weight": 0.12,
-        "detail": "551 open issues for 55,207 stars (1.0%)."
+        "detail": "555 open issues for 55,243 stars (1.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 96.4,
+        "score": 95.7,
         "weight": 0.1,
-        "detail": "Last push 5 days ago."
+        "detail": "Last push 6 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 282 stars (21 forks, 1.7x the daily average).",
-      "Fork-to-star ratio: 4,456 forks for 55,207 stars (8.1%).",
-      "Maintenance cadence: Last push 5 days ago."
+      "Issue engagement: 555 open issues for 55,243 stars (1.0%).",
+      "Fork-to-star ratio: 4,448 forks for 55,243 stars (8.1%).",
+      "Burst pattern: Largest 24h jump was 245 stars (21 forks, 1.5x the daily average)."
     ],
     "red_flags": []
   }

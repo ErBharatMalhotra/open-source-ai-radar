@@ -4,8 +4,28 @@
   "description": "\ud83d\ude80 \u81ea\u6258\u7ba1\u7684\u6296\u97f3\u3001TikTok \u6570\u636e\u91c7\u96c6\u4e0e\u65e0\u6c34\u5370\u89c6\u9891\u4e0b\u8f7d API\uff0c\u652f\u6301 AI agent \u901a\u8fc7 MCP \u8c03\u7528\u4e0e\u79bb\u7ebf\u8bed\u97f3\u8f6c\u6587\u5b57\uff0cDocker \u4e00\u952e\u90e8\u7f72\u3002| Self-hosted TikTok & Douyin scraper and no-watermark video downloader \u2014 async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 21873,
+  "topics": [
+    "tiktok",
+    "douyin",
+    "scraper",
+    "crawler",
+    "web-scraping",
+    "tiktok-scraper",
+    "douyin-api",
+    "tiktok-api",
+    "data-collection",
+    "downloader",
+    "fastapi",
+    "mcp-server",
+    "model-context-protocol",
+    "openapi",
+    "rest-api",
+    "social-media",
+    "tiktok-downloader",
+    "video-downloader",
+    "speech-to-text"
+  ],
+  "stars": 21876,
   "forks": 3039,
   "open_issues": 3,
   "watchers": 107,
@@ -13,28 +33,28 @@
   "pushed_at": "2026-12-06T07:26:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Evil0ctal.png",
-  "radar_score": 69.94,
-  "impact": 95.11,
+  "radar_score": 69.86,
+  "impact": 95.12,
   "velocity": 50.74,
-  "health": 56.54,
-  "global_percentile": 18.71,
+  "health": 56.2,
+  "global_percentile": 18.43,
   "category": "MCP",
   "sub_category": "server",
   "summary": "\ud83d\ude80 \u81ea\u6258\u7ba1\u7684\u6296\u97f3\u3001TikTok \u6570\u636e\u91c7\u96c6\u4e0e\u65e0\u6c34\u5370\u89c6\u9891\u4e0b\u8f7d API\uff0c\u652f\u6301 AI agent \u901a\u8fc7 MCP \u8c03\u7528\u4e0e\u79bb\u7ebf\u8bed\u97f3\u8f6c\u6587\u5b57\uff0cDocker \u4e00\u952e\u90e8\u7f72\u3002| Self-hosted TikTok & Douyin scraper and no-watermark video downloader \u2014 async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQ",
   "maturity": "Unknown",
-  "stars_7d": 148,
-  "stars_30d": 538,
-  "stars_90d": 653,
-  "star_growth_rate_7d": 21.142857142857142,
-  "star_growth_rate_30d": 17.933333333333334,
-  "star_growth_acceleration": 1.1789697291556027,
+  "stars_7d": 147,
+  "stars_30d": 530,
+  "stars_90d": 654,
+  "star_growth_rate_7d": 21.0,
+  "star_growth_rate_30d": 17.666666666666668,
+  "star_growth_acceleration": 1.1886792452830188,
   "forks_7d": 23,
-  "forks_30d": 77,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 275,
+  "forks_30d": 78,
+  "days_since_last_push": 6,
+  "freshness_score": 0.9417645335842487,
+  "snapshot_count": 276,
   "authenticity": {
-    "organic_confidence": 84.1,
+    "organic_confidence": 83.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +63,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.2,
         "weight": 0.22,
-        "detail": "3,038 forks for 21,872 stars (13.9%)."
+        "detail": "3,039 forks for 21,876 stars (13.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.9,
+        "score": 93.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 28 stars (2 forks, 1.6x the daily average)."
       },
@@ -71,23 +91,23 @@
         "label": "Issue engagement",
         "score": 26.4,
         "weight": 0.12,
-        "detail": "3 open issues for 21,872 stars (0.0%)."
+        "detail": "3 open issues for 21,876 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 96.4,
+        "score": 95.7,
         "weight": 0.1,
-        "detail": "Last push 5 days ago."
+        "detail": "Last push 6 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 28 stars (2 forks, 1.6x the daily average).",
-      "Maintenance cadence: Last push 5 days ago.",
-      "Fork-to-star ratio: 3,038 forks for 21,872 stars (13.9%)."
+      "Maintenance cadence: Last push 6 days ago.",
+      "Fork-to-star ratio: 3,039 forks for 21,876 stars (13.9%)."
     ],
     "red_flags": [
-      "Issue engagement: 3 open issues for 21,872 stars (0.0%)."
+      "Issue engagement: 3 open issues for 21,876 stars (0.0%)."
     ]
   }
 }

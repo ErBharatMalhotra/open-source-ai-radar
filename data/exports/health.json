@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:25:32.767488+00:00",
+  "generated_at": "2026-12-12T16:49:39.851667+00:00",
   "overall_status": "warning",
   "checks": [
     {
@@ -7,23 +7,23 @@
       "status": "healthy",
       "last_snapshot": "2026-12-12T09:25:05.881011+00:00",
       "last_score": "2026-12-12T09:25:06.384987+00:00",
-      "last_discovery": "2026-12-12T01:25:22.549989+00:00",
+      "last_discovery": "2026-12-12T16:49:07.972029+00:00",
       "issues": []
     },
     {
       "name": "Snapshot Coverage",
       "status": "warning",
-      "total_repos": 11225,
+      "total_repos": 11242,
       "snapshotted": 2173,
-      "coverage_pct": 19.4,
+      "coverage_pct": 19.3,
       "issues": [
-        "Only 19.4% of repos have snapshots"
+        "Only 19.3% of repos have snapshots"
       ]
     },
     {
       "name": "Scoring Coverage",
       "status": "warning",
-      "total_repos": 11225,
+      "total_repos": 11242,
       "scored": 700,
       "coverage_pct": 6.2,
       "issues": [
@@ -33,8 +33,8 @@
     {
       "name": "Category Coverage",
       "status": "healthy",
-      "total_repos": 11225,
-      "classified": 11225,
+      "total_repos": 11242,
+      "classified": 11242,
       "coverage_pct": 100.0,
       "issues": []
     },
@@ -42,23 +42,23 @@
       "name": "Database Health",
       "status": "healthy",
       "table_sizes": {
-        "repositories": 11225,
-        "snapshots": 290000,
+        "repositories": 11242,
+        "snapshots": 289997,
         "scores": 312863,
         "growth_metrics": 290085,
-        "ai_analysis": 11225
+        "ai_analysis": 11242
       },
       "issues": []
     },
     {
       "name": "Processing Stats",
       "status": "warning",
-      "total_repos": 11225,
+      "total_repos": 11242,
       "processed": 2174,
-      "unprocessed": 9051,
+      "unprocessed": 9068,
       "last_run": "2026-12-12T09:25:06.894717+00:00",
       "issues": [
-        "Only 19.4% of repos have processing signatures"
+        "Only 19.3% of repos have processing signatures"
       ]
     }
   ]

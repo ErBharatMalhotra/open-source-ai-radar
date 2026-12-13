@@ -4,7 +4,23 @@
   "description": "Yet another WebUI for Nginx",
   "language": "Go",
   "license": "AGPL-3.0",
-  "topics": [],
+  "topics": [
+    "nginx",
+    "webui",
+    "vue",
+    "self-hosted",
+    "go",
+    "cron",
+    "letsencrypt",
+    "code-completion",
+    "copilot",
+    "linux",
+    "macos",
+    "windows",
+    "docker",
+    "mcp",
+    "mcp-server"
+  ],
   "stars": 11964,
   "forks": 951,
   "open_issues": 24,
@@ -13,28 +29,28 @@
   "pushed_at": "2026-12-12T06:30:14Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/0xJacky.png",
-  "radar_score": 70.42,
-  "impact": 90.91,
+  "radar_score": 70.43,
+  "impact": 90.93,
   "velocity": 51.78,
   "health": 63.75,
-  "global_percentile": 20.86,
+  "global_percentile": 20.71,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Yet another WebUI for Nginx",
   "maturity": "Unknown",
-  "stars_7d": 18,
-  "stars_30d": 205,
-  "stars_90d": 229,
-  "star_growth_rate_7d": 2.5714285714285716,
-  "star_growth_rate_30d": 6.833333333333333,
-  "star_growth_acceleration": 0.37630662020905925,
+  "stars_7d": 19,
+  "stars_30d": 204,
+  "stars_90d": 231,
+  "star_growth_rate_7d": 2.7142857142857144,
+  "star_growth_rate_30d": 6.8,
+  "star_growth_acceleration": 0.39915966386554624,
   "forks_7d": 7,
   "forks_30d": 31,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 292,
+  "snapshot_count": 293,
   "authenticity": {
-    "organic_confidence": 73.7,
+    "organic_confidence": 68.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +59,14 @@
         "label": "Fork-to-star ratio",
         "score": 92.6,
         "weight": 0.22,
-        "detail": "951 forks for 11,963 stars (7.9%)."
+        "detail": "951 forks for 11,964 stars (7.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 45.5,
+        "score": 45.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 40 stars (3 forks, 6.0x the daily average)."
+        "detail": "Largest 24h jump was 40 stars (3 forks, 6.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -62,16 +78,16 @@
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 98.1,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 0.38x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 45.0,
         "weight": 0.12,
-        "detail": "24 open issues for 11,963 stars (0.2%)."
+        "detail": "24 open issues for 11,964 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +98,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 951 forks for 11,963 stars (7.9%).",
-      "Growth acceleration: Weekly growth is 0.38x the monthly baseline.",
+      "Fork-to-star ratio: 951 forks for 11,964 stars (7.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

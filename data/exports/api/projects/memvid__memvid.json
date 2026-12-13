@@ -4,8 +4,29 @@
   "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 17460,
+  "topics": [
+    "ai",
+    "context",
+    "embedded",
+    "faiss",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm",
+    "machine-learning",
+    "memory",
+    "nlp",
+    "offline-first",
+    "opencv",
+    "python",
+    "rag",
+    "retrieval-augmented-generation",
+    "semantic-search",
+    "vector-database",
+    "video-processing",
+    "memvid",
+    "mv2"
+  ],
+  "stars": 17462,
   "forks": 1464,
   "open_issues": 18,
   "watchers": 125,
@@ -13,44 +34,44 @@
   "pushed_at": "2026-07-14T14:39:07Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/memvid.png",
-  "radar_score": 65.47,
-  "impact": 93.99,
+  "radar_score": 65.46,
+  "impact": 94.0,
   "velocity": 50.08,
-  "health": 41.38,
-  "global_percentile": 5.71,
+  "health": 41.35,
+  "global_percentile": 5.86,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
   "maturity": "Unknown",
-  "stars_7d": 9,
-  "stars_30d": 65,
-  "stars_90d": 159,
-  "star_growth_rate_7d": 1.2857142857142858,
-  "star_growth_rate_30d": 2.1666666666666665,
-  "star_growth_acceleration": 0.5934065934065935,
+  "stars_7d": 12,
+  "stars_30d": 66,
+  "stars_90d": 158,
+  "star_growth_rate_7d": 1.7142857142857142,
+  "star_growth_rate_30d": 2.2,
+  "star_growth_acceleration": 0.7792207792207791,
   "forks_7d": 2,
-  "forks_30d": -4,
-  "days_since_last_push": 150,
-  "freshness_score": 0.22313016014842982,
-  "snapshot_count": 248,
+  "forks_30d": -5,
+  "days_since_last_push": 151,
+  "freshness_score": 0.2209099779593782,
+  "snapshot_count": 249,
   "authenticity": {
-    "organic_confidence": 61.3,
-    "verdict": "mixed",
-    "label": "Mixed Signals",
+    "organic_confidence": 66.9,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 94.2,
         "weight": 0.22,
-        "detail": "1,464 forks for 17,459 stars (8.4%)."
+        "detail": "1,464 forks for 17,462 stars (8.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 47.4,
+        "score": 63.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 12 stars (-1 forks, 5.7x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (-2 forks, 4.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,21 +92,21 @@
         "label": "Issue engagement",
         "score": 35.3,
         "weight": 0.12,
-        "detail": "18 open issues for 17,459 stars (0.1%)."
+        "detail": "18 open issues for 17,462 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 53.3,
+        "score": 53.1,
         "weight": 0.1,
-        "detail": "Last push 150 days ago."
+        "detail": "Last push 151 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,464 forks for 17,459 stars (8.4%)."
+      "Fork-to-star ratio: 1,464 forks for 17,462 stars (8.4%)."
     ],
     "red_flags": [
-      "Issue engagement: 18 open issues for 17,459 stars (0.1%)."
+      "Issue engagement: 18 open issues for 17,462 stars (0.1%)."
     ]
   }
 }

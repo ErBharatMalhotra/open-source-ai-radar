@@ -35,7 +35,7 @@
   "snapshot_count": 253,
   "why_trending": "Above-average growth velocity. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 91.8,
+    "organic_confidence": 95.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -49,9 +49,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": 100.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 2 stars (0 forks, 2.0x the daily average)."
+        "detail": "Largest 24h jump was 1 stars (0 forks, 1.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -77,15 +77,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 86.7,
+        "score": 86.3,
         "weight": 0.1,
-        "detail": "Last push 26 days ago."
+        "detail": "Last push 27 days ago."
       }
     ],
     "reasons": [
+      "Maintenance cadence: Last push 27 days ago.",
       "Issue engagement: 188 open issues for 10,680 stars (1.8%).",
-      "Maintenance cadence: Last push 26 days ago.",
-      "Burst pattern: Largest 24h jump was 2 stars (0 forks, 2.0x the daily average)."
+      "Fork-to-star ratio: 1,530 forks for 10,680 stars (14.3%)."
     ],
     "red_flags": []
   }

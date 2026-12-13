@@ -4,8 +4,24 @@
   "description": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
   "language": "Jupyter Notebook",
   "license": null,
-  "topics": [],
-  "stars": 14900,
+  "topics": [
+    "computer-vision",
+    "deep-learning",
+    "drug-discovery",
+    "forecasting",
+    "large-language-models",
+    "mxnet",
+    "paddlepaddle",
+    "pytorch",
+    "recommender-systems",
+    "speech-recognition",
+    "speech-synthesis",
+    "tensorflow",
+    "tensorflow2",
+    "translation",
+    "nlp"
+  ],
+  "stars": 14899,
   "forks": 3402,
   "open_issues": 253,
   "watchers": 287,
@@ -14,7 +30,7 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
   "radar_score": 61.58,
-  "impact": 95.24,
+  "impact": 95.25,
   "velocity": 43.7,
   "health": 32.75,
   "global_percentile": 1.29,
@@ -22,19 +38,19 @@
   "sub_category": "",
   "summary": "State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.",
   "maturity": "Unknown",
-  "stars_7d": 7,
-  "stars_30d": 27,
-  "stars_90d": 47,
-  "star_growth_rate_7d": 1.0,
-  "star_growth_rate_30d": 0.9,
-  "star_growth_acceleration": 1.1111111111111112,
-  "forks_7d": 0,
-  "forks_30d": 4,
-  "days_since_last_push": 851,
-  "freshness_score": 0.0002014438249122027,
-  "snapshot_count": 125,
+  "stars_7d": 6,
+  "stars_30d": 25,
+  "stars_90d": 45,
+  "star_growth_rate_7d": 0.8571428571428571,
+  "star_growth_rate_30d": 0.8333333333333334,
+  "star_growth_acceleration": 1.0285714285714285,
+  "forks_7d": -1,
+  "forks_30d": 3,
+  "days_since_last_push": 852,
+  "freshness_score": 0.00019943942536412282,
+  "snapshot_count": 126,
   "authenticity": {
-    "organic_confidence": 72.7,
+    "organic_confidence": 76.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +59,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.4,
         "weight": 0.22,
-        "detail": "3,403 forks for 14,901 stars (22.8%)."
+        "detail": "3,402 forks for 14,899 stars (22.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 63.5,
+        "score": 75.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 4 stars (0 forks, 4.0x the daily average)."
+        "detail": "Largest 24h jump was 3 stars (0 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,22 +87,23 @@
         "label": "Issue engagement",
         "score": 85.5,
         "weight": 0.12,
-        "detail": "253 open issues for 14,901 stars (1.7%)."
+        "detail": "253 open issues for 14,899 stars (1.7%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 851 days ago."
+        "detail": "Last push 852 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 253 open issues for 14,901 stars (1.7%).",
-      "Fork-to-star ratio: 3,403 forks for 14,901 stars (22.8%)."
+      "Burst pattern: Largest 24h jump was 3 stars (0 forks, 3.0x the daily average).",
+      "Issue engagement: 253 open issues for 14,899 stars (1.7%).",
+      "Fork-to-star ratio: 3,402 forks for 14,899 stars (22.8%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 851 days ago."
+      "Maintenance cadence: Last push 852 days ago."
     ]
   }
 }

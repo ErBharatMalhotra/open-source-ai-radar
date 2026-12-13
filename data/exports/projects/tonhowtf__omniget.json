@@ -4,37 +4,58 @@
   "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
   "language": "Rust",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 14938,
+  "topics": [
+    "download-manager",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp",
+    "yt-dlp-gui",
+    "claude-code",
+    "mcp-server",
+    "model-context-protocol",
+    "mcp",
+    "ai-agents",
+    "course-downloader",
+    "rust",
+    "tauri",
+    "codex",
+    "downloader",
+    "torrent",
+    "hotmart",
+    "instagram-downloader",
+    "tiktok-downloader",
+    "udemy-downloader"
+  ],
+  "stars": 14943,
   "forks": 1304,
-  "open_issues": 21,
+  "open_issues": 19,
   "watchers": 49,
   "created_at": "2026-02-11T22:44:56Z",
-  "pushed_at": "2026-12-12T16:45:47Z",
+  "pushed_at": "2026-12-13T01:56:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/tonhowtf.png",
-  "radar_score": 75.38,
-  "impact": 91.96,
-  "velocity": 65.52,
-  "health": 62.65,
-  "global_percentile": 50.71,
+  "radar_score": 76.12,
+  "impact": 91.99,
+  "velocity": 66.83,
+  "health": 63.75,
+  "global_percentile": 58.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
   "maturity": "Unknown",
-  "stars_7d": 86,
-  "stars_30d": 566,
-  "stars_90d": 645,
-  "star_growth_rate_7d": 12.285714285714286,
-  "star_growth_rate_30d": 19.517241379310345,
-  "star_growth_acceleration": 0.629480060575467,
+  "stars_7d": 96,
+  "stars_30d": 576,
+  "stars_90d": 642,
+  "star_growth_rate_7d": 13.714285714285714,
+  "star_growth_rate_30d": 19.2,
+  "star_growth_acceleration": 0.7142857142857143,
   "forks_7d": 12,
   "forks_30d": 61,
-  "days_since_last_push": 3,
-  "freshness_score": 0.9704455335485082,
-  "snapshot_count": 110,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 111,
   "authenticity": {
-    "organic_confidence": 78.6,
+    "organic_confidence": 78.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 95.4,
         "weight": 0.22,
-        "detail": "1,304 forks for 14,933 stars (8.7%)."
+        "detail": "1,304 forks for 14,943 stars (8.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.8,
+        "score": 74.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 58 stars (13 forks, 3.0x the daily average)."
+        "detail": "Largest 24h jump was 58 stars (13 forks, 3.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,24 +90,24 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 39.1,
+        "score": 37.7,
         "weight": 0.12,
-        "detail": "21 open issues for 14,933 stars (0.1%)."
+        "detail": "19 open issues for 14,943 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 97.9,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 3 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,304 forks for 14,933 stars (8.7%).",
-      "Maintenance cadence: Last push 3 days ago."
+      "Fork-to-star ratio: 1,304 forks for 14,943 stars (8.7%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 21 open issues for 14,933 stars (0.1%)."
+      "Issue engagement: 19 open issues for 14,943 stars (0.1%)."
     ]
   }
 }

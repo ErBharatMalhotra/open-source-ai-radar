@@ -65,7 +65,7 @@
         "label": "Burst pattern",
         "score": null,
         "weight": 0.24,
-        "detail": "History window too short."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -91,13 +91,13 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 76.5,
+        "score": 76.2,
         "weight": 0.1,
-        "detail": "Last push 64 days ago."
+        "detail": "Last push 65 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 64 days ago.",
+      "Maintenance cadence: Last push 65 days ago.",
       "Fork-to-star ratio: 4,038 forks for 39,599 stars (10.2%)."
     ],
     "red_flags": []

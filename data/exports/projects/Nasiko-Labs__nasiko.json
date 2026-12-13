@@ -4,38 +4,50 @@
   "description": "The Open Runtime for AI Agents",
   "language": "Rust",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 11881,
+  "topics": [
+    "agent-security",
+    "ai",
+    "ai-agents",
+    "cli",
+    "hacktoberfest",
+    "llms",
+    "mcp-gateway",
+    "multi-agent",
+    "rust",
+    "tokenomics",
+    "tokenops"
+  ],
+  "stars": 11880,
   "forks": 3217,
-  "open_issues": 30,
+  "open_issues": 31,
   "watchers": 18,
   "created_at": "2026-02-12T10:45:29Z",
   "pushed_at": "2026-12-11T13:29:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Nasiko-Labs.png",
-  "radar_score": 75.4,
-  "impact": 89.98,
-  "velocity": 71.58,
-  "health": 57.41,
-  "global_percentile": 49.71,
+  "radar_score": 76.06,
+  "impact": 90.02,
+  "velocity": 73.15,
+  "health": 57.78,
+  "global_percentile": 57.0,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "The Open Runtime for AI Agents",
   "maturity": "Unknown",
-  "stars_7d": -23,
-  "stars_30d": -58,
-  "stars_90d": 127,
-  "star_growth_rate_7d": -4.6,
-  "star_growth_rate_30d": -1.9333333333333333,
+  "stars_7d": -32,
+  "stars_30d": -81,
+  "stars_90d": 107,
+  "star_growth_rate_7d": -4.571428571428571,
+  "star_growth_rate_30d": -2.7,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -12,
-  "forks_30d": -51,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 230,
+  "forks_7d": -15,
+  "forks_30d": -55,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 231,
   "why_trending": "Above-average growth velocity. Active in the AI Agents category.",
   "authenticity": {
-    "organic_confidence": 58.6,
+    "organic_confidence": 64.8,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -44,7 +56,7 @@
         "label": "Fork-to-star ratio",
         "score": 96.6,
         "weight": 0.22,
-        "detail": "3,217 forks for 11,883 stars (27.1%)."
+        "detail": "3,217 forks for 11,880 stars (27.1%)."
       },
       {
         "key": "burst",
@@ -63,28 +75,29 @@
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 95.0,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 1.00x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 47.6,
+        "score": 48.0,
         "weight": 0.12,
-        "detail": "30 open issues for 11,883 stars (0.3%)."
+        "detail": "31 open issues for 11,880 stars (0.3%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 3,217 forks for 11,883 stars (27.1%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Growth acceleration: Weekly growth is 1.00x the monthly baseline.",
+      "Fork-to-star ratio: 3,217 forks for 11,880 stars (27.1%).",
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": [
       "Burst pattern: Largest 24h jump was 23 stars (-1 forks, 23.0x the daily average)."

@@ -4,38 +4,59 @@
   "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "language": "C",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 13283,
-  "forks": 2066,
+  "topics": [
+    "avx2",
+    "c99",
+    "cpu-inference",
+    "deep-learning",
+    "from-scratch",
+    "inference-engine",
+    "kimi-k3",
+    "linear-attention",
+    "llm",
+    "llm-inference",
+    "machine-learning",
+    "memory-efficient",
+    "mixture-of-experts",
+    "moe",
+    "mxfp4",
+    "quantization",
+    "simd",
+    "systems-programming",
+    "transformer",
+    "zero-dependencies"
+  ],
+  "stars": 13294,
+  "forks": 2070,
   "open_issues": 5,
   "watchers": 115,
   "created_at": "2026-08-01T09:29:38Z",
   "pushed_at": "2026-11-16T10:23:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FareedKhan-dev.png",
-  "radar_score": 70.26,
+  "radar_score": 70.2,
   "impact": 93.6,
-  "velocity": 57.86,
-  "health": 50.28,
-  "global_percentile": 20.14,
+  "velocity": 57.87,
+  "health": 50.02,
+  "global_percentile": 19.86,
   "category": "AI Infrastructure",
   "sub_category": "model serving",
   "summary": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "maturity": "Unknown",
-  "stars_7d": 326,
-  "stars_30d": 1434,
-  "stars_90d": 1660,
-  "star_growth_rate_7d": 46.57142857142857,
-  "star_growth_rate_30d": 47.8,
-  "star_growth_acceleration": 0.9742976688583384,
-  "forks_7d": 61,
-  "forks_30d": 235,
-  "days_since_last_push": 26,
-  "freshness_score": 0.7710515858035663,
-  "snapshot_count": 275,
+  "stars_7d": 335,
+  "stars_30d": 1405,
+  "stars_90d": 1644,
+  "star_growth_rate_7d": 47.857142857142854,
+  "star_growth_rate_30d": 46.833333333333336,
+  "star_growth_acceleration": 1.021860701576004,
+  "forks_7d": 64,
+  "forks_30d": 234,
+  "days_since_last_push": 27,
+  "freshness_score": 0.7633794943368531,
+  "snapshot_count": 276,
   "why_trending": "Strong momentum with 465 new stars this week. Above-average growth velocity. High developer adoption with 65 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 79.1,
+    "organic_confidence": 78.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,12 +65,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,064 forks for 13,272 stars (15.6%)."
+        "detail": "2,070 forks for 13,294 stars (15.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.0,
+        "score": 82.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 111 stars (21 forks, 2.5x the daily average)."
       },
@@ -72,23 +93,23 @@
         "label": "Issue engagement",
         "score": 28.8,
         "weight": 0.12,
-        "detail": "5 open issues for 13,272 stars (0.0%)."
+        "detail": "5 open issues for 13,294 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 86.7,
+        "score": 86.3,
         "weight": 0.1,
-        "detail": "Last push 26 days ago."
+        "detail": "Last push 27 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 111 stars (21 forks, 2.5x the daily average).",
-      "Maintenance cadence: Last push 26 days ago.",
-      "Fork-to-star ratio: 2,064 forks for 13,272 stars (15.6%)."
+      "Maintenance cadence: Last push 27 days ago.",
+      "Fork-to-star ratio: 2,070 forks for 13,294 stars (15.6%)."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 13,272 stars (0.0%)."
+      "Issue engagement: 5 open issues for 13,294 stars (0.0%)."
     ]
   }
 }

@@ -4,8 +4,29 @@
   "description": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning, enrichments, chunking and embedding.",
   "language": "HTML",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 15909,
+  "topics": [
+    "deep-learning",
+    "document-parsing",
+    "machine-learning",
+    "nlp",
+    "ocr",
+    "information-retrieval",
+    "data-pipelines",
+    "ml",
+    "preprocessing",
+    "pdf-to-text",
+    "natural-language-processing",
+    "pdf",
+    "pdf-to-json",
+    "document-image-analysis",
+    "donut",
+    "document-image-processing",
+    "document-parser",
+    "docx",
+    "langchain",
+    "llm"
+  ],
+  "stars": 15913,
   "forks": 1445,
   "open_issues": 196,
   "watchers": 75,
@@ -13,44 +34,44 @@
   "pushed_at": "2026-12-12T01:03:19Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Unstructured-IO.png",
-  "radar_score": 73.63,
-  "impact": 93.0,
-  "velocity": 58.81,
-  "health": 63.38,
-  "global_percentile": 36.86,
+  "radar_score": 73.03,
+  "impact": 93.02,
+  "velocity": 57.33,
+  "health": 63.01,
+  "global_percentile": 33.29,
   "category": "RAG",
   "sub_category": "",
   "summary": "Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to learn more about our enterprise grade Platform product for production grade workflows, partitioning",
   "maturity": "Unknown",
-  "stars_7d": 41,
-  "stars_30d": 135,
-  "stars_90d": 187,
-  "star_growth_rate_7d": 5.857142857142857,
-  "star_growth_rate_30d": 4.5,
-  "star_growth_acceleration": 1.3015873015873014,
-  "forks_7d": 20,
-  "forks_30d": 42,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 303,
+  "stars_7d": 93,
+  "stars_30d": 183,
+  "stars_90d": 238,
+  "star_growth_rate_7d": 13.285714285714286,
+  "star_growth_rate_30d": 6.1,
+  "star_growth_acceleration": 2.177985948477752,
+  "forks_7d": 23,
+  "forks_30d": 45,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 304,
   "authenticity": {
-    "organic_confidence": 89.8,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 70.1,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 96.7,
         "weight": 0.22,
-        "detail": "1,440 forks for 15,860 stars (9.1%)."
+        "detail": "1,445 forks for 15,913 stars (9.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.2,
+        "score": 29.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 10 stars (3 forks, 2.3x the daily average)."
+        "detail": "Largest 24h jump was 53 stars (5 forks, 8.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,21 +92,23 @@
         "label": "Issue engagement",
         "score": 78.5,
         "weight": 0.12,
-        "detail": "196 open issues for 15,860 stars (1.2%)."
+        "detail": "196 open issues for 15,913 stars (1.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 196 open issues for 15,860 stars (1.2%).",
-      "Burst pattern: Largest 24h jump was 10 stars (3 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 1,440 forks for 15,860 stars (9.1%)."
+      "Issue engagement: 196 open issues for 15,913 stars (1.2%).",
+      "Fork-to-star ratio: 1,445 forks for 15,913 stars (9.1%).",
+      "Maintenance cadence: Last push 2 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Burst pattern: Largest 24h jump was 53 stars (5 forks, 8.8x the daily average)."
+    ]
   }
 }

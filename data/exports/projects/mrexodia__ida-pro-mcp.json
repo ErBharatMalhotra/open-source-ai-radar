@@ -4,37 +4,47 @@
   "description": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 13751,
-  "forks": 1699,
+  "topics": [
+    "ida-plugin",
+    "ida-pro",
+    "mcp",
+    "mcp-server",
+    "modelcontextprotocol",
+    "reverse-engineering",
+    "ai",
+    "aiagent",
+    "binary-analysis"
+  ],
+  "stars": 13753,
+  "forks": 1698,
   "open_issues": 37,
   "watchers": 64,
   "created_at": "2025-03-25T22:23:41Z",
   "pushed_at": "2026-12-02T01:21:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mrexodia.png",
-  "radar_score": 72.36,
-  "impact": 92.62,
-  "velocity": 58.08,
-  "health": 59.95,
-  "global_percentile": 28.57,
+  "radar_score": 72.29,
+  "impact": 92.64,
+  "velocity": 58.07,
+  "health": 59.63,
+  "global_percentile": 28.14,
   "category": "MCP",
   "sub_category": "integration",
   "summary": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
   "maturity": "Unknown",
-  "stars_7d": 49,
-  "stars_30d": 288,
-  "stars_90d": 367,
-  "star_growth_rate_7d": 7.0,
-  "star_growth_rate_30d": 9.6,
-  "star_growth_acceleration": 0.7291666666666667,
-  "forks_7d": 5,
-  "forks_30d": 50,
-  "days_since_last_push": 11,
-  "freshness_score": 0.8958341352965282,
-  "snapshot_count": 361,
+  "stars_7d": 50,
+  "stars_30d": 293,
+  "stars_90d": 374,
+  "star_growth_rate_7d": 7.142857142857143,
+  "star_growth_rate_30d": 9.766666666666667,
+  "star_growth_acceleration": 0.7313505607020965,
+  "forks_7d": 1,
+  "forks_30d": 48,
+  "days_since_last_push": 12,
+  "freshness_score": 0.8869204367171575,
+  "snapshot_count": 362,
   "authenticity": {
-    "organic_confidence": 85.6,
+    "organic_confidence": 85.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +53,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "1,700 forks for 13,746 stars (12.4%)."
+        "detail": "1,698 forks for 13,753 stars (12.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 88.2,
+        "score": 88.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 20 stars (3 forks, 2.1x the daily average)."
       },
@@ -71,20 +81,20 @@
         "label": "Issue engagement",
         "score": 48.5,
         "weight": 0.12,
-        "detail": "37 open issues for 13,746 stars (0.3%)."
+        "detail": "37 open issues for 13,753 stars (0.3%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 93.3,
+        "score": 92.8,
         "weight": 0.1,
-        "detail": "Last push 11 days ago."
+        "detail": "Last push 12 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 20 stars (3 forks, 2.1x the daily average).",
-      "Maintenance cadence: Last push 11 days ago.",
-      "Fork-to-star ratio: 1,700 forks for 13,746 stars (12.4%)."
+      "Maintenance cadence: Last push 12 days ago.",
+      "Fork-to-star ratio: 1,698 forks for 13,753 stars (12.3%)."
     ],
     "red_flags": []
   }

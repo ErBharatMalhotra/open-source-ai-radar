@@ -4,7 +4,15 @@
   "description": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "language": "Go",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "file-sharing",
+    "file",
+    "cloud",
+    "file-manager",
+    "cloud-storage",
+    "cloudreve",
+    "golang"
+  ],
   "stars": 29079,
   "forks": 3944,
   "open_issues": 129,
@@ -13,28 +21,28 @@
   "pushed_at": "2026-12-11T02:49:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cloudreve.png",
-  "radar_score": 74.54,
-  "impact": 96.8,
+  "radar_score": 74.45,
+  "impact": 96.81,
   "velocity": 57.33,
-  "health": 63.01,
-  "global_percentile": 44.29,
+  "health": 62.65,
+  "global_percentile": 43.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "maturity": "Unknown",
-  "stars_7d": 39,
-  "stars_30d": 109,
-  "stars_90d": 148,
-  "star_growth_rate_7d": 5.571428571428571,
-  "star_growth_rate_30d": 3.6333333333333333,
-  "star_growth_acceleration": 1.5334207077326343,
-  "forks_7d": 1,
-  "forks_30d": 14,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 295,
+  "stars_7d": 43,
+  "stars_30d": 111,
+  "stars_90d": 151,
+  "star_growth_rate_7d": 6.142857142857143,
+  "star_growth_rate_30d": 3.7,
+  "star_growth_acceleration": 1.6602316602316602,
+  "forks_7d": 3,
+  "forks_30d": 15,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 296,
   "authenticity": {
-    "organic_confidence": 79.5,
+    "organic_confidence": 79.7,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.3,
         "weight": 0.22,
-        "detail": "3,942 forks for 29,075 stars (13.6%)."
+        "detail": "3,944 forks for 29,079 stars (13.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 64.8,
+        "score": 65.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (2 forks, 3.9x the daily average)."
+        "detail": "Largest 24h jump was 14 stars (2 forks, 3.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,21 +77,21 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 57.0,
+        "score": 57.2,
         "weight": 0.12,
-        "detail": "128 open issues for 29,075 stars (0.4%)."
+        "detail": "129 open issues for 29,079 stars (0.4%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 3,942 forks for 29,075 stars (13.6%)."
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 3,944 forks for 29,079 stars (13.6%)."
     ],
     "red_flags": []
   }

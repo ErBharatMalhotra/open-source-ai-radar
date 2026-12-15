@@ -4,53 +4,74 @@
   "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
   "language": "Python",
   "license": "AGPL-3.0",
-  "topics": [],
-  "stars": 9970,
-  "forks": 973,
-  "open_issues": 4,
-  "watchers": 394,
+  "topics": [
+    "ai-security",
+    "alert-triage",
+    "cybersecurity",
+    "detection-engineering",
+    "incident-response",
+    "mitre-attack",
+    "purple-team",
+    "security-operations",
+    "self-hosted",
+    "siem",
+    "soar",
+    "soc",
+    "threat-detection",
+    "threat-intelligence",
+    "agentic-ai",
+    "langgraph",
+    "blue-team",
+    "llm-agents",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "stars": 8946,
+  "forks": 983,
+  "open_issues": 2,
+  "watchers": 348,
   "created_at": "2026-05-02T03:30:19Z",
-  "pushed_at": "2026-12-14T04:57:54Z",
+  "pushed_at": "2026-12-15T03:11:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/beenuar.png",
-  "radar_score": 73.31,
-  "impact": 92.45,
-  "velocity": 62.12,
+  "radar_score": 73.36,
+  "impact": 92.2,
+  "velocity": 62.54,
   "health": 58.35,
-  "global_percentile": 35.43,
+  "global_percentile": 37.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
   "maturity": "Unknown",
-  "stars_7d": 501,
-  "stars_30d": 3070,
-  "stars_90d": 3650,
-  "star_growth_rate_7d": 167.0,
-  "star_growth_rate_30d": 102.33333333333333,
-  "star_growth_acceleration": 1.6319218241042346,
-  "forks_7d": 8,
-  "forks_30d": 237,
+  "stars_7d": -825,
+  "stars_30d": 1274,
+  "stars_90d": 2825,
+  "star_growth_rate_7d": -137.5,
+  "star_growth_rate_30d": 42.46666666666667,
+  "star_growth_acceleration": -3.237833594976452,
+  "forks_7d": 28,
+  "forks_30d": 201,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 41,
+  "snapshot_count": 42,
   "authenticity": {
-    "organic_confidence": 80.5,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 68.3,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 99.1,
+        "score": 99.8,
         "weight": 0.22,
-        "detail": "973 forks for 9,970 stars (9.8%)."
+        "detail": "983 forks for 8,946 stars (11.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 80.9,
+        "score": 46.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 231 stars (21 forks, 2.6x the daily average)."
+        "detail": "Largest 24h jump was 231 stars (21 forks, 5.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 29.0,
+        "score": 27.2,
         "weight": 0.12,
-        "detail": "4 open issues for 9,970 stars (0.0%)."
+        "detail": "2 open issues for 8,946 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,11 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 231 stars (21 forks, 2.6x the daily average).",
-      "Fork-to-star ratio: 973 forks for 9,970 stars (9.8%).",
+      "Fork-to-star ratio: 983 forks for 8,946 stars (11.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 4 open issues for 9,970 stars (0.0%)."
+      "Issue engagement: 2 open issues for 8,946 stars (0.0%)."
     ]
   }
 }

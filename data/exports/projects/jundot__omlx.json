@@ -4,53 +4,60 @@
   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 25754,
-  "forks": 2505,
-  "open_issues": 311,
+  "topics": [
+    "apple-silicon",
+    "inference-server",
+    "llm",
+    "macos",
+    "mlx",
+    "openai-api"
+  ],
+  "stars": 25803,
+  "forks": 2520,
+  "open_issues": 313,
   "watchers": 118,
   "created_at": "2026-02-13T14:13:27Z",
-  "pushed_at": "2026-12-15T03:58:31Z",
+  "pushed_at": "2026-12-15T23:43:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jundot.png",
-  "radar_score": 78.63,
-  "impact": 95.36,
-  "velocity": 70.15,
+  "radar_score": 78.64,
+  "impact": 95.37,
+  "velocity": 70.16,
   "health": 63.75,
-  "global_percentile": 85.14,
+  "global_percentile": 84.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
   "maturity": "Unknown",
-  "stars_7d": 816,
-  "stars_30d": 2128,
-  "stars_90d": 2217,
-  "star_growth_rate_7d": 116.57142857142857,
-  "star_growth_rate_30d": 70.93333333333334,
-  "star_growth_acceleration": 1.643394199785177,
-  "forks_7d": 17,
-  "forks_30d": 378,
+  "stars_7d": 754,
+  "stars_30d": 2154,
+  "stars_90d": 2264,
+  "star_growth_rate_7d": 107.71428571428571,
+  "star_growth_rate_30d": 71.8,
+  "star_growth_acceleration": 1.5001989653800238,
+  "forks_7d": -49,
+  "forks_30d": 387,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 380,
+  "snapshot_count": 381,
   "authenticity": {
-    "organic_confidence": 82.6,
+    "organic_confidence": 83.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 99.0,
+        "score": 99.2,
         "weight": 0.22,
-        "detail": "2,505 forks for 25,753 stars (9.7%)."
+        "detail": "2,520 forks for 25,803 stars (9.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 62.6,
+        "score": 63.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 289 stars (74 forks, 4.1x the daily average)."
+        "detail": "Largest 24h jump was 289 stars (74 forks, 4.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 78.1,
+        "score": 78.2,
         "weight": 0.12,
-        "detail": "311 open issues for 25,753 stars (1.2%)."
+        "detail": "313 open issues for 25,803 stars (1.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 311 open issues for 25,753 stars (1.2%).",
-      "Fork-to-star ratio: 2,505 forks for 25,753 stars (9.7%).",
+      "Issue engagement: 313 open issues for 25,803 stars (1.2%).",
+      "Fork-to-star ratio: 2,520 forks for 25,803 stars (9.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

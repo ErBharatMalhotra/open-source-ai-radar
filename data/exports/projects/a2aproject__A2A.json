@@ -4,37 +4,45 @@
   "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
   "language": "Shell",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 26965,
-  "forks": 2754,
-  "open_issues": 283,
-  "watchers": 236,
+  "topics": [
+    "a2a",
+    "a2a-mcp",
+    "a2a-protocol",
+    "a2a-server",
+    "agents",
+    "generative-ai",
+    "linux-foundation"
+  ],
+  "stars": 26977,
+  "forks": 2757,
+  "open_issues": 289,
+  "watchers": 235,
   "created_at": "2025-03-25T18:44:21Z",
-  "pushed_at": "2026-12-14T03:33:59Z",
+  "pushed_at": "2026-12-15T13:28:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/a2aproject.png",
-  "radar_score": 77.78,
-  "impact": 96.22,
-  "velocity": 66.74,
+  "radar_score": 77.79,
+  "impact": 96.21,
+  "velocity": 66.76,
   "health": 63.75,
-  "global_percentile": 76.71,
+  "global_percentile": 75.86,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
   "maturity": "Unknown",
-  "stars_7d": 108,
-  "stars_30d": 428,
-  "stars_90d": 523,
-  "star_growth_rate_7d": 15.428571428571429,
-  "star_growth_rate_30d": 14.266666666666667,
-  "star_growth_acceleration": 1.0814419225634178,
-  "forks_7d": 13,
-  "forks_30d": 53,
+  "stars_7d": 102,
+  "stars_30d": 419,
+  "stars_90d": 541,
+  "star_growth_rate_7d": 14.571428571428571,
+  "star_growth_rate_30d": 14.448275862068966,
+  "star_growth_acceleration": 1.0085236958745312,
+  "forks_7d": 12,
+  "forks_30d": 50,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 331,
+  "snapshot_count": 332,
   "authenticity": {
-    "organic_confidence": 93.4,
+    "organic_confidence": 93.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +51,12 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "2,753 forks for 26,953 stars (10.2%)."
+        "detail": "2,757 forks for 26,977 stars (10.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.9,
+        "score": 93.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 23 stars (3 forks, 1.6x the daily average)."
       },
@@ -69,22 +77,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 75.4,
+        "score": 76.1,
         "weight": 0.12,
-        "detail": "277 open issues for 26,953 stars (1.0%)."
+        "detail": "289 open issues for 26,977 stars (1.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 277 open issues for 26,953 stars (1.0%).",
+      "Issue engagement: 289 open issues for 26,977 stars (1.1%).",
       "Burst pattern: Largest 24h jump was 23 stars (3 forks, 1.6x the daily average).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Fork-to-star ratio: 2,757 forks for 26,977 stars (10.2%)."
     ],
     "red_flags": []
   }

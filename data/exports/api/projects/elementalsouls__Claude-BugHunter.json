@@ -1,40 +1,57 @@
 {
   "full_name": "elementalsouls/Claude-BugHunter",
   "url": "https://github.com/elementalsouls/Claude-BugHunter",
-  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 38479,
-  "forks": 3590,
-  "open_issues": 18,
+  "topics": [
+    "ai-security",
+    "anthropic",
+    "application-security",
+    "bug-bounty",
+    "bugbounty",
+    "bugcrowd",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "ethical-hacking",
+    "hackerone",
+    "offensive-security",
+    "pentesting",
+    "red-team",
+    "security-tools",
+    "web-security"
+  ],
+  "stars": 38732,
+  "forks": 3612,
+  "open_issues": 8,
   "watchers": 134,
   "created_at": "2026-05-05T11:22:32Z",
-  "pushed_at": "2026-12-15T04:34:42Z",
+  "pushed_at": "2026-12-15T23:46:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/elementalsouls.png",
-  "radar_score": 76.72,
-  "impact": 96.78,
-  "velocity": 66.93,
+  "radar_score": 76.16,
+  "impact": 96.82,
+  "velocity": 65.27,
   "health": 58.35,
-  "global_percentile": 66.0,
+  "global_percentile": 58.0,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
   "maturity": "Unknown",
-  "stars_7d": 2305,
-  "stars_30d": 32189,
-  "stars_90d": 33896,
-  "star_growth_rate_7d": 329.2857142857143,
-  "star_growth_rate_30d": 1109.9655172413793,
-  "star_growth_acceleration": 0.2966630126529471,
-  "forks_7d": 64,
-  "forks_30d": 2626,
+  "stars_7d": 2296,
+  "stars_30d": 32445,
+  "stars_90d": 34152,
+  "star_growth_rate_7d": 328.0,
+  "star_growth_rate_30d": 1081.5,
+  "star_growth_acceleration": 0.3032824780397596,
+  "forks_7d": 162,
+  "forks_30d": 2648,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 88,
+  "snapshot_count": 89,
   "authenticity": {
-    "organic_confidence": 84.7,
+    "organic_confidence": 83.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +60,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.6,
         "weight": 0.22,
-        "detail": "3,590 forks for 38,476 stars (9.3%)."
+        "detail": "3,612 forks for 38,732 stars (9.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.9,
+        "score": 92.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,763 stars (120 forks, 1.6x the daily average)."
+        "detail": "Largest 24h jump was 1,763 stars (120 forks, 1.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 29.7,
+        "score": 27.1,
         "weight": 0.12,
-        "detail": "18 open issues for 38,476 stars (0.0%)."
+        "detail": "8 open issues for 38,732 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +99,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 1,763 stars (120 forks, 1.6x the daily average).",
-      "Fork-to-star ratio: 3,590 forks for 38,476 stars (9.3%).",
+      "Burst pattern: Largest 24h jump was 1,763 stars (120 forks, 1.7x the daily average).",
+      "Fork-to-star ratio: 3,612 forks for 38,732 stars (9.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 18 open issues for 38,476 stars (0.0%)."
+      "Issue engagement: 8 open issues for 38,732 stars (0.0%)."
     ]
   }
 }

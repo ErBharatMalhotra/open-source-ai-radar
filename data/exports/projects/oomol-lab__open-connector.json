@@ -34,7 +34,7 @@
   "freshness_score": 1.0,
   "snapshot_count": 69,
   "authenticity": {
-    "organic_confidence": 87.2,
+    "organic_confidence": 84.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +43,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "665 forks for 6,384 stars (10.4%)."
+        "detail": "670 forks for 6,389 stars (10.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 4 stars (1 forks, 0.8x the daily average)."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -69,25 +69,25 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 28.1,
+        "score": 32.8,
         "weight": 0.12,
-        "detail": "2 open issues for 6,384 stars (0.0%)."
+        "detail": "5 open issues for 6,389 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 1 days ago.",
-      "Fork-to-star ratio: 665 forks for 6,384 stars (10.4%).",
-      "Burst pattern: Largest 24h jump was 4 stars (1 forks, 0.8x the daily average)."
+      "Burst pattern: No single-day star surge in the last 30 days.",
+      "Fork-to-star ratio: 670 forks for 6,389 stars (10.5%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 2 open issues for 6,384 stars (0.0%)."
+      "Issue engagement: 5 open issues for 6,389 stars (0.1%)."
     ]
   }
 }

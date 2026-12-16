@@ -4,37 +4,41 @@
   "description": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 57685,
+  "topics": [
+    "ai",
+    "ai-tools",
+    "on-premise"
+  ],
+  "stars": 57682,
   "forks": 7635,
   "open_issues": 2,
   "watchers": 446,
   "created_at": "2023-05-02T09:15:31Z",
-  "pushed_at": "2026-12-14T19:02:04Z",
+  "pushed_at": "2026-12-15T17:59:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/zylon-ai.png",
-  "radar_score": 73.18,
-  "impact": 98.64,
-  "velocity": 55.96,
-  "health": 56.54,
-  "global_percentile": 34.43,
+  "radar_score": 74.94,
+  "impact": 98.63,
+  "velocity": 59.73,
+  "health": 58.35,
+  "global_percentile": 45.86,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.",
   "maturity": "Unknown",
   "stars_7d": 19,
-  "stars_30d": 47,
+  "stars_30d": 46,
   "stars_90d": 51,
   "star_growth_rate_7d": 2.7142857142857144,
-  "star_growth_rate_30d": 1.5666666666666667,
-  "star_growth_acceleration": 1.7325227963525838,
-  "forks_7d": -1,
-  "forks_30d": 7,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 301,
+  "star_growth_rate_30d": 1.5333333333333334,
+  "star_growth_acceleration": 1.7701863354037266,
+  "forks_7d": 3,
+  "forks_30d": 9,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 302,
   "authenticity": {
-    "organic_confidence": 65.0,
+    "organic_confidence": 63.2,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -43,14 +47,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.4,
         "weight": 0.22,
-        "detail": "7,632 forks for 57,683 stars (13.2%)."
+        "detail": "7,635 forks for 57,682 stars (13.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 40.5,
+        "score": 33.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 11 stars (-1 forks, 6.7x the daily average)."
+        "detail": "Largest 24h jump was 11 stars (-1 forks, 7.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,22 +75,23 @@
         "label": "Issue engagement",
         "score": 25.3,
         "weight": 0.12,
-        "detail": "2 open issues for 57,683 stars (0.0%)."
+        "detail": "2 open issues for 57,682 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 95.7,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 6 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 6 days ago.",
-      "Fork-to-star ratio: 7,632 forks for 57,683 stars (13.2%)."
+      "Fork-to-star ratio: 7,635 forks for 57,682 stars (13.2%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 2 open issues for 57,683 stars (0.0%)."
+      "Issue engagement: 2 open issues for 57,682 stars (0.0%).",
+      "Burst pattern: Largest 24h jump was 11 stars (-1 forks, 7.7x the daily average)."
     ]
   }
 }

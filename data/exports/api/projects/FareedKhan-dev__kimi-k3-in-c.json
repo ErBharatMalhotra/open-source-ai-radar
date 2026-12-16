@@ -4,8 +4,29 @@
   "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "language": "C",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 13308,
+  "topics": [
+    "avx2",
+    "c99",
+    "cpu-inference",
+    "deep-learning",
+    "from-scratch",
+    "inference-engine",
+    "kimi-k3",
+    "linear-attention",
+    "llm",
+    "llm-inference",
+    "machine-learning",
+    "memory-efficient",
+    "mixture-of-experts",
+    "moe",
+    "mxfp4",
+    "quantization",
+    "simd",
+    "systems-programming",
+    "transformer",
+    "zero-dependencies"
+  ],
+  "stars": 13313,
   "forks": 2072,
   "open_issues": 5,
   "watchers": 115,
@@ -13,29 +34,29 @@
   "pushed_at": "2026-11-16T10:23:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FareedKhan-dev.png",
-  "radar_score": 70.13,
-  "impact": 93.59,
+  "radar_score": 70.08,
+  "impact": 93.6,
   "velocity": 57.87,
-  "health": 49.78,
-  "global_percentile": 19.14,
+  "health": 49.53,
+  "global_percentile": 18.86,
   "category": "AI Infrastructure",
   "sub_category": "model serving",
   "summary": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "maturity": "Unknown",
-  "stars_7d": 290,
-  "stars_30d": 1280,
-  "stars_90d": 1521,
-  "star_growth_rate_7d": 41.42857142857143,
-  "star_growth_rate_30d": 42.666666666666664,
-  "star_growth_acceleration": 0.9709821428571429,
-  "forks_7d": 49,
-  "forks_30d": 214,
-  "days_since_last_push": 28,
-  "freshness_score": 0.7557837414557255,
-  "snapshot_count": 278,
+  "stars_7d": 257,
+  "stars_30d": 1207,
+  "stars_90d": 1488,
+  "star_growth_rate_7d": 36.714285714285715,
+  "star_growth_rate_30d": 40.233333333333334,
+  "star_growth_acceleration": 0.9125340276955852,
+  "forks_7d": 42,
+  "forks_30d": 201,
+  "days_since_last_push": 29,
+  "freshness_score": 0.7482635675785653,
+  "snapshot_count": 279,
   "why_trending": "Strong momentum with 465 new stars this week. Above-average growth velocity. High developer adoption with 65 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 77.5,
+    "organic_confidence": 76.6,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,14 +65,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,072 forks for 13,307 stars (15.6%)."
+        "detail": "2,072 forks for 13,313 stars (15.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 78.8,
+        "score": 76.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 111 stars (21 forks, 2.7x the daily average)."
+        "detail": "Largest 24h jump was 111 stars (21 forks, 2.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -72,23 +93,23 @@
         "label": "Issue engagement",
         "score": 28.8,
         "weight": 0.12,
-        "detail": "5 open issues for 13,307 stars (0.0%)."
+        "detail": "5 open issues for 13,313 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.9,
+        "score": 85.4,
         "weight": 0.1,
-        "detail": "Last push 28 days ago."
+        "detail": "Last push 29 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 111 stars (21 forks, 2.7x the daily average).",
-      "Maintenance cadence: Last push 28 days ago.",
-      "Fork-to-star ratio: 2,072 forks for 13,307 stars (15.6%)."
+      "Burst pattern: Largest 24h jump was 111 stars (21 forks, 2.9x the daily average).",
+      "Maintenance cadence: Last push 29 days ago.",
+      "Fork-to-star ratio: 2,072 forks for 13,313 stars (15.6%)."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 13,307 stars (0.0%)."
+      "Issue engagement: 5 open issues for 13,313 stars (0.0%)."
     ]
   }
 }

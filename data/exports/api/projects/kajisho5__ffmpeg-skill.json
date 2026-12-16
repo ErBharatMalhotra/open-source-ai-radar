@@ -4,54 +4,75 @@
   "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 16784,
-  "forks": 1286,
-  "open_issues": 11,
-  "watchers": 26,
+  "topics": [
+    "audio-processing",
+    "captions",
+    "ffmpeg",
+    "subtitles",
+    "video",
+    "video-editing",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "transcoding",
+    "whisper",
+    "gemini-cli-extension"
+  ],
+  "stars": 17013,
+  "forks": 1295,
+  "open_issues": 13,
+  "watchers": 28,
   "created_at": "2026-09-03T14:33:38Z",
   "pushed_at": "2026-12-12T12:51:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kajisho5.png",
-  "radar_score": 73.16,
-  "impact": 90.95,
-  "velocity": 63.93,
-  "health": 57.61,
-  "global_percentile": 36.0,
+  "radar_score": 73.28,
+  "impact": 91.18,
+  "velocity": 64.27,
+  "health": 57.25,
+  "global_percentile": 33.71,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
   "maturity": "Unknown",
-  "stars_7d": 1859,
-  "stars_30d": 10844,
-  "stars_90d": 10844,
-  "star_growth_rate_7d": 265.57142857142856,
-  "star_growth_rate_30d": 373.9310344827586,
-  "star_growth_acceleration": 0.7102149971017547,
-  "forks_7d": 133,
-  "forks_30d": 766,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 55,
+  "stars_7d": 1969,
+  "stars_30d": 11074,
+  "stars_90d": 11074,
+  "star_growth_rate_7d": 281.2857142857143,
+  "star_growth_rate_30d": 369.1333333333333,
+  "star_growth_acceleration": 0.7620165638948373,
+  "forks_7d": 138,
+  "forks_30d": 775,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 56,
   "why_trending": "Strong momentum with 3165 new stars this week. Above-average growth velocity. High developer adoption with 188 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 81.1,
+    "organic_confidence": 80.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 91.6,
+        "score": 91.4,
         "weight": 0.22,
-        "detail": "1,286 forks for 16,783 stars (7.7%)."
+        "detail": "1,295 forks for 17,013 stars (7.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.1,
+        "score": 86.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 763 stars (97 forks, 2.1x the daily average)."
+        "detail": "Largest 24h jump was 763 stars (97 forks, 2.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,25 +91,25 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 31.6,
+        "score": 32.6,
         "weight": 0.12,
-        "detail": "11 open issues for 16,783 stars (0.1%)."
+        "detail": "13 open issues for 17,013 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 763 stars (97 forks, 2.1x the daily average).",
-      "Fork-to-star ratio: 1,286 forks for 16,783 stars (7.7%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Burst pattern: Largest 24h jump was 763 stars (97 forks, 2.2x the daily average).",
+      "Fork-to-star ratio: 1,295 forks for 17,013 stars (7.6%).",
+      "Maintenance cadence: Last push 3 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 11 open issues for 16,783 stars (0.1%)."
+      "Issue engagement: 13 open issues for 17,013 stars (0.1%)."
     ]
   }
 }

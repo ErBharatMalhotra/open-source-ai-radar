@@ -4,8 +4,20 @@
   "description": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 27726,
+  "topics": [
+    "agents",
+    "ai",
+    "context-window",
+    "framework",
+    "llms",
+    "memory",
+    "orchestration",
+    "prompt-engineering",
+    "rag",
+    "12-factor",
+    "12-factor-agents"
+  ],
+  "stars": 27727,
   "forks": 2089,
   "open_issues": 17,
   "watchers": 225,
@@ -14,27 +26,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/humanlayer.png",
   "radar_score": 63.07,
-  "impact": 95.95,
+  "impact": 95.94,
   "velocity": 48.84,
   "health": 30.38,
-  "global_percentile": 2.43,
+  "global_percentile": 2.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
   "maturity": "Unknown",
-  "stars_7d": 116,
-  "stars_30d": 500,
-  "stars_90d": 661,
-  "star_growth_rate_7d": 16.571428571428573,
-  "star_growth_rate_30d": 16.666666666666668,
-  "star_growth_acceleration": 0.9942857142857143,
+  "stars_7d": 113,
+  "stars_30d": 498,
+  "stars_90d": 650,
+  "star_growth_rate_7d": 16.142857142857142,
+  "star_growth_rate_30d": 16.6,
+  "star_growth_acceleration": 0.9724612736660928,
   "forks_7d": 7,
-  "forks_30d": 37,
-  "days_since_last_push": 450,
-  "freshness_score": 0.011108996538242306,
-  "snapshot_count": 377,
+  "forks_30d": 36,
+  "days_since_last_push": 451,
+  "freshness_score": 0.010998460175806881,
+  "snapshot_count": 378,
   "authenticity": {
-    "organic_confidence": 68.9,
+    "organic_confidence": 68.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,7 +55,7 @@
         "label": "Fork-to-star ratio",
         "score": 91.1,
         "weight": 0.22,
-        "detail": "2,089 forks for 27,723 stars (7.5%)."
+        "detail": "2,089 forks for 27,727 stars (7.5%)."
       },
       {
         "key": "burst",
@@ -71,23 +83,23 @@
         "label": "Issue engagement",
         "score": 31.1,
         "weight": 0.12,
-        "detail": "17 open issues for 27,723 stars (0.1%)."
+        "detail": "17 open issues for 27,727 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 450 days ago."
+        "detail": "Last push 451 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 37 stars (4 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 2,089 forks for 27,723 stars (7.5%)."
+      "Fork-to-star ratio: 2,089 forks for 27,727 stars (7.5%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 450 days ago.",
-      "Issue engagement: 17 open issues for 27,723 stars (0.1%)."
+      "Maintenance cadence: Last push 451 days ago.",
+      "Issue engagement: 17 open issues for 27,727 stars (0.1%)."
     ]
   }
 }

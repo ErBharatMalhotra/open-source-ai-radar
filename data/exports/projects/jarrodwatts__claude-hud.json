@@ -4,7 +4,15 @@
   "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cli",
+    "plugin",
+    "statusline",
+    "typescript"
+  ],
   "stars": 29399,
   "forks": 1363,
   "open_issues": 10,
@@ -17,24 +25,24 @@
   "impact": 93.05,
   "velocity": 60.61,
   "health": 51.31,
-  "global_percentile": 21.86,
+  "global_percentile": 21.71,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "maturity": "Unknown",
-  "stars_7d": 37,
-  "stars_30d": 184,
-  "stars_90d": 278,
-  "star_growth_rate_7d": 5.285714285714286,
-  "star_growth_rate_30d": 6.133333333333334,
-  "star_growth_acceleration": 0.8618012422360247,
+  "stars_7d": 36,
+  "stars_30d": 183,
+  "stars_90d": 270,
+  "star_growth_rate_7d": 5.142857142857143,
+  "star_growth_rate_30d": 6.1,
+  "star_growth_acceleration": 0.8430913348946137,
   "forks_7d": 7,
   "forks_30d": 25,
   "days_since_last_push": 7,
   "freshness_score": 0.9323938199059483,
-  "snapshot_count": 340,
+  "snapshot_count": 341,
   "authenticity": {
-    "organic_confidence": 71.5,
+    "organic_confidence": 71.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 79.6,
         "weight": 0.22,
-        "detail": "1,363 forks for 29,400 stars (4.6%)."
+        "detail": "1,363 forks for 29,399 stars (4.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 75.9,
+        "score": 74.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 18 stars (2 forks, 2.9x the daily average)."
+        "detail": "Largest 24h jump was 18 stars (2 forks, 3.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +79,7 @@
         "label": "Issue engagement",
         "score": 28.4,
         "weight": 0.12,
-        "detail": "10 open issues for 29,400 stars (0.0%)."
+        "detail": "10 open issues for 29,399 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +90,11 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 18 stars (2 forks, 2.9x the daily average).",
-      "Fork-to-star ratio: 1,363 forks for 29,400 stars (4.6%).",
+      "Fork-to-star ratio: 1,363 forks for 29,399 stars (4.6%).",
       "Maintenance cadence: Last push 7 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 10 open issues for 29,400 stars (0.0%)."
+      "Issue engagement: 10 open issues for 29,399 stars (0.0%)."
     ]
   }
 }

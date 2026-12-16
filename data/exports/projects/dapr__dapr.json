@@ -4,23 +4,109 @@
   "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 26250,
+  "topics": [
+    "microservices",
+    "kubernetes",
+    "sidecar",
+    "state-management",
+    "pubsub",
+    "ai-agents",
+    "distributed-systems",
+    "durable-execution",
+    "workflow-engine",
+    "actor-model",
+    "agentic-ai",
+    "cloud-native",
+    "cncf",
+    "dapr",
+    "dapr-workflow",
+    "event-driven-architecture",
+    "microservices-architecture",
+    "pub-sub",
+    "resiliency",
+    "workflow-orchestration"
+  ],
+  "stars": 26249,
   "forks": 2198,
-  "open_issues": 358,
+  "open_issues": 357,
   "watchers": 394,
   "created_at": "2019-06-19T00:49:06Z",
-  "pushed_at": "2026-12-16T18:17:45Z",
+  "pushed_at": "2026-12-16T21:09:29Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/dapr.png",
-  "radar_score": 0,
-  "impact": 0,
-  "velocity": 0,
-  "health": 0,
-  "global_percentile": 0,
+  "radar_score": 74.85,
+  "impact": 96.22,
+  "velocity": 58.36,
+  "health": 63.75,
+  "global_percentile": 45.57,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "stars_7d": 0,
+  "stars_30d": 0,
+  "stars_90d": 0,
+  "star_growth_rate_7d": 0.0,
+  "star_growth_rate_30d": 0.0,
+  "star_growth_acceleration": 1.0,
+  "forks_7d": 0,
+  "forks_30d": 0,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 1,
+  "authenticity": {
+    "organic_confidence": 91.7,
+    "verdict": "organic",
+    "label": "High Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 94.1,
+        "weight": 0.22,
+        "detail": "2,198 forks for 26,249 stars (8.4%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 80.4,
+        "weight": 0.12,
+        "detail": "357 open issues for 26,249 stars (1.4%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 100,
+        "weight": 0.1,
+        "detail": "Last push 0 days ago."
+      }
+    ],
+    "reasons": [
+      "Issue engagement: 357 open issues for 26,249 stars (1.4%).",
+      "Fork-to-star ratio: 2,198 forks for 26,249 stars (8.4%).",
+      "Maintenance cadence: Last push 0 days ago."
+    ],
+    "red_flags": []
+  }
 }

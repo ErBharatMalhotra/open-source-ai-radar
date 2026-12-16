@@ -4,7 +4,13 @@
   "description": "\u672c\u9879\u76ee\u65e8\u5728\u5206\u4eab\u5927\u6a21\u578b\u76f8\u5173\u6280\u672f\u539f\u7406\u4ee5\u53ca\u5b9e\u6218\u7ecf\u9a8c\uff08\u5927\u6a21\u578b\u5de5\u7a0b\u5316\u3001\u5927\u6a21\u578b\u5e94\u7528\u843d\u5730\uff09",
   "language": "HTML",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "llm-training",
+    "llmops"
+  ],
   "stars": 25334,
   "forks": 2854,
   "open_issues": 18,
@@ -13,28 +19,28 @@
   "pushed_at": "2026-10-14T14:28:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/liguodongiot.png",
-  "radar_score": 66.84,
-  "impact": 96.03,
-  "velocity": 50.35,
+  "radar_score": 66.85,
+  "impact": 96.04,
+  "velocity": 50.36,
   "health": 43.21,
-  "global_percentile": 10.0,
+  "global_percentile": 9.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\u672c\u9879\u76ee\u65e8\u5728\u5206\u4eab\u5927\u6a21\u578b\u76f8\u5173\u6280\u672f\u539f\u7406\u4ee5\u53ca\u5b9e\u6218\u7ecf\u9a8c\uff08\u5927\u6a21\u578b\u5de5\u7a0b\u5316\u3001\u5927\u6a21\u578b\u5e94\u7528\u843d\u5730\uff09",
   "maturity": "Unknown",
   "stars_7d": 16,
   "stars_30d": 52,
-  "stars_90d": 146,
+  "stars_90d": 143,
   "star_growth_rate_7d": 2.2857142857142856,
-  "star_growth_rate_30d": 1.793103448275862,
-  "star_growth_acceleration": 1.2747252747252746,
-  "forks_7d": -4,
-  "forks_30d": -2,
+  "star_growth_rate_30d": 1.7333333333333334,
+  "star_growth_acceleration": 1.3186813186813187,
+  "forks_7d": -5,
+  "forks_30d": -3,
   "days_since_last_push": 62,
   "freshness_score": 0.5379444375946745,
-  "snapshot_count": 237,
+  "snapshot_count": 238,
   "authenticity": {
-    "organic_confidence": 69.4,
+    "organic_confidence": 69.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +49,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "2,855 forks for 25,334 stars (11.3%)."
+        "detail": "2,854 forks for 25,334 stars (11.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 57.2,
+        "score": 55.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 4.5x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (0 forks, 4.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -83,7 +89,7 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 62 days ago.",
-      "Fork-to-star ratio: 2,855 forks for 25,334 stars (11.3%)."
+      "Fork-to-star ratio: 2,854 forks for 25,334 stars (11.3%)."
     ],
     "red_flags": [
       "Issue engagement: 18 open issues for 25,334 stars (0.1%)."

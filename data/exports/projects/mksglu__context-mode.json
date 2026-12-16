@@ -4,53 +4,74 @@
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
   "language": "JavaScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 41298,
-  "forks": 2730,
-  "open_issues": 53,
-  "watchers": 132,
+  "topics": [
+    "claude",
+    "claude-code",
+    "claude-code-plugins",
+    "mcp",
+    "skills",
+    "codex",
+    "copilot",
+    "opencode",
+    "antigravity",
+    "kiro",
+    "openclaw",
+    "claude-code-hooks",
+    "claude-code-skill",
+    "codex-cli",
+    "cursor-plugin",
+    "mcp-server",
+    "mcp-tools",
+    "pi-agent",
+    "zed-extension",
+    "context-mode"
+  ],
+  "stars": 41604,
+  "forks": 2764,
+  "open_issues": 24,
+  "watchers": 131,
   "created_at": "2026-02-23T05:56:28Z",
-  "pushed_at": "2026-12-16T03:25:41Z",
+  "pushed_at": "2026-12-16T13:05:44Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mksglu.png",
-  "radar_score": 77.55,
-  "impact": 96.64,
-  "velocity": 67.72,
-  "health": 60.75,
-  "global_percentile": 73.0,
+  "radar_score": 75.83,
+  "impact": 96.7,
+  "velocity": 66.59,
+  "health": 55.35,
+  "global_percentile": 54.14,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
   "maturity": "Unknown",
-  "stars_7d": 6166,
-  "stars_30d": 7098,
-  "stars_90d": 7346,
-  "star_growth_rate_7d": 880.8571428571429,
-  "star_growth_rate_30d": 236.6,
-  "star_growth_acceleration": 3.72298031638691,
-  "forks_7d": 306,
-  "forks_30d": 382,
+  "stars_7d": 6483,
+  "stars_30d": 7471,
+  "stars_90d": 7719,
+  "star_growth_rate_7d": 926.1428571428571,
+  "star_growth_rate_30d": 249.03333333333333,
+  "star_growth_acceleration": 3.718951373883779,
+  "forks_7d": 339,
+  "forks_30d": 418,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 417,
+  "snapshot_count": 418,
   "authenticity": {
-    "organic_confidence": 61.5,
+    "organic_confidence": 61.2,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 87.8,
+        "score": 87.9,
         "weight": 0.22,
-        "detail": "2,728 forks for 41,222 stars (6.6%)."
+        "detail": "2,764 forks for 41,604 stars (6.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 33.3,
+        "score": 35.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,062 stars (-121 forks, 4.5x the daily average). Forks did not move at all."
+        "detail": "Largest 24h jump was 1,062 stars (-121 forks, 4.2x the daily average). Forks did not move at all."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 37.6,
+        "score": 30.8,
         "weight": 0.12,
-        "detail": "52 open issues for 41,222 stars (0.1%)."
+        "detail": "24 open issues for 41,604 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,728 forks for 41,222 stars (6.6%).",
+      "Fork-to-star ratio: 2,764 forks for 41,604 stars (6.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 1,062 stars (-121 forks, 4.5x the daily average). Forks did not move at all.",
-      "Issue engagement: 52 open issues for 41,222 stars (0.1%)."
+      "Issue engagement: 24 open issues for 41,604 stars (0.1%).",
+      "Burst pattern: Largest 24h jump was 1,062 stars (-121 forks, 4.2x the daily average). Forks did not move at all."
     ]
   }
 }

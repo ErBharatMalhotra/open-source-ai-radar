@@ -34,9 +34,9 @@
   "freshness_score": 0.4448580662229411,
   "snapshot_count": 228,
   "authenticity": {
-    "organic_confidence": 78.1,
-    "verdict": "likely_organic",
-    "label": "Moderate Confidence",
+    "organic_confidence": 80.1,
+    "verdict": "organic",
+    "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
@@ -48,9 +48,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.9,
+        "score": 97.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 6 stars (-1 forks, 1.8x the daily average)."
+        "detail": "Largest 24h jump was 4 stars (0 forks, 1.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,8 +82,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 6 stars (-1 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 832 forks for 10,452 stars (8.0%)."
+      "Fork-to-star ratio: 832 forks for 10,452 stars (8.0%).",
+      "Burst pattern: Largest 24h jump was 4 stars (0 forks, 1.2x the daily average)."
     ],
     "red_flags": [
       "Issue engagement: 4 open issues for 10,452 stars (0.0%)."

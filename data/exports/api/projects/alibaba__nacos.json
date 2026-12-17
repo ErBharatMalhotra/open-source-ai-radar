@@ -4,10 +4,27 @@
   "description": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 33579,
+  "topics": [
+    "nacos",
+    "dubbo",
+    "kubernetes",
+    "istio",
+    "spring-cloud",
+    "microservices",
+    "configuration-management",
+    "distributed-configuration",
+    "ai-registry",
+    "mcp",
+    "mcp-registry",
+    "a2a-registry",
+    "mcp-management",
+    "prompt",
+    "skills",
+    "agent"
+  ],
+  "stars": 33582,
   "forks": 13280,
-  "open_issues": 185,
+  "open_issues": 186,
   "watchers": 886,
   "created_at": "2018-06-15T06:49:27Z",
   "pushed_at": "2026-12-16T22:43:37Z",
@@ -22,19 +39,19 @@
   "sub_category": "",
   "summary": "an easy-to-use dynamic service discovery, configuration and service management platform for building AI cloud native applications.",
   "maturity": "Unknown",
-  "stars_7d": 12,
-  "stars_30d": 55,
-  "stars_90d": 90,
-  "star_growth_rate_7d": 1.7142857142857142,
-  "star_growth_rate_30d": 1.8333333333333333,
-  "star_growth_acceleration": 0.935064935064935,
+  "stars_7d": 14,
+  "stars_30d": 58,
+  "stars_90d": 91,
+  "star_growth_rate_7d": 2.0,
+  "star_growth_rate_30d": 1.9333333333333333,
+  "star_growth_acceleration": 1.0344827586206897,
   "forks_7d": -3,
-  "forks_30d": -10,
+  "forks_30d": -11,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 264,
+  "snapshot_count": 265,
   "authenticity": {
-    "organic_confidence": 84.6,
+    "organic_confidence": 85.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +60,12 @@
         "label": "Fork-to-star ratio",
         "score": 95,
         "weight": 0.22,
-        "detail": "13,280 forks for 33,580 stars (39.5%)."
+        "detail": "13,280 forks for 33,582 stars (39.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 80.3,
+        "score": 81.2,
         "weight": 0.24,
         "detail": "Largest 24h jump was 5 stars (-1 forks, 2.6x the daily average)."
       },
@@ -69,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 61.5,
+        "score": 61.6,
         "weight": 0.12,
-        "detail": "185 open issues for 33,580 stars (0.6%)."
+        "detail": "186 open issues for 33,582 stars (0.6%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +100,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 5 stars (-1 forks, 2.6x the daily average).",
-      "Fork-to-star ratio: 13,280 forks for 33,580 stars (39.5%).",
+      "Fork-to-star ratio: 13,280 forks for 33,582 stars (39.5%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

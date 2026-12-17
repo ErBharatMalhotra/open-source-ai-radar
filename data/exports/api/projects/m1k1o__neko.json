@@ -4,7 +4,17 @@
   "description": "A self hosted virtual browser that runs in docker and uses WebRTC.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "docker",
+    "virtual-browser",
+    "golang",
+    "webrtc",
+    "self-hosted",
+    "remote-control",
+    "remote-desktop",
+    "vue",
+    "media-streaming"
+  ],
   "stars": 22826,
   "forks": 1686,
   "open_issues": 130,
@@ -13,28 +23,28 @@
   "pushed_at": "2026-12-10T10:35:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/m1k1o.png",
-  "radar_score": 71.91,
+  "radar_score": 71.82,
   "impact": 94.51,
   "velocity": 53.44,
-  "health": 61.6,
-  "global_percentile": 25.57,
+  "health": 61.26,
+  "global_percentile": 25.29,
   "category": "Local AI",
   "sub_category": "",
   "summary": "A self hosted virtual browser that runs in docker and uses WebRTC.",
   "maturity": "Unknown",
-  "stars_7d": 38,
-  "stars_30d": 137,
-  "stars_90d": 279,
-  "star_growth_rate_7d": 5.428571428571429,
-  "star_growth_rate_30d": 4.566666666666666,
-  "star_growth_acceleration": 1.18873826903024,
+  "stars_7d": 40,
+  "stars_30d": 138,
+  "stars_90d": 280,
+  "star_growth_rate_7d": 5.714285714285714,
+  "star_growth_rate_30d": 4.6,
+  "star_growth_acceleration": 1.2422360248447206,
   "forks_7d": 6,
-  "forks_30d": 25,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 264,
+  "forks_30d": 24,
+  "days_since_last_push": 7,
+  "freshness_score": 0.9323938199059483,
+  "snapshot_count": 265,
   "authenticity": {
-    "organic_confidence": 86.2,
+    "organic_confidence": 83.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +53,14 @@
         "label": "Fork-to-star ratio",
         "score": 90.6,
         "weight": 0.22,
-        "detail": "1,686 forks for 22,824 stars (7.4%)."
+        "detail": "1,686 forks for 22,826 stars (7.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.2,
+        "score": 83.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 9 stars (0 forks, 2.0x the daily average)."
+        "detail": "Largest 24h jump was 11 stars (-2 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,20 +81,20 @@
         "label": "Issue engagement",
         "score": 62.1,
         "weight": 0.12,
-        "detail": "130 open issues for 22,824 stars (0.6%)."
+        "detail": "130 open issues for 22,826 stars (0.6%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 95.7,
+        "score": 95.0,
         "weight": 0.1,
-        "detail": "Last push 6 days ago."
+        "detail": "Last push 7 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 9 stars (0 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 1,686 forks for 22,824 stars (7.4%).",
-      "Maintenance cadence: Last push 6 days ago."
+      "Burst pattern: Largest 24h jump was 11 stars (-2 forks, 2.4x the daily average).",
+      "Fork-to-star ratio: 1,686 forks for 22,826 stars (7.4%).",
+      "Maintenance cadence: Last push 7 days ago."
     ],
     "red_flags": []
   }

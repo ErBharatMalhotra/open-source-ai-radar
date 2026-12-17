@@ -4,9 +4,30 @@
   "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "microservices",
+    "kubernetes",
+    "sidecar",
+    "state-management",
+    "pubsub",
+    "ai-agents",
+    "distributed-systems",
+    "durable-execution",
+    "workflow-engine",
+    "actor-model",
+    "agentic-ai",
+    "cloud-native",
+    "cncf",
+    "dapr",
+    "dapr-workflow",
+    "event-driven-architecture",
+    "microservices-architecture",
+    "pub-sub",
+    "resiliency",
+    "workflow-orchestration"
+  ],
   "stars": 26250,
-  "forks": 2197,
+  "forks": 2199,
   "open_issues": 357,
   "watchers": 394,
   "created_at": "2019-06-19T00:49:06Z",
@@ -14,7 +35,7 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/dapr.png",
   "radar_score": 74.85,
-  "impact": 96.22,
+  "impact": 96.23,
   "velocity": 58.36,
   "health": 63.75,
   "global_percentile": 45.14,
@@ -28,29 +49,29 @@
   "star_growth_rate_7d": 0.0,
   "star_growth_rate_30d": 0.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -1,
-  "forks_30d": -1,
+  "forks_7d": 1,
+  "forks_30d": 1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 2,
+  "snapshot_count": 3,
   "authenticity": {
-    "organic_confidence": 91.7,
+    "organic_confidence": 94.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 94.1,
+        "score": 94.2,
         "weight": 0.22,
-        "detail": "2,197 forks for 26,250 stars (8.4%)."
+        "detail": "2,199 forks for 26,250 stars (8.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": null,
+        "score": 100.0,
         "weight": 0.24,
-        "detail": "History window too short."
+        "detail": "Largest 24h jump was 1 stars (1 forks, 0.6x the daily average)."
       },
       {
         "key": "alignment",
@@ -83,8 +104,8 @@
     ],
     "reasons": [
       "Issue engagement: 357 open issues for 26,250 stars (1.4%).",
-      "Fork-to-star ratio: 2,197 forks for 26,250 stars (8.4%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Fork-to-star ratio: 2,199 forks for 26,250 stars (8.4%).",
+      "Burst pattern: Largest 24h jump was 1 stars (1 forks, 0.6x the daily average)."
     ],
     "red_flags": []
   }

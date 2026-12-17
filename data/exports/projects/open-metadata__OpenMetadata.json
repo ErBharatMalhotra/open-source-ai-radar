@@ -4,37 +4,58 @@
   "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 16074,
+  "topics": [
+    "metadata",
+    "datadiscovery",
+    "dataquality",
+    "data-profiling",
+    "metadata-management",
+    "data-catalog",
+    "data-observability",
+    "data-discovery",
+    "data-contracts",
+    "data-governance",
+    "data-lineage",
+    "data-quality",
+    "data-collaboration",
+    "mcp",
+    "mcp-server",
+    "context",
+    "context-layer",
+    "semantics",
+    "ontologies",
+    "ontologies-api"
+  ],
+  "stars": 16078,
   "forks": 2572,
-  "open_issues": 635,
+  "open_issues": 631,
   "watchers": 65,
   "created_at": "2021-08-01T21:17:17Z",
-  "pushed_at": "2026-12-17T08:12:22Z",
+  "pushed_at": "2026-12-17T12:38:19Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/open-metadata.png",
   "radar_score": 74.24,
   "impact": 93.56,
   "velocity": 59.66,
   "health": 63.75,
-  "global_percentile": 39.86,
+  "global_percentile": 39.43,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
   "maturity": "Unknown",
-  "stars_7d": 72,
-  "stars_30d": 284,
-  "stars_90d": 318,
-  "star_growth_rate_7d": 10.285714285714286,
-  "star_growth_rate_30d": 9.466666666666667,
-  "star_growth_acceleration": 1.0865191146881288,
-  "forks_7d": 9,
-  "forks_30d": 54,
+  "stars_7d": 80,
+  "stars_30d": 292,
+  "stars_90d": 324,
+  "star_growth_rate_7d": 11.428571428571429,
+  "star_growth_rate_30d": 9.733333333333333,
+  "star_growth_acceleration": 1.1741682974559688,
+  "forks_7d": 10,
+  "forks_30d": 53,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 413,
+  "snapshot_count": 414,
   "authenticity": {
-    "organic_confidence": 91.2,
+    "organic_confidence": 88.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.8,
         "weight": 0.22,
-        "detail": "2,571 forks for 16,070 stars (16.0%)."
+        "detail": "2,572 forks for 16,078 stars (16.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.8,
+        "score": 70.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 26 stars (0 forks, 2.8x the daily average)."
+        "detail": "Largest 24h jump was 32 stars (1 forks, 3.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 96.6,
+        "score": 96.4,
         "weight": 0.12,
-        "detail": "638 open issues for 16,070 stars (4.0%)."
+        "detail": "631 open issues for 16,078 stars (3.9%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +103,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 26 stars (0 forks, 2.8x the daily average).",
-      "Issue engagement: 638 open issues for 16,070 stars (4.0%).",
-      "Fork-to-star ratio: 2,571 forks for 16,070 stars (16.0%)."
+      "Issue engagement: 631 open issues for 16,078 stars (3.9%).",
+      "Fork-to-star ratio: 2,572 forks for 16,078 stars (16.0%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

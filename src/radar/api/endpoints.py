@@ -101,9 +101,10 @@ class PublicAPI:
                 r.get("pushed_at", ""),
             ])
 
-        (self.out / "repos.csv").write_text(
-            output.getvalue(), encoding="utf-8"
-        )
+        # newline="" keeps the csv module's own \r\n row ends; text mode would turn
+        # them into \r\r\n on Windows.
+        with (self.out / "repos.csv").open("w", encoding="utf-8", newline="") as handle:
+            handle.write(output.getvalue())
         return len(repos)
 
     def generate_top(self, limit: int = 100) -> int:

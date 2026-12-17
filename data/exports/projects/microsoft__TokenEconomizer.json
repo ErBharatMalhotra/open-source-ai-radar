@@ -35,7 +35,7 @@
   "snapshot_count": 21,
   "why_trending": "Strong momentum with 574 new stars this week. Above-average growth velocity. High developer adoption with 64 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 82.6,
+    "organic_confidence": 81.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,7 +44,7 @@
         "label": "Fork-to-star ratio",
         "score": 90.2,
         "weight": 0.22,
-        "detail": "682 forks for 9,361 stars (7.3%)."
+        "detail": "683 forks for 9,384 stars (7.3%)."
       },
       {
         "key": "burst",
@@ -70,9 +70,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 45.7,
+        "score": 37.8,
         "weight": 0.12,
-        "detail": "20 open issues for 9,361 stars (0.2%)."
+        "detail": "12 open issues for 9,384 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -84,9 +84,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 136 stars (14 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 682 forks for 9,361 stars (7.3%).",
+      "Fork-to-star ratio: 683 forks for 9,384 stars (7.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 12 open issues for 9,384 stars (0.1%)."
+    ]
   }
 }

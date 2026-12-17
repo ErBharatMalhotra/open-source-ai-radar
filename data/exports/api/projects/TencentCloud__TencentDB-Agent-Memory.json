@@ -4,7 +4,17 @@
   "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agent",
+    "llm",
+    "memory",
+    "openclaw-plugin",
+    "ai-agent",
+    "embedding",
+    "local-first",
+    "long-term-memory",
+    "vector-search"
+  ],
   "stars": 31535,
   "forks": 3107,
   "open_issues": 295,
@@ -14,8 +24,8 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/TencentCloud.png",
   "radar_score": 78.04,
-  "impact": 95.75,
-  "velocity": 70.15,
+  "impact": 95.76,
+  "velocity": 70.16,
   "health": 60.75,
   "global_percentile": 78.71,
   "category": "AI Agents",
@@ -23,18 +33,18 @@
   "summary": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
   "maturity": "Unknown",
   "stars_7d": 101,
-  "stars_30d": 595,
-  "stars_90d": 789,
+  "stars_30d": 594,
+  "stars_90d": 783,
   "star_growth_rate_7d": 14.428571428571429,
-  "star_growth_rate_30d": 19.833333333333332,
-  "star_growth_acceleration": 0.7274909963985595,
+  "star_growth_rate_30d": 19.8,
+  "star_growth_acceleration": 0.7287157287157287,
   "forks_7d": 18,
   "forks_30d": 77,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 388,
+  "snapshot_count": 389,
   "authenticity": {
-    "organic_confidence": 91.2,
+    "organic_confidence": 91.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +58,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.0,
+        "score": 91.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 39 stars (3 forks, 2.1x the daily average)."
+        "detail": "Largest 24h jump was 35 stars (4 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,7 +92,7 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 39 stars (3 forks, 2.1x the daily average).",
+      "Burst pattern: Largest 24h jump was 35 stars (4 forks, 1.9x the daily average).",
       "Fork-to-star ratio: 3,107 forks for 31,535 stars (9.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],

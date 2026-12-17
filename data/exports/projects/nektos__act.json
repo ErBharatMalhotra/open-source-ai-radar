@@ -4,37 +4,42 @@
   "description": "Run your GitHub Actions locally \ud83d\ude80",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "github-actions",
+    "golang",
+    "ci",
+    "devops"
+  ],
   "stars": 72953,
-  "forks": 2146,
-  "open_issues": 176,
+  "forks": 2147,
+  "open_issues": 175,
   "watchers": 203,
   "created_at": "2019-01-02T19:53:43Z",
   "pushed_at": "2026-12-01T02:15:42Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nektos.png",
-  "radar_score": 72.0,
+  "radar_score": 71.92,
   "impact": 97.37,
   "velocity": 55.74,
-  "health": 54.16,
+  "health": 53.87,
   "global_percentile": 25.71,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run your GitHub Actions locally \ud83d\ude80",
   "maturity": "Unknown",
-  "stars_7d": 47,
-  "stars_30d": 254,
-  "stars_90d": 371,
-  "star_growth_rate_7d": 6.714285714285714,
-  "star_growth_rate_30d": 8.466666666666667,
-  "star_growth_acceleration": 0.7930258717660292,
-  "forks_7d": 5,
-  "forks_30d": 21,
-  "days_since_last_push": 15,
-  "freshness_score": 0.8607079764250578,
-  "snapshot_count": 346,
+  "stars_7d": 41,
+  "stars_30d": 251,
+  "stars_90d": 364,
+  "star_growth_rate_7d": 5.857142857142857,
+  "star_growth_rate_30d": 8.366666666666667,
+  "star_growth_acceleration": 0.7000569151963574,
+  "forks_7d": 7,
+  "forks_30d": 23,
+  "days_since_last_push": 16,
+  "freshness_score": 0.8521437889662113,
+  "snapshot_count": 347,
   "authenticity": {
-    "organic_confidence": 73.4,
+    "organic_confidence": 75.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +48,14 @@
         "label": "Fork-to-star ratio",
         "score": 68.3,
         "weight": 0.22,
-        "detail": "2,145 forks for 72,956 stars (2.9%)."
+        "detail": "2,147 forks for 72,953 stars (2.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.7,
+        "score": 91.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 20 stars (0 forks, 2.4x the daily average)."
+        "detail": "Largest 24h jump was 15 stars (0 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,21 +74,21 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 47.1,
+        "score": 47.0,
         "weight": 0.12,
-        "detail": "176 open issues for 72,956 stars (0.2%)."
+        "detail": "175 open issues for 72,953 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 91.5,
+        "score": 91.1,
         "weight": 0.1,
-        "detail": "Last push 15 days ago."
+        "detail": "Last push 16 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 20 stars (0 forks, 2.4x the daily average).",
-      "Maintenance cadence: Last push 15 days ago."
+      "Burst pattern: Largest 24h jump was 15 stars (0 forks, 1.9x the daily average).",
+      "Maintenance cadence: Last push 16 days ago."
     ],
     "red_flags": []
   }

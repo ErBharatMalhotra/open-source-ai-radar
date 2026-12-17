@@ -4,8 +4,29 @@
   "description": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 21324,
+  "topics": [
+    "pytorch",
+    "speech-recognition",
+    "paraformer",
+    "punctuation",
+    "speaker-diarization",
+    "voice-activity-detection",
+    "asr",
+    "multilingual-asr",
+    "speech-to-text",
+    "transcription",
+    "whisper-alternative",
+    "audio",
+    "chinese",
+    "emotion-recognition",
+    "mcp-server",
+    "openai-compatible-api",
+    "streaming-asr",
+    "vllm",
+    "funasr",
+    "real-time-asr"
+  ],
+  "stars": 21327,
   "forks": 2172,
   "open_issues": 52,
   "watchers": 112,
@@ -13,28 +34,28 @@
   "pushed_at": "2026-12-16T13:50:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/modelscope.png",
-  "radar_score": 75.01,
+  "radar_score": 75.02,
   "impact": 94.79,
-  "velocity": 60.46,
+  "velocity": 60.47,
   "health": 63.75,
   "global_percentile": 46.71,
   "category": "MCP",
   "sub_category": "tool",
   "summary": "Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.",
   "maturity": "Unknown",
-  "stars_7d": 72,
-  "stars_30d": 283,
-  "stars_90d": 371,
-  "star_growth_rate_7d": 10.285714285714286,
-  "star_growth_rate_30d": 9.433333333333334,
-  "star_growth_acceleration": 1.0903584048460373,
-  "forks_7d": 13,
+  "stars_7d": 60,
+  "stars_30d": 284,
+  "stars_90d": 372,
+  "star_growth_rate_7d": 8.571428571428571,
+  "star_growth_rate_30d": 9.466666666666667,
+  "star_growth_acceleration": 0.9054325955734406,
+  "forks_7d": 10,
   "forks_30d": 43,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 324,
+  "snapshot_count": 325,
   "authenticity": {
-    "organic_confidence": 87.7,
+    "organic_confidence": 87.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "2,172 forks for 21,326 stars (10.2%)."
+        "detail": "2,172 forks for 21,327 stars (10.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.6,
+        "score": 91.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 17 stars (3 forks, 1.8x the daily average)."
+        "detail": "Largest 24h jump was 17 stars (3 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 47.0,
+        "score": 47.2,
         "weight": 0.12,
-        "detail": "51 open issues for 21,326 stars (0.2%)."
+        "detail": "52 open issues for 21,327 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 17 stars (3 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 2,172 forks for 21,326 stars (10.2%).",
+      "Burst pattern: Largest 24h jump was 17 stars (3 forks, 1.9x the daily average).",
+      "Fork-to-star ratio: 2,172 forks for 21,327 stars (10.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

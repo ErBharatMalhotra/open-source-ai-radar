@@ -4,37 +4,56 @@
   "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "cli",
+    "rust",
+    "tui",
+    "ai-agent",
+    "coding-agent",
+    "agent-orchestration",
+    "mcp",
+    "multi-agent",
+    "open-source",
+    "developer-tools",
+    "terminal",
+    "agent-client-protocol",
+    "ai-coding",
+    "deepseek",
+    "llm",
+    "local-llm",
+    "ollama",
+    "openai-compatible"
+  ],
   "stars": 41272,
   "forks": 3592,
-  "open_issues": 70,
+  "open_issues": 54,
   "watchers": 157,
   "created_at": "2026-01-19T18:21:01Z",
-  "pushed_at": "2026-12-17T01:01:05Z",
+  "pushed_at": "2026-12-17T04:51:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/codewhale-hq.png",
-  "radar_score": 78.84,
+  "radar_score": 78.73,
   "impact": 97.12,
-  "velocity": 68.72,
+  "velocity": 68.41,
   "health": 63.75,
-  "global_percentile": 86.14,
+  "global_percentile": 84.71,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
   "maturity": "Unknown",
-  "stars_7d": 42,
-  "stars_30d": 91,
-  "stars_90d": 97,
-  "star_growth_rate_7d": 6.0,
-  "star_growth_rate_30d": 3.033333333333333,
-  "star_growth_acceleration": 1.978021978021978,
+  "stars_7d": 38,
+  "stars_30d": 90,
+  "stars_90d": 94,
+  "star_growth_rate_7d": 5.428571428571429,
+  "star_growth_rate_30d": 3.0,
+  "star_growth_acceleration": 1.8095238095238095,
   "forks_7d": 6,
-  "forks_30d": 20,
+  "forks_30d": 19,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 233,
+  "snapshot_count": 234,
   "authenticity": {
-    "organic_confidence": 77.8,
+    "organic_confidence": 77.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +67,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 70.4,
+        "score": 71.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 10 stars (1 forks, 3.4x the daily average)."
+        "detail": "Largest 24h jump was 10 stars (1 forks, 3.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +88,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 42.0,
+        "score": 38.1,
         "weight": 0.12,
-        "detail": "70 open issues for 41,272 stars (0.2%)."
+        "detail": "54 open issues for 41,272 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -85,6 +104,8 @@
       "Fork-to-star ratio: 3,592 forks for 41,272 stars (8.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 54 open issues for 41,272 stars (0.1%)."
+    ]
   }
 }

@@ -4,37 +4,43 @@
   "description": "the LLM vulnerability scanner",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 10482,
+  "topics": [
+    "ai",
+    "llm-evaluation",
+    "llm-security",
+    "security-scanners",
+    "vulnerability-assessment"
+  ],
+  "stars": 10484,
   "forks": 1631,
-  "open_issues": 361,
+  "open_issues": 363,
   "watchers": 68,
   "created_at": "2023-05-10T18:52:16Z",
-  "pushed_at": "2026-12-17T18:08:51Z",
+  "pushed_at": "2026-12-17T23:44:45Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 73.34,
-  "impact": 91.8,
-  "velocity": 59.11,
+  "radar_score": 73.39,
+  "impact": 91.87,
+  "velocity": 59.16,
   "health": 63.75,
-  "global_percentile": 36.86,
+  "global_percentile": 34.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "the LLM vulnerability scanner",
   "maturity": "Unknown",
-  "stars_7d": 85,
-  "stars_30d": 419,
-  "stars_90d": 805,
-  "star_growth_rate_7d": 14.166666666666666,
-  "star_growth_rate_30d": 13.966666666666667,
-  "star_growth_acceleration": 1.0143198090692123,
-  "forks_7d": 30,
+  "stars_7d": 101,
+  "stars_30d": 429,
+  "stars_90d": 834,
+  "star_growth_rate_7d": 14.428571428571429,
+  "star_growth_rate_30d": 14.3,
+  "star_growth_acceleration": 1.008991008991009,
+  "forks_7d": 38,
   "forks_30d": 145,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 267,
+  "snapshot_count": 268,
   "authenticity": {
-    "organic_confidence": 96.1,
+    "organic_confidence": 98.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +49,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "1,631 forks for 10,480 stars (15.6%)."
+        "detail": "1,631 forks for 10,484 stars (15.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.5,
+        "score": 98.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 24 stars (0 forks, 1.8x the daily average)."
+        "detail": "Largest 24h jump was 15 stars (3 forks, 1.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +75,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 94.7,
+        "score": 94.9,
         "weight": 0.12,
-        "detail": "357 open issues for 10,480 stars (3.4%)."
+        "detail": "363 open issues for 10,484 stars (3.5%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +88,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 24 stars (0 forks, 1.8x the daily average).",
-      "Issue engagement: 357 open issues for 10,480 stars (3.4%).",
-      "Fork-to-star ratio: 1,631 forks for 10,480 stars (15.6%)."
+      "Issue engagement: 363 open issues for 10,484 stars (3.5%).",
+      "Fork-to-star ratio: 1,631 forks for 10,484 stars (15.6%).",
+      "Burst pattern: Largest 24h jump was 15 stars (3 forks, 1.1x the daily average)."
     ],
     "red_flags": []
   }

@@ -11,7 +11,7 @@ Unlike traditional star-count leaderboards, Radar uses **three-axis scoring** (I
 **[Live Radar](https://radar.bharatdn.com/)** | **[API Docs](https://radar.bharatdn.com/api-docs/)** | **[RSS](https://radar.bharatdn.com/api/feed.xml)**
 
 <!-- LIVE-STATS:START -->
-**Tracking 11,444 repos · 100% auto-classified into 11 AI categories · 48.3M stars tracked · Updated 2026-12-18 14:57 UTC**
+**Tracking 11,444 repos · 100% auto-classified into 11 AI categories · 48.3M stars tracked · Updated 2026-12-18 18:52 UTC**
 <!-- LIVE-STATS:END -->
 
 ---

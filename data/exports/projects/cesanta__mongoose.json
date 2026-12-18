@@ -4,7 +4,19 @@
   "description": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
   "language": "C",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "websocket",
+    "mqtt",
+    "embedded",
+    "webserver",
+    "web-server",
+    "iot",
+    "http",
+    "tcp",
+    "udp",
+    "tcpip",
+    "tls13"
+  ],
   "stars": 13188,
   "forks": 2958,
   "open_issues": 0,
@@ -13,11 +25,11 @@
   "pushed_at": "2026-12-18T13:17:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cesanta.png",
-  "radar_score": 67.97,
-  "impact": 95.03,
-  "velocity": 46.07,
+  "radar_score": 65.66,
+  "impact": 95.04,
+  "velocity": 39.45,
   "health": 55.35,
-  "global_percentile": 12.43,
+  "global_percentile": 5.86,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
@@ -32,9 +44,9 @@
   "forks_30d": -1,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 230,
+  "snapshot_count": 231,
   "authenticity": {
-    "organic_confidence": 82.9,
+    "organic_confidence": 82.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +60,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.5,
+        "score": 90.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 3 stars (0 forks, 2.0x the daily average)."
+        "detail": "Largest 24h jump was 3 stars (0 forks, 1.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +81,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 26.5,
+        "score": 25,
         "weight": 0.12,
-        "detail": "2 open issues for 13,188 stars (0.0%)."
+        "detail": "0 open issues for 13,188 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +94,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 3 stars (0 forks, 2.0x the daily average).",
+      "Burst pattern: Largest 24h jump was 3 stars (0 forks, 1.9x the daily average).",
       "Fork-to-star ratio: 2,958 forks for 13,188 stars (22.4%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 2 open issues for 13,188 stars (0.0%)."
+      "Issue engagement: 0 open issues for 13,188 stars (0.0%)."
     ]
   }
 }

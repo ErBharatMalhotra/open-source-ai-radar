@@ -4,7 +4,18 @@
   "description": "\ud83e\udd17 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "adapter",
+    "diffusion",
+    "llm",
+    "parameter-efficient-learning",
+    "python",
+    "pytorch",
+    "transformers",
+    "lora",
+    "fine-tuning",
+    "peft"
+  ],
   "stars": 22033,
   "forks": 2746,
   "open_issues": 97,
@@ -13,28 +24,28 @@
   "pushed_at": "2026-12-18T13:22:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
-  "radar_score": 75.01,
+  "radar_score": 75.72,
   "impact": 95.13,
-  "velocity": 60.59,
-  "health": 63.01,
-  "global_percentile": 46.86,
+  "velocity": 62.09,
+  "health": 63.75,
+  "global_percentile": 52.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\ud83e\udd17 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
   "maturity": "Unknown",
   "stars_7d": 51,
-  "stars_30d": 134,
-  "stars_90d": 158,
+  "stars_30d": 132,
+  "stars_90d": 156,
   "star_growth_rate_7d": 7.285714285714286,
-  "star_growth_rate_30d": 4.466666666666667,
-  "star_growth_acceleration": 1.6311300639658848,
+  "star_growth_rate_30d": 4.4,
+  "star_growth_acceleration": 1.6558441558441557,
   "forks_7d": 21,
   "forks_30d": 74,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 320,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 321,
   "authenticity": {
-    "organic_confidence": 85.2,
+    "organic_confidence": 85.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,7 +59,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 80.7,
+        "score": 80.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 11 stars (3 forks, 2.6x the daily average)."
       },
@@ -76,15 +87,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 11 stars (3 forks, 2.6x the daily average).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,746 forks for 22,033 stars (12.5%)."
+      "Fork-to-star ratio: 2,746 forks for 22,033 stars (12.5%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

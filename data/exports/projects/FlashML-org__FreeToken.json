@@ -4,38 +4,47 @@
   "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 18032,
-  "forks": 1788,
-  "open_issues": 298,
+  "topics": [
+    "deepseek-v4",
+    "edge",
+    "glm",
+    "inference",
+    "minimax",
+    "moe",
+    "qwen",
+    "transformer"
+  ],
+  "stars": 18047,
+  "forks": 1789,
+  "open_issues": 299,
   "watchers": 106,
   "created_at": "2026-07-20T20:44:11Z",
   "pushed_at": "2026-12-18T11:17:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FlashML-org.png",
   "radar_score": 78.15,
-  "impact": 94.11,
+  "impact": 94.13,
   "velocity": 70.18,
   "health": 63.75,
-  "global_percentile": 80.29,
+  "global_percentile": 80.0,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
   "maturity": "Unknown",
-  "stars_7d": 51,
-  "stars_30d": 750,
-  "stars_90d": 938,
-  "star_growth_rate_7d": 7.285714285714286,
-  "star_growth_rate_30d": 25.0,
-  "star_growth_acceleration": 0.2914285714285714,
-  "forks_7d": 7,
+  "stars_7d": 84,
+  "stars_30d": 779,
+  "stars_90d": 964,
+  "star_growth_rate_7d": 12.0,
+  "star_growth_rate_30d": 25.966666666666665,
+  "star_growth_acceleration": 0.46213093709884473,
+  "forks_7d": 8,
   "forks_30d": 73,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 380,
+  "snapshot_count": 381,
   "why_trending": "Strong momentum with 234 new stars this week. Above-average growth velocity. High developer adoption with 38 new forks this week. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 74.8,
+    "organic_confidence": 75.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -44,14 +53,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "1,788 forks for 18,014 stars (9.9%)."
+        "detail": "1,789 forks for 18,047 stars (9.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 36.4,
+        "score": 38.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 178 stars (15 forks, 7.3x the daily average)."
+        "detail": "Largest 24h jump was 178 stars (15 forks, 7.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 84.7,
+        "score": 84.9,
         "weight": 0.12,
-        "detail": "297 open issues for 18,014 stars (1.6%)."
+        "detail": "299 open issues for 18,047 stars (1.7%)."
       },
       {
         "key": "maintenance",
@@ -83,12 +92,12 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 297 open issues for 18,014 stars (1.6%).",
-      "Fork-to-star ratio: 1,788 forks for 18,014 stars (9.9%).",
+      "Issue engagement: 299 open issues for 18,047 stars (1.7%).",
+      "Fork-to-star ratio: 1,789 forks for 18,047 stars (9.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 178 stars (15 forks, 7.3x the daily average)."
+      "Burst pattern: Largest 24h jump was 178 stars (15 forks, 7.0x the daily average)."
     ]
   }
 }

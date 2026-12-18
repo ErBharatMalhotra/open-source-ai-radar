@@ -4,53 +4,74 @@
   "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 14884,
-  "forks": 3140,
+  "topics": [
+    "0x4m4",
+    "ai",
+    "ai-agents",
+    "ai-cybersecurity",
+    "ai-hacking",
+    "ai-penetration-testing",
+    "ai-security-tool",
+    "artificial-intelligence",
+    "ctf-tools",
+    "generative-ai",
+    "kali-linux",
+    "kali-tools",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "pentesting",
+    "pentesting-tools",
+    "hexstrike"
+  ],
+  "stars": 15103,
+  "forks": 3172,
   "open_issues": 69,
-  "watchers": 212,
+  "watchers": 213,
   "created_at": "2025-07-10T17:53:18Z",
   "pushed_at": "2026-08-03T14:33:09Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/0x4m4.png",
-  "radar_score": 68.02,
-  "impact": 94.91,
-  "velocity": 55.87,
+  "radar_score": 68.05,
+  "impact": 95.02,
+  "velocity": 55.85,
   "health": 42.0,
-  "global_percentile": 11.57,
+  "global_percentile": 12.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capa",
   "maturity": "Unknown",
-  "stars_7d": 390,
-  "stars_30d": 1057,
-  "stars_90d": 1186,
-  "star_growth_rate_7d": 55.714285714285715,
-  "star_growth_rate_30d": 35.233333333333334,
-  "star_growth_acceleration": 1.5812947695634545,
-  "forks_7d": 94,
-  "forks_30d": 325,
+  "stars_7d": 753,
+  "stars_30d": 1422,
+  "stars_90d": 1558,
+  "star_growth_rate_7d": 107.57142857142857,
+  "star_growth_rate_30d": 47.4,
+  "star_growth_acceleration": 2.2694394213381557,
+  "forks_7d": 157,
+  "forks_30d": 387,
   "days_since_last_push": 136,
   "freshness_score": 0.2566607769535559,
-  "snapshot_count": 389,
+  "snapshot_count": 390,
   "authenticity": {
-    "organic_confidence": 66.9,
-    "verdict": "likely_organic",
-    "label": "Moderate Confidence",
+    "organic_confidence": 57.6,
+    "verdict": "mixed",
+    "label": "Mixed Signals",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 97.8,
         "weight": 0.22,
-        "detail": "3,103 forks for 14,726 stars (21.1%)."
+        "detail": "3,172 forks for 15,103 stars (21.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 46.9,
+        "score": 20.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 197 stars (36 forks, 5.8x the daily average)."
+        "detail": "Largest 24h jump was 555 stars (103 forks, 12.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 58.4,
+        "score": 57.8,
         "weight": 0.12,
-        "detail": "69 open issues for 14,726 stars (0.5%)."
+        "detail": "69 open issues for 15,103 stars (0.5%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,10 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 3,103 forks for 14,726 stars (21.1%)."
+      "Fork-to-star ratio: 3,172 forks for 15,103 stars (21.0%)."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Burst pattern: Largest 24h jump was 555 stars (103 forks, 12.0x the daily average)."
+    ]
   }
 }

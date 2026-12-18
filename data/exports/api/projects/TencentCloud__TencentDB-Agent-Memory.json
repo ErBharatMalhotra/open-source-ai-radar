@@ -4,37 +4,47 @@
   "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "agent",
+    "llm",
+    "memory",
+    "openclaw-plugin",
+    "ai-agent",
+    "embedding",
+    "local-first",
+    "long-term-memory",
+    "vector-search"
+  ],
   "stars": 31544,
-  "forks": 3107,
+  "forks": 3108,
   "open_issues": 183,
   "watchers": 92,
   "created_at": "2026-04-07T06:34:26Z",
   "pushed_at": "2026-12-18T02:09:46Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/TencentCloud.png",
-  "radar_score": 78.04,
-  "impact": 95.76,
-  "velocity": 70.16,
+  "radar_score": 77.95,
+  "impact": 95.75,
+  "velocity": 69.9,
   "health": 60.75,
-  "global_percentile": 78.71,
+  "global_percentile": 77.57,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "TencentDB Agent Memory is a team-level memory hub for AI Agents \u2014 turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
   "maturity": "Unknown",
-  "stars_7d": 101,
-  "stars_30d": 594,
-  "stars_90d": 783,
-  "star_growth_rate_7d": 14.428571428571429,
-  "star_growth_rate_30d": 19.8,
-  "star_growth_acceleration": 0.7287157287157287,
+  "stars_7d": 99,
+  "stars_30d": 582,
+  "stars_90d": 788,
+  "star_growth_rate_7d": 14.142857142857142,
+  "star_growth_rate_30d": 19.4,
+  "star_growth_acceleration": 0.7290132547864507,
   "forks_7d": 18,
-  "forks_30d": 77,
+  "forks_30d": 78,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 389,
+  "snapshot_count": 390,
   "authenticity": {
-    "organic_confidence": 91.8,
+    "organic_confidence": 89.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +53,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "3,107 forks for 31,535 stars (9.9%)."
+        "detail": "3,108 forks for 31,544 stars (9.9%)."
       },
       {
         "key": "burst",
@@ -69,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 73.1,
+        "score": 62.4,
         "weight": 0.12,
-        "detail": "295 open issues for 31,535 stars (0.9%)."
+        "detail": "183 open issues for 31,544 stars (0.6%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +93,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 35 stars (4 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 3,107 forks for 31,535 stars (9.9%).",
+      "Fork-to-star ratio: 3,108 forks for 31,544 stars (9.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

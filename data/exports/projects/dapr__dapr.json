@@ -4,7 +4,28 @@
   "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "microservices",
+    "kubernetes",
+    "sidecar",
+    "state-management",
+    "pubsub",
+    "ai-agents",
+    "distributed-systems",
+    "durable-execution",
+    "workflow-engine",
+    "actor-model",
+    "agentic-ai",
+    "cloud-native",
+    "cncf",
+    "dapr",
+    "dapr-workflow",
+    "event-driven-architecture",
+    "microservices-architecture",
+    "pub-sub",
+    "resiliency",
+    "workflow-orchestration"
+  ],
   "stars": 26253,
   "forks": 2200,
   "open_issues": 357,
@@ -17,7 +38,7 @@
   "impact": 96.23,
   "velocity": 58.36,
   "health": 63.75,
-  "global_percentile": 46.57,
+  "global_percentile": 46.14,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
@@ -32,9 +53,9 @@
   "forks_30d": 2,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 10,
+  "snapshot_count": 11,
   "authenticity": {
-    "organic_confidence": 91.4,
+    "organic_confidence": 90.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +69,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.8,
+        "score": 88.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 3 stars (1 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 3 stars (1 forks, 2.1x the daily average)."
       },
       {
         "key": "alignment",
@@ -83,7 +104,7 @@
     ],
     "reasons": [
       "Issue engagement: 357 open issues for 26,253 stars (1.4%).",
-      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 1.9x the daily average).",
+      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 2.1x the daily average).",
       "Fork-to-star ratio: 2,200 forks for 26,253 stars (8.4%)."
     ],
     "red_flags": []

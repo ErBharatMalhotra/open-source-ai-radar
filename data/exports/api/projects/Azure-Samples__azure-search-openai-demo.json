@@ -35,7 +35,7 @@
   "snapshot_count": 109,
   "why_trending": "Above-average growth velocity. Active in the RAG category.",
   "authenticity": {
-    "organic_confidence": 97.1,
+    "organic_confidence": 93.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -49,9 +49,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1 stars (-1 forks, 1.0x the daily average)."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -83,9 +83,9 @@
       }
     ],
     "reasons": [
+      "Burst pattern: No single-day star surge in the last 30 days.",
       "Maintenance cadence: Last push 15 days ago.",
-      "Fork-to-star ratio: 5,473 forks for 7,820 stars (70.0%).",
-      "Burst pattern: Largest 24h jump was 1 stars (-1 forks, 1.0x the daily average)."
+      "Fork-to-star ratio: 5,473 forks for 7,820 stars (70.0%)."
     ],
     "red_flags": []
   }

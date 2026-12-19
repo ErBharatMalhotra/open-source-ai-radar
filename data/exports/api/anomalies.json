@@ -1,31 +1,15 @@
 {
-  "detected_at": "2026-12-18T23:45:54.622781+00:00",
-  "total_anomalies": 1,
+  "detected_at": "2026-12-19T04:21:17.200097+00:00",
+  "total_anomalies": 0,
   "by_type": {
     "star_spikes": 0,
-    "fork_spikes": 1,
+    "fork_spikes": 0,
     "score_jumps": 0,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
   "star_spikes": [],
-  "fork_spikes": [
-    {
-      "repo_full_name": "gary23w/f-ck_data_brokers",
-      "stars": 10676,
-      "forks": 782,
-      "language": "Python",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "radar_score": 77.7,
-      "metric": "forks",
-      "current_rate": 2.4,
-      "normal_rate": 0.6,
-      "deviation": 4.3,
-      "forks_7d": 17,
-      "forks_30d": 17,
-      "anomaly_type": "fork_spikes"
-    }
-  ],
+  "fork_spikes": [],
   "score_jumps": [],
   "velocity_anomalies": [],
   "health_drops": []

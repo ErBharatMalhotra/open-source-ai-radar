@@ -4,8 +4,20 @@
   "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "language": "Go",
   "license": "AGPL-3.0",
-  "topics": [],
-  "stars": 53740,
+  "topics": [
+    "claude",
+    "gemini",
+    "openai",
+    "rerank",
+    "ai-gateway",
+    "deepseek",
+    "newapi",
+    "api-management",
+    "llm-gateway",
+    "model-routing",
+    "self-hosted"
+  ],
+  "stars": 53745,
   "forks": 13191,
   "open_issues": 671,
   "watchers": 171,
@@ -22,20 +34,20 @@
   "sub_category": "local runner",
   "summary": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
   "maturity": "Unknown",
-  "stars_7d": 429,
-  "stars_30d": 1643,
-  "stars_90d": 1977,
-  "star_growth_rate_7d": 61.285714285714285,
-  "star_growth_rate_30d": 54.766666666666666,
-  "star_growth_acceleration": 1.1190331275541257,
-  "forks_7d": 96,
-  "forks_30d": 469,
+  "stars_7d": 383,
+  "stars_30d": 1595,
+  "stars_90d": 1927,
+  "star_growth_rate_7d": 54.714285714285715,
+  "star_growth_rate_30d": 53.166666666666664,
+  "star_growth_acceleration": 1.0291088222122706,
+  "forks_7d": 80,
+  "forks_30d": 459,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 398,
+  "snapshot_count": 399,
   "why_trending": "Strong momentum with 429 new stars this week. Above-average growth velocity. High developer adoption with 96 new forks this week. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 93.5,
+    "organic_confidence": 93.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +56,12 @@
         "label": "Fork-to-star ratio",
         "score": 97.1,
         "weight": 0.22,
-        "detail": "13,191 forks for 53,740 stars (24.5%)."
+        "detail": "13,191 forks for 53,745 stars (24.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.2,
+        "score": 95.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 77 stars (23 forks, 1.5x the daily average)."
       },
@@ -72,7 +84,7 @@
         "label": "Issue engagement",
         "score": 78.7,
         "weight": 0.12,
-        "detail": "671 open issues for 53,740 stars (1.2%)."
+        "detail": "671 open issues for 53,745 stars (1.2%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +95,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 671 open issues for 53,740 stars (1.2%).",
+      "Issue engagement: 671 open issues for 53,745 stars (1.2%).",
       "Burst pattern: Largest 24h jump was 77 stars (23 forks, 1.5x the daily average).",
-      "Fork-to-star ratio: 13,191 forks for 53,740 stars (24.5%)."
+      "Fork-to-star ratio: 13,191 forks for 53,745 stars (24.5%)."
     ],
     "red_flags": []
   }

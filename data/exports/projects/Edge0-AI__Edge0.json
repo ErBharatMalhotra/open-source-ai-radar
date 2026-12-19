@@ -4,47 +4,51 @@
   "description": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
   "language": "C++",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 11187,
-  "forks": 1575,
+  "topics": [
+    "edge-ai",
+    "foundation-model",
+    "on-device-ai"
+  ],
+  "stars": 10875,
+  "forks": 1495,
   "open_issues": 14,
-  "watchers": 703,
+  "watchers": 661,
   "created_at": "2026-09-08T13:41:47Z",
   "pushed_at": "2026-12-01T06:42:40Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Edge0-AI.png",
-  "radar_score": 72.97,
-  "impact": 93.92,
-  "velocity": 59.62,
+  "radar_score": 72.86,
+  "impact": 93.73,
+  "velocity": 59.52,
   "health": 58.12,
-  "global_percentile": 30.0,
+  "global_percentile": 30.71,
   "category": "Local AI",
   "sub_category": "",
   "summary": "Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
   "maturity": "Unknown",
-  "stars_7d": -713,
-  "stars_30d": -804,
-  "stars_90d": 838,
-  "star_growth_rate_7d": -142.6,
-  "star_growth_rate_30d": -26.8,
+  "stars_7d": -1025,
+  "stars_30d": -1136,
+  "stars_90d": 526,
+  "star_growth_rate_7d": -205.0,
+  "star_growth_rate_30d": -37.86666666666667,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -286,
-  "forks_30d": -295,
+  "forks_7d": -366,
+  "forks_30d": -375,
   "days_since_last_push": 17,
   "freshness_score": 0.8436648165963837,
-  "snapshot_count": 64,
+  "snapshot_count": 65,
   "why_trending": "Above-average growth velocity. High developer adoption with 47 new forks this week. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 56.3,
+    "organic_confidence": 56.4,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 99.2,
+        "score": 99.3,
         "weight": 0.22,
-        "detail": "1,575 forks for 11,187 stars (14.1%)."
+        "detail": "1,495 forks for 10,875 stars (13.7%)."
       },
       {
         "key": "burst",
@@ -70,9 +74,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 37.5,
+        "score": 37.9,
         "weight": 0.12,
-        "detail": "14 open issues for 11,187 stars (0.1%)."
+        "detail": "14 open issues for 10,875 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -84,11 +88,11 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 17 days ago.",
-      "Fork-to-star ratio: 1,575 forks for 11,187 stars (14.1%)."
+      "Fork-to-star ratio: 1,495 forks for 10,875 stars (13.7%)."
     ],
     "red_flags": [
       "Burst pattern: Largest 24h jump was 313 stars (67 forks, 313.0x the daily average).",
-      "Issue engagement: 14 open issues for 11,187 stars (0.1%)."
+      "Issue engagement: 14 open issues for 10,875 stars (0.1%)."
     ]
   }
 }

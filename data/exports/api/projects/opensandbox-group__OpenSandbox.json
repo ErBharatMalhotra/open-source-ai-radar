@@ -4,7 +4,14 @@
   "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ai",
+    "ai-infra",
+    "kubernetes",
+    "sandbox",
+    "ai-agent",
+    "aaif"
+  ],
   "stars": 18526,
   "forks": 1859,
   "open_issues": 147,
@@ -13,28 +20,28 @@
   "pushed_at": "2026-12-19T02:48:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/opensandbox-group.png",
-  "radar_score": 76.58,
-  "impact": 93.59,
+  "radar_score": 76.59,
+  "impact": 93.6,
   "velocity": 66.31,
   "health": 63.75,
-  "global_percentile": 61.57,
+  "global_percentile": 62.43,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
   "maturity": "Unknown",
-  "stars_7d": 189,
-  "stars_30d": 1052,
-  "stars_90d": 1248,
-  "star_growth_rate_7d": 27.0,
-  "star_growth_rate_30d": 35.06666666666667,
-  "star_growth_acceleration": 0.7699619771863118,
-  "forks_7d": 48,
-  "forks_30d": 171,
+  "stars_7d": 147,
+  "stars_30d": 989,
+  "stars_90d": 1234,
+  "star_growth_rate_7d": 21.0,
+  "star_growth_rate_30d": 32.96666666666667,
+  "star_growth_acceleration": 0.6370070778564206,
+  "forks_7d": 45,
+  "forks_30d": 169,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 400,
+  "snapshot_count": 401,
   "authenticity": {
-    "organic_confidence": 89.6,
+    "organic_confidence": 89.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "1,856 forks for 18,525 stars (10.0%)."
+        "detail": "1,859 forks for 18,526 stars (10.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 86.0,
+        "score": 85.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 68 stars (6 forks, 2.3x the daily average)."
       },
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 69.0,
+        "score": 68.8,
         "weight": 0.12,
-        "detail": "148 open issues for 18,525 stars (0.8%)."
+        "detail": "147 open issues for 18,526 stars (0.8%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +90,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 68 stars (6 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 1,856 forks for 18,525 stars (10.0%).",
+      "Fork-to-star ratio: 1,859 forks for 18,526 stars (10.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

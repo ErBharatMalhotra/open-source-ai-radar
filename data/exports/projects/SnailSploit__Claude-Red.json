@@ -4,37 +4,44 @@
   "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 12654,
-  "forks": 1820,
+  "topics": [
+    "claude-ai",
+    "claude-skills",
+    "redteam",
+    "redteam-tools",
+    "skills",
+    "claude-pt"
+  ],
+  "stars": 12707,
+  "forks": 1828,
   "open_issues": 13,
-  "watchers": 91,
+  "watchers": 92,
   "created_at": "2026-03-04T05:52:35Z",
   "pushed_at": "2026-11-17T14:13:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/SnailSploit.png",
-  "radar_score": 70.56,
-  "impact": 93.01,
+  "radar_score": 70.59,
+  "impact": 93.08,
   "velocity": 56.58,
   "health": 54.22,
-  "global_percentile": 18.71,
+  "global_percentile": 18.14,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface \u2014 from SQLi to shellcode, EDR evasion to exploit development.",
   "maturity": "Unknown",
-  "stars_7d": 543,
-  "stars_30d": 1422,
-  "stars_90d": 1988,
-  "star_growth_rate_7d": 77.57142857142857,
-  "star_growth_rate_30d": 47.4,
-  "star_growth_acceleration": 1.6365280289330921,
-  "forks_7d": 100,
-  "forks_30d": 279,
+  "stars_7d": 622,
+  "stars_30d": 1492,
+  "stars_90d": 2058,
+  "star_growth_rate_7d": 88.85714285714286,
+  "star_growth_rate_30d": 49.733333333333334,
+  "star_growth_acceleration": 1.7866717732669475,
+  "forks_7d": 112,
+  "forks_30d": 289,
   "days_since_last_push": 32,
   "freshness_score": 0.7261490370736909,
-  "snapshot_count": 132,
+  "snapshot_count": 133,
   "authenticity": {
-    "organic_confidence": 61.4,
+    "organic_confidence": 61.1,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -43,14 +50,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.1,
         "weight": 0.22,
-        "detail": "1,816 forks for 12,628 stars (14.4%)."
+        "detail": "1,828 forks for 12,707 stars (14.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 30.3,
+        "score": 29.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 393 stars (74 forks, 8.6x the daily average)."
+        "detail": "Largest 24h jump was 429 stars (75 forks, 8.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 35.3,
+        "score": 35.2,
         "weight": 0.12,
-        "detail": "13 open issues for 12,628 stars (0.1%)."
+        "detail": "13 open issues for 12,707 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +90,11 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 32 days ago.",
-      "Fork-to-star ratio: 1,816 forks for 12,628 stars (14.4%)."
+      "Fork-to-star ratio: 1,828 forks for 12,707 stars (14.4%)."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 393 stars (74 forks, 8.6x the daily average).",
-      "Issue engagement: 13 open issues for 12,628 stars (0.1%)."
+      "Burst pattern: Largest 24h jump was 429 stars (75 forks, 8.9x the daily average).",
+      "Issue engagement: 13 open issues for 12,707 stars (0.1%)."
     ]
   }
 }

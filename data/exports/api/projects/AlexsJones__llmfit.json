@@ -4,37 +4,44 @@
   "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
-  "stars": 41643,
-  "forks": 2739,
-  "open_issues": 42,
+  "topics": [
+    "llm",
+    "skill",
+    "localai",
+    "gguf",
+    "mlx",
+    "unsloth"
+  ],
+  "stars": 41656,
+  "forks": 2740,
+  "open_issues": 43,
   "watchers": 115,
   "created_at": "2026-02-15T16:11:31Z",
   "pushed_at": "2026-12-19T08:45:37Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/AlexsJones.png",
-  "radar_score": 78.15,
-  "impact": 96.5,
-  "velocity": 67.45,
+  "radar_score": 78.16,
+  "impact": 96.51,
+  "velocity": 67.48,
   "health": 63.75,
-  "global_percentile": 80.29,
+  "global_percentile": 79.57,
   "category": "Local AI",
   "sub_category": "",
   "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
   "maturity": "Unknown",
-  "stars_7d": 1876,
-  "stars_30d": 2557,
-  "stars_90d": 2672,
-  "star_growth_rate_7d": 268.0,
-  "star_growth_rate_30d": 85.23333333333333,
-  "star_growth_acceleration": 3.1443097379741887,
-  "forks_7d": 142,
-  "forks_30d": 208,
+  "stars_7d": 1885,
+  "stars_30d": 2569,
+  "stars_90d": 2684,
+  "star_growth_rate_7d": 269.2857142857143,
+  "star_growth_rate_30d": 85.63333333333334,
+  "star_growth_acceleration": 3.144636601234499,
+  "forks_7d": 141,
+  "forks_30d": 209,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 415,
+  "snapshot_count": 416,
   "authenticity": {
-    "organic_confidence": 65.7,
+    "organic_confidence": 65.8,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 87.7,
         "weight": 0.22,
-        "detail": "2,738 forks for 41,636 stars (6.6%)."
+        "detail": "2,740 forks for 41,656 stars (6.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 46.7,
+        "score": 46.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 490 stars (143 forks, 5.8x the daily average)."
       },
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 35.1,
+        "score": 35.3,
         "weight": 0.12,
-        "detail": "42 open issues for 41,636 stars (0.1%)."
+        "detail": "43 open issues for 41,656 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,11 +89,11 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,738 forks for 41,636 stars (6.6%).",
+      "Fork-to-star ratio: 2,740 forks for 41,656 stars (6.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 42 open issues for 41,636 stars (0.1%)."
+      "Issue engagement: 43 open issues for 41,656 stars (0.1%)."
     ]
   }
 }

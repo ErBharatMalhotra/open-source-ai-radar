@@ -4,7 +4,14 @@
   "description": "structured outputs for llms ",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "openai",
+    "python",
+    "pydantic-v2",
+    "openai-functions",
+    "validation",
+    "openai-function-calli"
+  ],
   "stars": 14202,
   "forks": 1481,
   "open_issues": 19,
@@ -13,28 +20,28 @@
   "pushed_at": "2026-12-14T22:49:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/567-labs.png",
-  "radar_score": 71.12,
+  "radar_score": 71.03,
   "impact": 92.29,
   "velocity": 53.23,
-  "health": 62.29,
-  "global_percentile": 20.0,
+  "health": 61.94,
+  "global_percentile": 19.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "structured outputs for llms ",
   "maturity": "Unknown",
   "stars_7d": 16,
-  "stars_30d": 77,
-  "stars_90d": 100,
+  "stars_30d": 74,
+  "stars_90d": 101,
   "star_growth_rate_7d": 2.2857142857142856,
-  "star_growth_rate_30d": 2.566666666666667,
-  "star_growth_acceleration": 0.8905380333951761,
+  "star_growth_rate_30d": 2.466666666666667,
+  "star_growth_acceleration": 0.9266409266409266,
   "forks_7d": 23,
   "forks_30d": 90,
-  "days_since_last_push": 4,
-  "freshness_score": 0.9607894391523232,
-  "snapshot_count": 310,
+  "days_since_last_push": 5,
+  "freshness_score": 0.951229424500714,
+  "snapshot_count": 311,
   "authenticity": {
-    "organic_confidence": 83.1,
+    "organic_confidence": 83.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -76,14 +83,14 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 97.1,
+        "score": 96.4,
         "weight": 0.1,
-        "detail": "Last push 4 days ago."
+        "detail": "Last push 5 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 6 stars (3 forks, 2.4x the daily average).",
-      "Maintenance cadence: Last push 4 days ago.",
+      "Maintenance cadence: Last push 5 days ago.",
       "Fork-to-star ratio: 1,481 forks for 14,202 stars (10.4%)."
     ],
     "red_flags": [

@@ -22,5 +22,60 @@
   "sub_category": "",
   "summary": "\ud83d\ude31 Big MoE models on two old Tesla P100s, on engines we wrote. Qwen4-35B-A3B on q4e: 156 tok/s writing, 2,239 reading, 768k, 4 chats at once. Inkling 2 Mini (99 / 1,031) and Mistral 5 Nano on their own engines. Flash-Next 125B and Edge0-145B at 512k on a P100 port of Strata's split engine. Also M40, ",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 96.0,
+    "verdict": "organic",
+    "label": "High Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 95.9,
+        "weight": 0.22,
+        "detail": "43 forks for 142 stars (30.3%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 92.7,
+        "weight": 0.12,
+        "detail": "4 open issues for 142 stars (2.8%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 100,
+        "weight": 0.1,
+        "detail": "Last push 0 days ago."
+      }
+    ],
+    "reasons": [
+      "Issue engagement: 4 open issues for 142 stars (2.8%).",
+      "Fork-to-star ratio: 43 forks for 142 stars (30.3%).",
+      "Maintenance cadence: Last push 0 days ago."
+    ],
+    "red_flags": []
+  }
 }

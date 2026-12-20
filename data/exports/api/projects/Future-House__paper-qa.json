@@ -39,7 +39,7 @@
   "freshness_score": 0.951229424500714,
   "snapshot_count": 199,
   "authenticity": {
-    "organic_confidence": 95.4,
+    "organic_confidence": 95.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -67,9 +67,9 @@
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 96.1,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 0.78x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
@@ -88,8 +88,8 @@
     ],
     "reasons": [
       "Issue engagement: 135 open issues for 9,796 stars (1.4%).",
-      "Growth acceleration: Weekly growth is 0.78x the monthly baseline.",
-      "Maintenance cadence: Last push 5 days ago."
+      "Maintenance cadence: Last push 5 days ago.",
+      "Burst pattern: Largest 24h jump was 7 stars (0 forks, 1.2x the daily average)."
     ],
     "red_flags": []
   }

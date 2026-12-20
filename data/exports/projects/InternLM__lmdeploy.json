@@ -4,37 +4,49 @@
   "description": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "cuda-kernels",
+    "deepspeed",
+    "fastertransformer",
+    "llm-inference",
+    "turbomind",
+    "internlm",
+    "llama",
+    "llm",
+    "codellama",
+    "llama2",
+    "llama3"
+  ],
   "stars": 8179,
-  "forks": 826,
+  "forks": 828,
   "open_issues": 587,
   "watchers": 54,
   "created_at": "2023-06-15T12:38:06Z",
   "pushed_at": "2026-12-18T02:22:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/InternLM.png",
-  "radar_score": 70.4,
-  "impact": 89.33,
-  "velocity": 56.07,
-  "health": 60.15,
-  "global_percentile": 25.57,
+  "radar_score": 69.81,
+  "impact": 89.6,
+  "velocity": 54.61,
+  "health": 59.41,
+  "global_percentile": 20.57,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "LMDeploy is a toolkit for compressing, deploying, and serving LLMs.",
   "maturity": "Unknown",
-  "stars_7d": 5,
-  "stars_30d": 34,
-  "stars_90d": 88,
-  "star_growth_rate_7d": 1.25,
-  "star_growth_rate_30d": 1.1333333333333333,
-  "star_growth_acceleration": 1.1029411764705883,
-  "forks_7d": 8,
-  "forks_30d": 26,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 139,
+  "stars_7d": 0,
+  "stars_30d": 28,
+  "stars_90d": 91,
+  "star_growth_rate_7d": 0.0,
+  "star_growth_rate_30d": 0.9333333333333333,
+  "star_growth_acceleration": 0.0,
+  "forks_7d": 0,
+  "forks_30d": 43,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 140,
   "authenticity": {
-    "organic_confidence": 96.4,
+    "organic_confidence": 96.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +55,7 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "826 forks for 8,179 stars (10.1%)."
+        "detail": "828 forks for 8,179 stars (10.1%)."
       },
       {
         "key": "burst",
@@ -76,15 +88,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: No single-day star surge in the last 30 days.",
-      "Maintenance cadence: Last push 1 days ago.",
-      "Fork-to-star ratio: 826 forks for 8,179 stars (10.1%)."
+      "Maintenance cadence: Last push 2 days ago.",
+      "Fork-to-star ratio: 828 forks for 8,179 stars (10.1%)."
     ],
     "red_flags": []
   }

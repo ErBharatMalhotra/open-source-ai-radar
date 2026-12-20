@@ -4,10 +4,15 @@
   "description": "The official Python SDK for Model Context Protocol servers and clients",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "python",
+    "mcp",
+    "mcp-server",
+    "mcp-client"
+  ],
   "stars": 25204,
-  "forks": 4279,
-  "open_issues": 134,
+  "forks": 4281,
+  "open_issues": 135,
   "watchers": 186,
   "created_at": "2024-09-24T21:01:35Z",
   "pushed_at": "2026-12-20T07:56:45Z",
@@ -15,26 +20,26 @@
   "owner_avatar": "https://github.com/modelcontextprotocol.png",
   "radar_score": 78.4,
   "impact": 96.37,
-  "velocity": 68.32,
+  "velocity": 68.33,
   "health": 63.75,
-  "global_percentile": 83.14,
+  "global_percentile": 83.29,
   "category": "MCP",
   "sub_category": "server",
   "summary": "The official Python SDK for Model Context Protocol servers and clients",
   "maturity": "Unknown",
-  "stars_7d": 72,
-  "stars_30d": 302,
-  "stars_90d": 352,
-  "star_growth_rate_7d": 10.285714285714286,
-  "star_growth_rate_30d": 10.066666666666666,
-  "star_growth_acceleration": 1.021759697256386,
+  "stars_7d": 65,
+  "stars_30d": 298,
+  "stars_90d": 350,
+  "star_growth_rate_7d": 9.285714285714286,
+  "star_growth_rate_30d": 9.933333333333334,
+  "star_growth_acceleration": 0.9348034515819751,
   "forks_7d": 42,
   "forks_30d": 135,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 386,
+  "snapshot_count": 387,
   "authenticity": {
-    "organic_confidence": 90.1,
+    "organic_confidence": 90.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +48,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "4,279 forks for 25,204 stars (17.0%)."
+        "detail": "4,281 forks for 25,204 stars (17.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.7,
+        "score": 92.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 17 stars (3 forks, 1.7x the daily average)."
       },
@@ -69,9 +74,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 60.9,
+        "score": 61.1,
         "weight": 0.12,
-        "detail": "134 open issues for 25,204 stars (0.5%)."
+        "detail": "135 open issues for 25,204 stars (0.5%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +88,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 17 stars (3 forks, 1.7x the daily average).",
-      "Fork-to-star ratio: 4,279 forks for 25,204 stars (17.0%).",
+      "Fork-to-star ratio: 4,281 forks for 25,204 stars (17.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

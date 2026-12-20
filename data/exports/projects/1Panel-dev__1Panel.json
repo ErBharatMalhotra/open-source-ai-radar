@@ -4,10 +4,24 @@
   "description": "\ud83d\udd25 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel \u662f\u4e13\u95e8\u4e3a AI \u670d\u52a1\u5668\u6253\u9020\u7684\u7ba1\u7406\u9762\u677f\u3002",
   "language": "Go",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 37674,
+  "topics": [
+    "docker",
+    "lnmp",
+    "docker-ui",
+    "webmin",
+    "linux",
+    "ollama",
+    "agent",
+    "openclaw",
+    "openresty",
+    "hermes",
+    "qwenpaw",
+    "hermes-agent",
+    "deepseek-harness"
+  ],
+  "stars": 37675,
   "forks": 3444,
-  "open_issues": 245,
+  "open_issues": 249,
   "watchers": 197,
   "created_at": "2022-07-19T15:44:52Z",
   "pushed_at": "2026-12-18T16:11:02Z",
@@ -15,24 +29,24 @@
   "owner_avatar": "https://github.com/1Panel-dev.png",
   "radar_score": 77.58,
   "impact": 97.07,
-  "velocity": 65.45,
+  "velocity": 65.46,
   "health": 63.38,
-  "global_percentile": 73.43,
+  "global_percentile": 75.14,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "\ud83d\udd25 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel \u662f\u4e13\u95e8\u4e3a AI \u670d\u52a1\u5668\u6253\u9020\u7684\u7ba1\u7406\u9762\u677f\u3002",
   "maturity": "Unknown",
-  "stars_7d": 32,
-  "stars_30d": 202,
+  "stars_7d": 33,
+  "stars_30d": 201,
   "stars_90d": 242,
-  "star_growth_rate_7d": 4.571428571428571,
-  "star_growth_rate_30d": 6.733333333333333,
-  "star_growth_acceleration": 0.6789250353606788,
+  "star_growth_rate_7d": 4.714285714285714,
+  "star_growth_rate_30d": 6.7,
+  "star_growth_acceleration": 0.7036247334754797,
   "forks_7d": 7,
-  "forks_30d": 34,
+  "forks_30d": 33,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 358,
+  "snapshot_count": 359,
   "authenticity": {
     "organic_confidence": 89.3,
     "verdict": "organic",
@@ -43,12 +57,12 @@
         "label": "Fork-to-star ratio",
         "score": 96.9,
         "weight": 0.22,
-        "detail": "3,445 forks for 37,671 stars (9.1%)."
+        "detail": "3,444 forks for 37,675 stars (9.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.5,
+        "score": 90.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 13 stars (1 forks, 2.0x the daily average)."
       },
@@ -69,9 +83,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 64.4,
+        "score": 64.8,
         "weight": 0.12,
-        "detail": "244 open issues for 37,671 stars (0.6%)."
+        "detail": "249 open issues for 37,675 stars (0.7%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +97,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 13 stars (1 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 3,445 forks for 37,671 stars (9.1%).",
+      "Fork-to-star ratio: 3,444 forks for 37,675 stars (9.1%).",
       "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []

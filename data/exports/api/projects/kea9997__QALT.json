@@ -1,7 +1,7 @@
 {
   "full_name": "kea9997/QALT",
   "url": "https://github.com/kea9997/QALT",
-  "description": "Open-source CUDA inference for local AI. Mistral Nano 95B on two RTX 3090s with 128K context, streaming and tool calls. 144.68 tok/s decode on a 16K code prompt with MTP (median of 3 runs).",
+  "description": "Run Mistral Nano 95B locally on two RTX 3090s with up to 256K context. QALT is an open-source CUDA engine with MTP, streaming and tool calls. Decode averaged 195.4 tok/s across 12 requests. Prefill reached 4,159 tok/s on a 16K code prompt.",
   "language": "Cuda",
   "license": "MIT",
   "topics": [],

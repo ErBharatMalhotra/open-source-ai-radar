@@ -4,7 +4,22 @@
   "description": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "attention-mechanism",
+    "deep-learning",
+    "gpt",
+    "gpt-2",
+    "gpt-3",
+    "language-model",
+    "linear-attention",
+    "lstm",
+    "pytorch",
+    "rnn",
+    "transformer",
+    "transformers",
+    "rwkv",
+    "chatgpt"
+  ],
   "stars": 14816,
   "forks": 1026,
   "open_issues": 127,
@@ -13,11 +28,11 @@
   "pushed_at": "2026-11-04T10:19:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/BlinkDL.png",
-  "radar_score": 65.57,
+  "radar_score": 65.56,
   "impact": 93.18,
   "velocity": 44.33,
   "health": 51.1,
-  "global_percentile": 5.86,
+  "global_percentile": 6.0,
   "category": "LLM Frameworks",
   "sub_category": "fine-tuning",
   "summary": "RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 \"Goose\". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infini",
@@ -32,9 +47,9 @@
   "forks_30d": -1,
   "days_since_last_push": 47,
   "freshness_score": 0.6250022682827008,
-  "snapshot_count": 166,
+  "snapshot_count": 167,
   "authenticity": {
-    "organic_confidence": 76.2,
+    "organic_confidence": 76.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +63,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 65.4,
+        "score": 64.9,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 4 stars (0 forks, 3.8x the daily average)."
+        "detail": "Largest 24h jump was 4 stars (0 forks, 3.9x the daily average)."
       },
       {
         "key": "alignment",

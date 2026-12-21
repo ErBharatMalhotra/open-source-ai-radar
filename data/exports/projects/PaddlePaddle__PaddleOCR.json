@@ -4,7 +4,21 @@
   "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "ocr",
+    "chineseocr",
+    "pdf2markdown",
+    "pp-ocr",
+    "pp-structure",
+    "document-parsing",
+    "document-translation",
+    "kie",
+    "ai4science",
+    "pdf-extractor-rag",
+    "pdf-parser",
+    "rag",
+    "paddleocr-vl"
+  ],
   "stars": 94794,
   "forks": 11846,
   "open_issues": 199,
@@ -22,17 +36,17 @@
   "sub_category": "",
   "summary": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
   "maturity": "Unknown",
-  "stars_7d": 436,
-  "stars_30d": 1833,
-  "stars_90d": 1999,
-  "star_growth_rate_7d": 62.285714285714285,
-  "star_growth_rate_30d": 61.1,
-  "star_growth_acceleration": 1.0194061257891045,
-  "forks_7d": 30,
-  "forks_30d": 182,
+  "stars_7d": 407,
+  "stars_30d": 1838,
+  "stars_90d": 1994,
+  "star_growth_rate_7d": 58.142857142857146,
+  "star_growth_rate_30d": 61.266666666666666,
+  "star_growth_acceleration": 0.9490129022229131,
+  "forks_7d": 33,
+  "forks_30d": 192,
   "days_since_last_push": 18,
   "freshness_score": 0.835270211411272,
-  "snapshot_count": 429,
+  "snapshot_count": 430,
   "authenticity": {
     "organic_confidence": 87.8,
     "verdict": "organic",
@@ -43,7 +57,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "11,843 forks for 94,784 stars (12.5%)."
+        "detail": "11,846 forks for 94,794 stars (12.5%)."
       },
       {
         "key": "burst",
@@ -71,7 +85,7 @@
         "label": "Issue engagement",
         "score": 45.5,
         "weight": 0.12,
-        "detail": "199 open issues for 94,784 stars (0.2%)."
+        "detail": "199 open issues for 94,794 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -84,7 +98,7 @@
     "reasons": [
       "Maintenance cadence: Last push 18 days ago.",
       "Burst pattern: Largest 24h jump was 78 stars (17 forks, 1.3x the daily average).",
-      "Fork-to-star ratio: 11,843 forks for 94,784 stars (12.5%)."
+      "Fork-to-star ratio: 11,846 forks for 94,794 stars (12.5%)."
     ],
     "red_flags": []
   }

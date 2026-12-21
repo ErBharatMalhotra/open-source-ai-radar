@@ -4,7 +4,12 @@
   "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "n8n",
+    "workflows"
+  ],
   "stars": 23436,
   "forks": 3686,
   "open_issues": 21,
@@ -13,28 +18,28 @@
   "pushed_at": "2026-12-21T09:43:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/czlonkowski.png",
-  "radar_score": 75.95,
+  "radar_score": 75.96,
   "impact": 95.99,
-  "velocity": 65.62,
+  "velocity": 65.64,
   "health": 58.35,
-  "global_percentile": 55.71,
+  "global_percentile": 55.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
   "maturity": "Unknown",
-  "stars_7d": 60,
-  "stars_30d": 147,
-  "stars_90d": 209,
-  "star_growth_rate_7d": 8.571428571428571,
-  "star_growth_rate_30d": 4.9,
-  "star_growth_acceleration": 1.7492711370262388,
-  "forks_7d": 6,
-  "forks_30d": 15,
+  "stars_7d": 53,
+  "stars_30d": 144,
+  "stars_90d": 208,
+  "star_growth_rate_7d": 7.571428571428571,
+  "star_growth_rate_30d": 4.8,
+  "star_growth_acceleration": 1.5773809523809523,
+  "forks_7d": 4,
+  "forks_30d": 14,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 322,
+  "snapshot_count": 323,
   "authenticity": {
-    "organic_confidence": 83.6,
+    "organic_confidence": 83.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +48,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "3,687 forks for 23,438 stars (15.7%)."
+        "detail": "3,686 forks for 23,436 stars (15.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 87.5,
+        "score": 86.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 11 stars (1 forks, 2.2x the daily average)."
       },
@@ -71,7 +76,7 @@
         "label": "Issue engagement",
         "score": 34.0,
         "weight": 0.12,
-        "detail": "21 open issues for 23,438 stars (0.1%)."
+        "detail": "21 open issues for 23,436 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +88,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 11 stars (1 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 3,687 forks for 23,438 stars (15.7%).",
+      "Fork-to-star ratio: 3,686 forks for 23,436 stars (15.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 21 open issues for 23,438 stars (0.1%)."
+      "Issue engagement: 21 open issues for 23,436 stars (0.1%)."
     ]
   }
 }

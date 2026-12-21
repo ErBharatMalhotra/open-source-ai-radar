@@ -22,5 +22,60 @@
   "sub_category": "",
   "summary": "\u54c8\u57fa\u9ea6 HachiMic \u00b7 \u9762\u5411 AI Agent \u7684\u672c\u5730\u58f0\u97f3\u5de5\u4f5c\u5ba4\uff1a\u97f3\u8272\u590d\u523b\u3001\u9010\u53e5\u914d\u97f3\u4e0e\u5b9e\u65f6\u8bed\u97f3\u5bf9\u8bdd\uff08Mac MLX / Win CUDA\uff09| Give your AI a voice",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 62.6,
+    "verdict": "mixed",
+    "label": "Mixed Signals",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 66.1,
+        "weight": 0.22,
+        "detail": "4 forks for 153 stars (2.6%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 25,
+        "weight": 0.12,
+        "detail": "0 open issues for 153 stars (0.0%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 100,
+        "weight": 0.1,
+        "detail": "Last push 0 days ago."
+      }
+    ],
+    "reasons": [
+      "Maintenance cadence: Last push 0 days ago."
+    ],
+    "red_flags": [
+      "Issue engagement: 0 open issues for 153 stars (0.0%)."
+    ]
+  }
 }

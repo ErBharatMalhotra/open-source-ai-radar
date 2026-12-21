@@ -4,7 +4,15 @@
   "description": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "language": "Go",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "file-sharing",
+    "file",
+    "cloud",
+    "file-manager",
+    "cloud-storage",
+    "cloudreve",
+    "golang"
+  ],
   "stars": 29097,
   "forks": 3944,
   "open_issues": 126,
@@ -17,24 +25,24 @@
   "impact": 96.82,
   "velocity": 52.81,
   "health": 60.27,
-  "global_percentile": 27.43,
+  "global_percentile": 28.86,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "\ud83c\udf29 Self-hosted file management and sharing system, supports multiple storage providers",
   "maturity": "Unknown",
-  "stars_7d": 23,
-  "stars_30d": 100,
-  "stars_90d": 143,
-  "star_growth_rate_7d": 3.2857142857142856,
-  "star_growth_rate_30d": 3.3333333333333335,
-  "star_growth_acceleration": 0.9857142857142857,
-  "forks_7d": 5,
-  "forks_30d": 18,
+  "stars_7d": 18,
+  "stars_30d": 99,
+  "stars_90d": 141,
+  "star_growth_rate_7d": 2.5714285714285716,
+  "star_growth_rate_30d": 3.3,
+  "star_growth_acceleration": 0.7792207792207794,
+  "forks_7d": 0,
+  "forks_30d": 15,
   "days_since_last_push": 10,
   "freshness_score": 0.9048374180359595,
-  "snapshot_count": 314,
+  "snapshot_count": 315,
   "authenticity": {
-    "organic_confidence": 77.4,
+    "organic_confidence": 77.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.3,
         "weight": 0.22,
-        "detail": "3,947 forks for 29,098 stars (13.6%)."
+        "detail": "3,944 forks for 29,097 stars (13.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 61.1,
+        "score": 60.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (2 forks, 4.2x the daily average)."
+        "detail": "Largest 24h jump was 14 stars (2 forks, 4.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +77,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 56.5,
+        "score": 56.7,
         "weight": 0.12,
-        "detail": "125 open issues for 29,098 stars (0.4%)."
+        "detail": "126 open issues for 29,097 stars (0.4%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +91,7 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 10 days ago.",
-      "Fork-to-star ratio: 3,947 forks for 29,098 stars (13.6%)."
+      "Fork-to-star ratio: 3,944 forks for 29,097 stars (13.6%)."
     ],
     "red_flags": []
   }

@@ -4,9 +4,11 @@
   "description": "LLM inference in C/C++",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
-  "stars": 140116,
-  "forks": 27570,
+  "topics": [
+    "ggml"
+  ],
+  "stars": 140122,
+  "forks": 27572,
   "open_issues": 889,
   "watchers": 905,
   "created_at": "2023-03-10T18:58:00Z",
@@ -15,26 +17,26 @@
   "owner_avatar": "https://github.com/ggml-org.png",
   "radar_score": 80.3,
   "impact": 99.71,
-  "velocity": 69.93,
+  "velocity": 69.94,
   "health": 63.75,
-  "global_percentile": 97.0,
+  "global_percentile": 96.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "LLM inference in C/C++",
   "maturity": "Unknown",
-  "stars_7d": 971,
-  "stars_30d": 4216,
-  "stars_90d": 4610,
-  "star_growth_rate_7d": 138.71428571428572,
-  "star_growth_rate_30d": 140.53333333333333,
-  "star_growth_acceleration": 0.9870561127676878,
-  "forks_7d": 424,
-  "forks_30d": 1719,
+  "stars_7d": 948,
+  "stars_30d": 4246,
+  "stars_90d": 4446,
+  "star_growth_rate_7d": 135.42857142857142,
+  "star_growth_rate_30d": 141.53333333333333,
+  "star_growth_acceleration": 0.9568669672296615,
+  "forks_7d": 423,
+  "forks_30d": 1745,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 432,
+  "snapshot_count": 433,
   "authenticity": {
-    "organic_confidence": 84.1,
+    "organic_confidence": 84.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +45,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.1,
         "weight": 0.22,
-        "detail": "27,549 forks for 140,072 stars (19.7%)."
+        "detail": "27,572 forks for 140,122 stars (19.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 74.7,
+        "score": 75.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 418 stars (132 forks, 3.0x the daily average)."
       },
@@ -69,9 +71,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 63.8,
+        "score": 64.0,
         "weight": 0.12,
-        "detail": "880 open issues for 140,072 stars (0.6%)."
+        "detail": "889 open issues for 140,122 stars (0.6%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +84,8 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 27,549 forks for 140,072 stars (19.7%).",
+      "Burst pattern: Largest 24h jump was 418 stars (132 forks, 3.0x the daily average).",
+      "Fork-to-star ratio: 27,572 forks for 140,122 stars (19.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

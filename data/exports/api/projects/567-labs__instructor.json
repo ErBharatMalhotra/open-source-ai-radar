@@ -4,7 +4,14 @@
   "description": "structured outputs for llms ",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "openai",
+    "python",
+    "pydantic-v2",
+    "openai-functions",
+    "validation",
+    "openai-function-calli"
+  ],
   "stars": 14206,
   "forks": 1488,
   "open_issues": 19,
@@ -13,26 +20,26 @@
   "pushed_at": "2026-12-14T22:49:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/567-labs.png",
-  "radar_score": 70.95,
-  "impact": 92.3,
-  "velocity": 53.23,
-  "health": 61.6,
-  "global_percentile": 18.86,
+  "radar_score": 70.88,
+  "impact": 92.31,
+  "velocity": 53.25,
+  "health": 61.26,
+  "global_percentile": 20.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "structured outputs for llms ",
   "maturity": "Unknown",
-  "stars_7d": 17,
-  "stars_30d": 76,
+  "stars_7d": 18,
+  "stars_30d": 78,
   "stars_90d": 100,
-  "star_growth_rate_7d": 2.4285714285714284,
-  "star_growth_rate_30d": 2.533333333333333,
-  "star_growth_acceleration": 0.9586466165413533,
+  "star_growth_rate_7d": 2.5714285714285716,
+  "star_growth_rate_30d": 2.6,
+  "star_growth_acceleration": 0.989010989010989,
   "forks_7d": 24,
   "forks_30d": 91,
-  "days_since_last_push": 6,
-  "freshness_score": 0.9417645335842487,
-  "snapshot_count": 314,
+  "days_since_last_push": 7,
+  "freshness_score": 0.9323938199059483,
+  "snapshot_count": 315,
   "authenticity": {
     "organic_confidence": 82.7,
     "verdict": "organic",
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "1,485 forks for 14,203 stars (10.5%)."
+        "detail": "1,488 forks for 14,206 stars (10.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 83.6,
+        "score": 83.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 6 stars (3 forks, 2.4x the daily average)."
       },
@@ -71,23 +78,23 @@
         "label": "Issue engagement",
         "score": 38.4,
         "weight": 0.12,
-        "detail": "19 open issues for 14,203 stars (0.1%)."
+        "detail": "19 open issues for 14,206 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 95.7,
+        "score": 95.0,
         "weight": 0.1,
-        "detail": "Last push 6 days ago."
+        "detail": "Last push 7 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 6 stars (3 forks, 2.4x the daily average).",
-      "Maintenance cadence: Last push 6 days ago.",
-      "Fork-to-star ratio: 1,485 forks for 14,203 stars (10.5%)."
+      "Maintenance cadence: Last push 7 days ago.",
+      "Fork-to-star ratio: 1,488 forks for 14,206 stars (10.5%)."
     ],
     "red_flags": [
-      "Issue engagement: 19 open issues for 14,203 stars (0.1%)."
+      "Issue engagement: 19 open issues for 14,206 stars (0.1%)."
     ]
   }
 }

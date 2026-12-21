@@ -24,7 +24,7 @@
   "maturity": "Unknown",
   "snapshot_count": 0,
   "authenticity": {
-    "organic_confidence": 77.4,
+    "organic_confidence": 67.1,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -59,9 +59,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 62.5,
+        "score": 25,
         "weight": 0.12,
-        "detail": "1 open issues for 171 stars (0.6%)."
+        "detail": "0 open issues for 171 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -74,6 +74,8 @@
     "reasons": [
       "Fork-to-star ratio: 21 forks for 171 stars (12.3%)."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 0 open issues for 171 stars (0.0%)."
+    ]
   }
 }

@@ -4,7 +4,10 @@
   "description": "Examples and guides for using the Gemini API",
   "language": "Jupyter Notebook",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "gemini",
+    "gemini-api"
+  ],
   "stars": 18296,
   "forks": 2875,
   "open_issues": 9,
@@ -13,28 +16,28 @@
   "pushed_at": "2026-12-18T16:33:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/google-gemini.png",
-  "radar_score": 73.39,
+  "radar_score": 73.3,
   "impact": 95.45,
-  "velocity": 59.45,
-  "health": 57.61,
+  "velocity": 59.46,
+  "health": 57.25,
   "global_percentile": 34.29,
   "category": "Generative AI",
   "sub_category": "",
   "summary": "Examples and guides for using the Gemini API",
   "maturity": "Unknown",
-  "stars_7d": 83,
+  "stars_7d": 78,
   "stars_30d": 330,
-  "stars_90d": 380,
-  "star_growth_rate_7d": 11.857142857142858,
+  "stars_90d": 379,
+  "star_growth_rate_7d": 11.142857142857142,
   "star_growth_rate_30d": 11.0,
-  "star_growth_acceleration": 1.077922077922078,
-  "forks_7d": 6,
-  "forks_30d": 41,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 298,
+  "star_growth_acceleration": 1.0129870129870129,
+  "forks_7d": 7,
+  "forks_30d": 44,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 299,
   "authenticity": {
-    "organic_confidence": 81.7,
+    "organic_confidence": 81.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +46,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,873 forks for 18,296 stars (15.7%)."
+        "detail": "2,875 forks for 18,296 stars (15.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 84.9,
+        "score": 84.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 26 stars (3 forks, 2.3x the daily average)."
       },
@@ -76,15 +79,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 26 stars (3 forks, 2.3x the daily average).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,873 forks for 18,296 stars (15.7%)."
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 2,875 forks for 18,296 stars (15.7%)."
     ],
     "red_flags": [
       "Issue engagement: 9 open issues for 18,296 stars (0.0%)."

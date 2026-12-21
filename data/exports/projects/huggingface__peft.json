@@ -4,37 +4,48 @@
   "description": "\ud83e\udd17 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 22039,
-  "forks": 2754,
-  "open_issues": 99,
+  "topics": [
+    "adapter",
+    "diffusion",
+    "llm",
+    "parameter-efficient-learning",
+    "python",
+    "pytorch",
+    "transformers",
+    "lora",
+    "fine-tuning",
+    "peft"
+  ],
+  "stars": 22042,
+  "forks": 2755,
+  "open_issues": 100,
   "watchers": 114,
   "created_at": "2022-11-25T03:51:09Z",
-  "pushed_at": "2026-12-18T13:22:39Z",
+  "pushed_at": "2026-12-21T11:57:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/huggingface.png",
-  "radar_score": 75.03,
+  "radar_score": 75.75,
   "impact": 95.16,
-  "velocity": 60.61,
-  "health": 63.01,
-  "global_percentile": 49.43,
+  "velocity": 62.13,
+  "health": 63.75,
+  "global_percentile": 53.29,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "\ud83e\udd17 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
   "maturity": "Unknown",
-  "stars_7d": 29,
-  "stars_30d": 129,
-  "stars_90d": 153,
-  "star_growth_rate_7d": 4.142857142857143,
-  "star_growth_rate_30d": 4.3,
-  "star_growth_acceleration": 0.9634551495016612,
-  "forks_7d": 17,
-  "forks_30d": 76,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 330,
+  "stars_7d": 32,
+  "stars_30d": 134,
+  "stars_90d": 156,
+  "star_growth_rate_7d": 4.571428571428571,
+  "star_growth_rate_30d": 4.466666666666667,
+  "star_growth_acceleration": 1.0234541577825158,
+  "forks_7d": 20,
+  "forks_30d": 77,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 331,
   "authenticity": {
-    "organic_confidence": 85.8,
+    "organic_confidence": 86.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +54,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "2,752 forks for 22,039 stars (12.5%)."
+        "detail": "2,755 forks for 22,042 stars (12.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 82.0,
+        "score": 82.2,
         "weight": 0.24,
         "detail": "Largest 24h jump was 11 stars (3 forks, 2.5x the daily average)."
       },
@@ -69,22 +80,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 57.5,
+        "score": 57.7,
         "weight": 0.12,
-        "detail": "99 open issues for 22,039 stars (0.4%)."
+        "detail": "100 open issues for 22,042 stars (0.5%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 11 stars (3 forks, 2.5x the daily average).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,752 forks for 22,039 stars (12.5%)."
+      "Fork-to-star ratio: 2,755 forks for 22,042 stars (12.5%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

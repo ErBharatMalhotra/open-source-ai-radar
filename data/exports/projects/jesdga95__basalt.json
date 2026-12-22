@@ -4,38 +4,45 @@
   "description": "Local inference engine optimized for NVIDIA Blackwell",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
-  "stars": 9152,
-  "forks": 1540,
-  "open_issues": 301,
-  "watchers": 36,
+  "topics": [
+    "blackwell",
+    "cuda",
+    "llm-inference",
+    "local-llm",
+    "moe",
+    "nvidia"
+  ],
+  "stars": 9241,
+  "forks": 1558,
+  "open_issues": 295,
+  "watchers": 37,
   "created_at": "2026-10-06T22:17:02Z",
-  "pushed_at": "2026-12-21T21:52:21Z",
+  "pushed_at": "2026-12-22T05:47:12Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jesdga95.png",
-  "radar_score": 79.09,
-  "impact": 89.88,
-  "velocity": 77.71,
+  "radar_score": 79.31,
+  "impact": 90.32,
+  "velocity": 77.86,
   "health": 63.75,
-  "global_percentile": 89.0,
+  "global_percentile": 91.29,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Local inference engine optimized for NVIDIA Blackwell",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 0.0,
+  "stars_7d": 538,
+  "stars_30d": 538,
+  "stars_90d": 538,
+  "star_growth_rate_7d": 538.0,
+  "star_growth_rate_30d": 538.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 0,
-  "forks_30d": 0,
+  "forks_7d": 122,
+  "forks_30d": 122,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1,
-  "why_trending": "Above-average growth velocity. Active in the Local AI category.",
+  "snapshot_count": 2,
+  "why_trending": "Strong momentum with 538 new stars this week. Above-average growth velocity. High developer adoption with 122 new forks this week. Active in the Local AI category.",
   "authenticity": {
-    "organic_confidence": 97.8,
+    "organic_confidence": 95.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "1,540 forks for 9,152 stars (16.8%)."
+        "detail": "1,558 forks for 9,241 stars (16.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": null,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Not enough snapshots yet."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -70,9 +77,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 94.3,
+        "score": 94.0,
         "weight": 0.12,
-        "detail": "301 open issues for 9,152 stars (3.3%)."
+        "detail": "295 open issues for 9,241 stars (3.2%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +90,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 301 open issues for 9,152 stars (3.3%).",
-      "Fork-to-star ratio: 1,540 forks for 9,152 stars (16.8%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Burst pattern: No single-day star surge in the last 30 days.",
+      "Issue engagement: 295 open issues for 9,241 stars (3.2%).",
+      "Fork-to-star ratio: 1,558 forks for 9,241 stars (16.9%)."
     ],
     "red_flags": []
   }

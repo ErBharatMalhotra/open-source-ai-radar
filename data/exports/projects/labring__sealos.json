@@ -4,8 +4,18 @@
   "description": "Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.",
   "language": "Go",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 18434,
+  "topics": [
+    "kubernetes",
+    "kubernetes-ha",
+    "ipvs",
+    "kubeadm",
+    "golang",
+    "docker",
+    "cloudos",
+    "container",
+    "install"
+  ],
+  "stars": 18435,
   "forks": 2479,
   "open_issues": 37,
   "watchers": 259,
@@ -13,28 +23,28 @@
   "pushed_at": "2026-11-23T12:22:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/labring.png",
-  "radar_score": 67.45,
-  "impact": 95.45,
-  "velocity": 46.36,
-  "health": 52.18,
-  "global_percentile": 10.43,
+  "radar_score": 67.38,
+  "impact": 95.43,
+  "velocity": 46.35,
+  "health": 51.93,
+  "global_percentile": 9.71,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.",
   "maturity": "Unknown",
-  "stars_7d": 3,
-  "stars_30d": 32,
-  "stars_90d": 61,
-  "star_growth_rate_7d": 0.6,
-  "star_growth_rate_30d": 1.0666666666666667,
-  "star_growth_acceleration": 0.5625,
-  "forks_7d": -1,
-  "forks_30d": -1,
-  "days_since_last_push": 28,
-  "freshness_score": 0.7557837414557255,
-  "snapshot_count": 186,
+  "stars_7d": 4,
+  "stars_30d": 29,
+  "stars_90d": 62,
+  "star_growth_rate_7d": 0.6666666666666666,
+  "star_growth_rate_30d": 1.0357142857142858,
+  "star_growth_acceleration": 0.6436781609195401,
+  "forks_7d": -2,
+  "forks_30d": 1,
+  "days_since_last_push": 29,
+  "freshness_score": 0.7482635675785653,
+  "snapshot_count": 187,
   "authenticity": {
-    "organic_confidence": 75.1,
+    "organic_confidence": 75.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +53,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.3,
         "weight": 0.22,
-        "detail": "2,480 forks for 18,434 stars (13.5%)."
+        "detail": "2,479 forks for 18,435 stars (13.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 63.5,
+        "score": 63.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 4 stars (0 forks, 4.0x the daily average)."
       },
@@ -71,19 +81,19 @@
         "label": "Issue engagement",
         "score": 45.0,
         "weight": 0.12,
-        "detail": "37 open issues for 18,434 stars (0.2%)."
+        "detail": "37 open issues for 18,435 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 85.9,
+        "score": 85.4,
         "weight": 0.1,
-        "detail": "Last push 28 days ago."
+        "detail": "Last push 29 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 28 days ago.",
-      "Fork-to-star ratio: 2,480 forks for 18,434 stars (13.5%)."
+      "Maintenance cadence: Last push 29 days ago.",
+      "Fork-to-star ratio: 2,479 forks for 18,435 stars (13.4%)."
     ],
     "red_flags": []
   }

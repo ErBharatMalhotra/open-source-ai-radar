@@ -4,10 +4,15 @@
   "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 58025,
-  "forks": 6828,
-  "open_issues": 471,
+  "topics": [
+    "mcp",
+    "acp",
+    "ai",
+    "ai-agents"
+  ],
+  "stars": 58045,
+  "forks": 6830,
+  "open_issues": 476,
   "watchers": 279,
   "created_at": "2024-08-23T19:03:36Z",
   "pushed_at": "2026-12-22T00:24:21Z",
@@ -17,24 +22,24 @@
   "impact": 98.37,
   "velocity": 67.41,
   "health": 63.75,
-  "global_percentile": 87.57,
+  "global_percentile": 86.14,
   "category": "AI Agents",
   "sub_category": "coding agent",
   "summary": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
   "maturity": "Unknown",
-  "stars_7d": 392,
-  "stars_30d": 1174,
-  "stars_90d": 1292,
-  "star_growth_rate_7d": 56.0,
-  "star_growth_rate_30d": 39.13333333333333,
-  "star_growth_acceleration": 1.4310051107325383,
-  "forks_7d": 49,
-  "forks_30d": 190,
+  "stars_7d": 363,
+  "stars_30d": 1191,
+  "stars_90d": 1312,
+  "star_growth_rate_7d": 51.857142857142854,
+  "star_growth_rate_30d": 39.7,
+  "star_growth_acceleration": 1.3062252608852103,
+  "forks_7d": 43,
+  "forks_30d": 187,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 442,
+  "snapshot_count": 443,
   "authenticity": {
-    "organic_confidence": 92.6,
+    "organic_confidence": 92.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +48,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.6,
         "weight": 0.22,
-        "detail": "6,827 forks for 58,018 stars (11.8%)."
+        "detail": "6,830 forks for 58,045 stars (11.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 94.7,
+        "score": 93.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 59 stars (7 forks, 1.5x the daily average)."
+        "detail": "Largest 24h jump was 65 stars (5 forks, 1.6x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +74,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 69.0,
+        "score": 69.6,
         "weight": 0.12,
-        "detail": "465 open issues for 58,018 stars (0.8%)."
+        "detail": "476 open issues for 58,045 stars (0.8%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +87,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 59 stars (7 forks, 1.5x the daily average).",
-      "Fork-to-star ratio: 6,827 forks for 58,018 stars (11.8%).",
+      "Burst pattern: Largest 24h jump was 65 stars (5 forks, 1.6x the daily average).",
+      "Fork-to-star ratio: 6,830 forks for 58,045 stars (11.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

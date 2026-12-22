@@ -4,38 +4,59 @@
   "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "language": "C",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 13435,
-  "forks": 2086,
+  "topics": [
+    "avx2",
+    "c99",
+    "cpu-inference",
+    "deep-learning",
+    "from-scratch",
+    "inference-engine",
+    "kimi-k3",
+    "linear-attention",
+    "llm",
+    "llm-inference",
+    "machine-learning",
+    "memory-efficient",
+    "mixture-of-experts",
+    "moe",
+    "mxfp4",
+    "quantization",
+    "simd",
+    "systems-programming",
+    "transformer",
+    "zero-dependencies"
+  ],
+  "stars": 13438,
+  "forks": 2087,
   "open_issues": 5,
   "watchers": 116,
   "created_at": "2026-08-01T09:29:38Z",
   "pushed_at": "2026-11-16T10:23:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FareedKhan-dev.png",
-  "radar_score": 68.72,
+  "radar_score": 68.67,
   "impact": 93.7,
-  "velocity": 54.87,
-  "health": 48.14,
-  "global_percentile": 15.0,
+  "velocity": 54.89,
+  "health": 47.92,
+  "global_percentile": 14.14,
   "category": "AI Infrastructure",
   "sub_category": "model serving",
   "summary": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
   "maturity": "Unknown",
-  "stars_7d": 132,
-  "stars_30d": 923,
-  "stars_90d": 1232,
-  "star_growth_rate_7d": 18.857142857142858,
-  "star_growth_rate_30d": 30.766666666666666,
-  "star_growth_acceleration": 0.6129082185420214,
-  "forks_7d": 12,
-  "forks_30d": 149,
-  "days_since_last_push": 35,
-  "freshness_score": 0.7046880897187134,
-  "snapshot_count": 299,
+  "stars_7d": 131,
+  "stars_30d": 901,
+  "stars_90d": 1230,
+  "star_growth_rate_7d": 18.714285714285715,
+  "star_growth_rate_30d": 30.033333333333335,
+  "star_growth_acceleration": 0.6231171713968606,
+  "forks_7d": 15,
+  "forks_30d": 147,
+  "days_since_last_push": 36,
+  "freshness_score": 0.697676326071031,
+  "snapshot_count": 300,
   "why_trending": "Strong momentum with 465 new stars this week. Above-average growth velocity. High developer adoption with 65 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 81.4,
+    "organic_confidence": 81.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +65,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,084 forks for 13,431 stars (15.5%)."
+        "detail": "2,087 forks for 13,438 stars (15.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.8,
+        "score": 90.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 57 stars (10 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 57 stars (10 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -72,23 +93,23 @@
         "label": "Issue engagement",
         "score": 28.7,
         "weight": 0.12,
-        "detail": "5 open issues for 13,431 stars (0.0%)."
+        "detail": "5 open issues for 13,438 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 83.8,
+        "score": 83.5,
         "weight": 0.1,
-        "detail": "Last push 35 days ago."
+        "detail": "Last push 36 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 35 days ago.",
-      "Burst pattern: Largest 24h jump was 57 stars (10 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 2,084 forks for 13,431 stars (15.5%)."
+      "Maintenance cadence: Last push 36 days ago.",
+      "Burst pattern: Largest 24h jump was 57 stars (10 forks, 2.0x the daily average).",
+      "Fork-to-star ratio: 2,087 forks for 13,438 stars (15.5%)."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 13,431 stars (0.0%)."
+      "Issue engagement: 5 open issues for 13,438 stars (0.0%)."
     ]
   }
 }

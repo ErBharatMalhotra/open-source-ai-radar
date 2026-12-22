@@ -21,51 +21,51 @@
     "typescript",
     "vulnerability-scanning"
   ],
-  "stars": 14842,
-  "forks": 1221,
-  "open_issues": 23,
+  "stars": 14847,
+  "forks": 1223,
+  "open_issues": 22,
   "watchers": 56,
   "created_at": "2026-07-13T22:00:13Z",
-  "pushed_at": "2026-12-22T09:12:24Z",
+  "pushed_at": "2026-12-22T20:03:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/openai.png",
-  "radar_score": 76.28,
+  "radar_score": 76.25,
   "impact": 92.19,
-  "velocity": 67.04,
+  "velocity": 66.96,
   "health": 63.75,
-  "global_percentile": 59.29,
+  "global_percentile": 58.71,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
   "maturity": "Unknown",
-  "stars_7d": 90,
-  "stars_30d": 591,
-  "stars_90d": 1040,
-  "star_growth_rate_7d": 15.0,
-  "star_growth_rate_30d": 19.7,
-  "star_growth_acceleration": 0.7614213197969544,
-  "forks_7d": 23,
-  "forks_30d": 95,
+  "stars_7d": 95,
+  "stars_30d": 596,
+  "stars_90d": 972,
+  "star_growth_rate_7d": 15.833333333333334,
+  "star_growth_rate_30d": 19.866666666666667,
+  "star_growth_acceleration": 0.7969798657718121,
+  "forks_7d": 25,
+  "forks_30d": 97,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 428,
+  "snapshot_count": 429,
   "why_trending": "Strong momentum with 100 new stars this week. Above-average growth velocity. High developer adoption with 20 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 84.5,
+    "organic_confidence": 84.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 93.6,
+        "score": 93.7,
         "weight": 0.22,
-        "detail": "1,221 forks for 14,842 stars (8.2%)."
+        "detail": "1,223 forks for 14,847 stars (8.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.7,
+        "score": 91.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 35 stars (6 forks, 1.8x the daily average)."
       },
@@ -86,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 40.5,
+        "score": 39.8,
         "weight": 0.12,
-        "detail": "23 open issues for 14,842 stars (0.2%)."
+        "detail": "22 open issues for 14,847 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -100,9 +100,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 35 stars (6 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 1,221 forks for 14,842 stars (8.2%).",
+      "Fork-to-star ratio: 1,223 forks for 14,847 stars (8.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 22 open issues for 14,847 stars (0.1%)."
+    ]
   }
 }

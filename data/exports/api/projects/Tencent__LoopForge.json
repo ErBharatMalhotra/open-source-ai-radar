@@ -4,53 +4,74 @@
   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "language": "Go",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 7082,
-  "forks": 1008,
-  "open_issues": 288,
+  "topics": [
+    "agent-orchestration",
+    "agentic-workflow",
+    "ai-agents",
+    "ai-coding",
+    "claude-code",
+    "code-review",
+    "codebuddy",
+    "codex",
+    "coding-agents",
+    "cursor",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "multi-agent",
+    "sdlc",
+    "self-hosted",
+    "sop",
+    "workflow-automation",
+    "workflow-engine",
+    "human-on-the-loop"
+  ],
+  "stars": 7104,
+  "forks": 1013,
+  "open_issues": 289,
   "watchers": 45,
   "created_at": "2026-07-28T03:51:01Z",
-  "pushed_at": "2026-12-23T03:46:51Z",
+  "pushed_at": "2026-12-23T16:28:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Tencent.png",
-  "radar_score": 75.7,
-  "impact": 89.0,
-  "velocity": 71.17,
+  "radar_score": 75.82,
+  "impact": 89.05,
+  "velocity": 71.46,
   "health": 60.75,
-  "global_percentile": 71.29,
+  "global_percentile": 65.43,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
   "maturity": "Unknown",
   "stars_7d": 0,
-  "stars_30d": 0,
-  "stars_90d": 0,
+  "stars_30d": 1013,
+  "stars_90d": 1013,
   "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 0.0,
-  "star_growth_acceleration": 1.0,
+  "star_growth_rate_30d": 37.51851851851852,
+  "star_growth_acceleration": 0.0,
   "forks_7d": 0,
-  "forks_30d": 0,
+  "forks_30d": 153,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 1,
+  "snapshot_count": 2,
   "authenticity": {
-    "organic_confidence": 98.7,
+    "organic_confidence": 95.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 99.2,
+        "score": 99.1,
         "weight": 0.22,
-        "detail": "1,008 forks for 7,082 stars (14.2%)."
+        "detail": "1,013 forks for 7,104 stars (14.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": null,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Not enough snapshots yet."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -71,7 +92,7 @@
         "label": "Issue engagement",
         "score": 96.9,
         "weight": 0.12,
-        "detail": "288 open issues for 7,082 stars (4.1%)."
+        "detail": "289 open issues for 7,104 stars (4.1%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +103,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 288 open issues for 7,082 stars (4.1%).",
-      "Fork-to-star ratio: 1,008 forks for 7,082 stars (14.2%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Burst pattern: No single-day star surge in the last 30 days.",
+      "Issue engagement: 289 open issues for 7,104 stars (4.1%).",
+      "Fork-to-star ratio: 1,013 forks for 7,104 stars (14.3%)."
     ],
     "red_flags": []
   }

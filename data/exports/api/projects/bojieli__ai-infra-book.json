@@ -4,37 +4,53 @@
   "description": "\u300a\u6df1\u5165\u7406\u89e3 AI Infra\uff1a\u91cf\u5316\u5206\u6790\u4e0e\u7cfb\u7edf\u8bbe\u8ba1\u300b\uff08\u674e\u535a\u6770 \u8457\uff09\u5f00\u6e90\u4e66\u7a3f\uff1a\u4ece\u786c\u4ef6\u7ea6\u675f\u548c\u6a21\u578b\u67b6\u6784\u51fa\u53d1\uff0c\u91cf\u5316\u63a8\u5bfc LLM \u63a8\u7406\u4e0e\u8bad\u7ec3\u7cfb\u7edf\u8bbe\u8ba1\u3002\u542b\u5168\u4e66\u6b63\u6587\u3001PDF\u3001\u914d\u5957\u8ba1\u7b97\u5de5\u5177\u4e0e\u5b9e\u9a8c",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 9004,
-  "forks": 763,
+  "topics": [
+    "accelerator",
+    "ai-infra",
+    "ai-infrastructure",
+    "book",
+    "datacenter-network",
+    "deepseek",
+    "distributed-systems",
+    "gpu",
+    "kv-cache",
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "llm-training",
+    "mixture-of-experts",
+    "performance-engineering"
+  ],
+  "stars": 9013,
+  "forks": 764,
   "open_issues": 5,
   "watchers": 25,
   "created_at": "2026-08-22T15:30:41Z",
   "pushed_at": "2026-12-04T13:31:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/bojieli.png",
-  "radar_score": 67.93,
-  "impact": 88.1,
-  "velocity": 55.75,
-  "health": 52.72,
-  "global_percentile": 15.71,
+  "radar_score": 67.81,
+  "impact": 88.12,
+  "velocity": 55.77,
+  "health": 52.15,
+  "global_percentile": 17.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\u300a\u6df1\u5165\u7406\u89e3 AI Infra\uff1a\u91cf\u5316\u5206\u6790\u4e0e\u7cfb\u7edf\u8bbe\u8ba1\u300b\uff08\u674e\u535a\u6770 \u8457\uff09\u5f00\u6e90\u4e66\u7a3f\uff1a\u4ece\u786c\u4ef6\u7ea6\u675f\u548c\u6a21\u578b\u67b6\u6784\u51fa\u53d1\uff0c\u91cf\u5316\u63a8\u5bfc LLM \u63a8\u7406\u4e0e\u8bad\u7ec3\u7cfb\u7edf\u8bbe\u8ba1\u3002\u542b\u5168\u4e66\u6b63\u6587\u3001PDF\u3001\u914d\u5957\u8ba1\u7b97\u5de5\u5177\u4e0e\u5b9e\u9a8c",
   "maturity": "Unknown",
-  "stars_7d": 175,
-  "stars_30d": 796,
-  "stars_90d": 3598,
-  "star_growth_rate_7d": 25.0,
-  "star_growth_rate_30d": 26.533333333333335,
-  "star_growth_acceleration": 0.9422110552763818,
+  "stars_7d": 102,
+  "stars_30d": 811,
+  "stars_90d": 3633,
+  "star_growth_rate_7d": 34.0,
+  "star_growth_rate_30d": 27.033333333333335,
+  "star_growth_acceleration": 1.2577065351418002,
   "forks_7d": 11,
-  "forks_30d": 90,
-  "days_since_last_push": 17,
-  "freshness_score": 0.8436648165963837,
-  "snapshot_count": 79,
+  "forks_30d": 92,
+  "days_since_last_push": 19,
+  "freshness_score": 0.8269591339433623,
+  "snapshot_count": 80,
   "authenticity": {
-    "organic_confidence": 81.0,
+    "organic_confidence": 80.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +59,7 @@
         "label": "Fork-to-star ratio",
         "score": 94.5,
         "weight": 0.22,
-        "detail": "763 forks for 9,004 stars (8.5%)."
+        "detail": "764 forks for 9,013 stars (8.5%)."
       },
       {
         "key": "burst",
@@ -69,25 +85,25 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 30.6,
+        "score": 30.5,
         "weight": 0.12,
-        "detail": "5 open issues for 9,004 stars (0.1%)."
+        "detail": "5 open issues for 9,013 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 90.2,
+        "score": 89.8,
         "weight": 0.1,
-        "detail": "Last push 18 days ago."
+        "detail": "Last push 19 days ago."
       }
     ],
     "reasons": [
+      "Maintenance cadence: Last push 19 days ago.",
       "Burst pattern: No single-day star surge in the last 30 days.",
-      "Maintenance cadence: Last push 18 days ago.",
-      "Fork-to-star ratio: 763 forks for 9,004 stars (8.5%)."
+      "Fork-to-star ratio: 764 forks for 9,013 stars (8.5%)."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 9,004 stars (0.1%)."
+      "Issue engagement: 5 open issues for 9,013 stars (0.1%)."
     ]
   }
 }

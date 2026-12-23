@@ -4,37 +4,47 @@
   "description": "\ud83e\udd84 \u57fa\u4e8e\u5927\u8bed\u8a00\u6a21\u578b\u7684\u684c\u9762\u667a\u80fd\u5206\u6790\u5de5\u4f5c\u53f0\uff1aA\u80a1/\u6e2f\u80a1/\u7f8e\u80a1/ETF/\u5408\u7ea6\u884c\u60c5\u4e0e\u4e13\u4e1a K \u7ebf\u5206\u6790\uff0cAI \u667a\u80fd\u4f53\u6df1\u5ea6\u7814\u7a76\u3001\u6bcf\u65e5\u590d\u76d8\u4e0e\u76d8\u524d\u7b56\u7565\u300115 \u8def\u4e70\u5356\u70b9\u4fe1\u53f7\u76d1\u63a7\u4e0e\u9884\u8b66\u63a8\u9001\u3001\u63d0\u793a\u8bcd\u56de\u6d4b\uff0c\u672c\u5730 REST + MCP \u63a5\u5165\uff0c\u6570\u636e\u5168\u90e8\u4fdd\u7559\u5728\u672c\u5730\u3002\u652f\u6301 DeepSeek\u3001Gemini\u3001GLM\u3001Kimi\u3001Ollama \u7b49\u4e3b\u6d41\u6a21\u578b\u4e0e\u5e73\u53f0\u3002",
   "language": "Go",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "stock",
+    "golang",
+    "naiveui",
+    "wails",
+    "deepseek",
+    "lmstudio",
+    "ollama",
+    "openai",
+    "ai-tools"
+  ],
   "stars": 8467,
-  "forks": 1477,
-  "open_issues": 1,
+  "forks": 1480,
+  "open_issues": 2,
   "watchers": 44,
   "created_at": "2024-12-17T04:46:28Z",
-  "pushed_at": "2026-12-22T14:59:44Z",
+  "pushed_at": "2026-12-23T15:05:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ArvinLovegood.png",
-  "radar_score": 69.16,
-  "impact": 90.25,
-  "velocity": 52.77,
+  "radar_score": 69.75,
+  "impact": 90.26,
+  "velocity": 54.45,
   "health": 58.35,
-  "global_percentile": 19.71,
+  "global_percentile": 26.71,
   "category": "MCP",
   "sub_category": "",
   "summary": "\ud83e\udd84 \u57fa\u4e8e\u5927\u8bed\u8a00\u6a21\u578b\u7684\u684c\u9762\u667a\u80fd\u5206\u6790\u5de5\u4f5c\u53f0\uff1aA\u80a1/\u6e2f\u80a1/\u7f8e\u80a1/ETF/\u5408\u7ea6\u884c\u60c5\u4e0e\u4e13\u4e1a K \u7ebf\u5206\u6790\uff0cAI \u667a\u80fd\u4f53\u6df1\u5ea6\u7814\u7a76\u3001\u6bcf\u65e5\u590d\u76d8\u4e0e\u76d8\u524d\u7b56\u7565\u300115 \u8def\u4e70\u5356\u70b9\u4fe1\u53f7\u76d1\u63a7\u4e0e\u9884\u8b66\u63a8\u9001\u3001\u63d0\u793a\u8bcd\u56de\u6d4b\uff0c\u672c\u5730 REST + MCP \u63a5\u5165\uff0c\u6570\u636e\u5168\u90e8\u4fdd\u7559\u5728\u672c\u5730\u3002\u652f\u6301 DeepSeek\u3001Gemini\u3001GLM\u3001Kimi\u3001Ollama \u7b49\u4e3b\u6d41\u6a21\u578b\u4e0e\u5e73\u53f0\u3002",
   "maturity": "Unknown",
-  "stars_7d": 12,
-  "stars_30d": 236,
-  "stars_90d": 724,
-  "star_growth_rate_7d": 12.0,
-  "star_growth_rate_30d": 7.866666666666666,
-  "star_growth_acceleration": 1.5254237288135595,
-  "forks_7d": 1,
-  "forks_30d": 44,
+  "stars_7d": 14,
+  "stars_30d": 231,
+  "stars_90d": 719,
+  "star_growth_rate_7d": 4.666666666666667,
+  "star_growth_rate_30d": 7.7,
+  "star_growth_acceleration": 0.6060606060606061,
+  "forks_7d": 4,
+  "forks_30d": 47,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 169,
+  "snapshot_count": 170,
   "authenticity": {
-    "organic_confidence": 83.0,
+    "organic_confidence": 83.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +53,7 @@
         "label": "Fork-to-star ratio",
         "score": 98.5,
         "weight": 0.22,
-        "detail": "1,477 forks for 8,467 stars (17.4%)."
+        "detail": "1,480 forks for 8,467 stars (17.5%)."
       },
       {
         "key": "burst",
@@ -69,9 +79,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 26.2,
+        "score": 27.4,
         "weight": 0.12,
-        "detail": "1 open issues for 8,467 stars (0.0%)."
+        "detail": "2 open issues for 8,467 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +93,11 @@
     ],
     "reasons": [
       "Burst pattern: No single-day star surge in the last 30 days.",
-      "Fork-to-star ratio: 1,477 forks for 8,467 stars (17.4%).",
+      "Fork-to-star ratio: 1,480 forks for 8,467 stars (17.5%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 1 open issues for 8,467 stars (0.0%)."
+      "Issue engagement: 2 open issues for 8,467 stars (0.0%)."
     ]
   }
 }

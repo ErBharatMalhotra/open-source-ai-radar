@@ -35,7 +35,7 @@
   "snapshot_count": 7,
   "why_trending": "Strong momentum with 817 new stars this week. Above-average growth velocity. High developer adoption with 158 new forks this week. Active in the Uncategorized category.",
   "authenticity": {
-    "organic_confidence": 86.4,
+    "organic_confidence": 83.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +44,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.4,
         "weight": 0.22,
-        "detail": "1,373 forks for 7,571 stars (18.1%)."
+        "detail": "1,373 forks for 7,572 stars (18.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 99.1,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 48 stars (8 forks, 1.1x the daily average)."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -72,23 +72,23 @@
         "label": "Issue engagement",
         "score": 27.6,
         "weight": 0.12,
-        "detail": "2 open issues for 7,571 stars (0.0%)."
+        "detail": "2 open issues for 7,572 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,373 forks for 7,571 stars (18.1%).",
-      "Burst pattern: Largest 24h jump was 48 stars (8 forks, 1.1x the daily average).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Burst pattern: No single-day star surge in the last 30 days.",
+      "Fork-to-star ratio: 1,373 forks for 7,572 stars (18.1%).",
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 2 open issues for 7,571 stars (0.0%)."
+      "Issue engagement: 2 open issues for 7,572 stars (0.0%)."
     ]
   }
 }

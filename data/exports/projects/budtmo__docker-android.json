@@ -4,8 +4,29 @@
   "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 16331,
+  "topics": [
+    "docker-android",
+    "android",
+    "android-emulator",
+    "novnc",
+    "mobile-app",
+    "emulator",
+    "docker",
+    "genymotion",
+    "cloud",
+    "aws",
+    "gcp",
+    "azure",
+    "kubernetes",
+    "jenkins",
+    "mcp-server",
+    "mcp",
+    "ai-agent",
+    "ollama",
+    "vllm",
+    "nvidia"
+  ],
+  "stars": 16333,
   "forks": 1805,
   "open_issues": 155,
   "watchers": 182,
@@ -13,28 +34,28 @@
   "pushed_at": "2026-12-21T00:03:28Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/budtmo.png",
-  "radar_score": 71.62,
-  "impact": 94.54,
-  "velocity": 53.46,
-  "health": 60.38,
-  "global_percentile": 24.71,
+  "radar_score": 71.01,
+  "impact": 94.55,
+  "velocity": 51.97,
+  "health": 60.01,
+  "global_percentile": 21.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
   "maturity": "Unknown",
-  "stars_7d": 29,
-  "stars_30d": 133,
-  "stars_90d": 219,
-  "star_growth_rate_7d": 4.833333333333333,
-  "star_growth_rate_30d": 4.75,
-  "star_growth_acceleration": 1.0175438596491226,
+  "stars_7d": 33,
+  "stars_30d": 137,
+  "stars_90d": 220,
+  "star_growth_rate_7d": 5.5,
+  "star_growth_rate_30d": 4.724137931034483,
+  "star_growth_acceleration": 1.1642335766423357,
   "forks_7d": 3,
   "forks_30d": 7,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 266,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 267,
   "authenticity": {
-    "organic_confidence": 87.3,
+    "organic_confidence": 87.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.8,
         "weight": 0.22,
-        "detail": "1,805 forks for 16,329 stars (11.1%)."
+        "detail": "1,805 forks for 16,333 stars (11.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 77.9,
+        "score": 78.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 13 stars (2 forks, 2.8x the daily average)."
       },
@@ -71,20 +92,20 @@
         "label": "Issue engagement",
         "score": 73.5,
         "weight": 0.12,
-        "detail": "155 open issues for 16,329 stars (0.9%)."
+        "detail": "155 open issues for 16,333 stars (0.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 13 stars (2 forks, 2.8x the daily average).",
-      "Maintenance cadence: Last push 1 days ago.",
-      "Fork-to-star ratio: 1,805 forks for 16,329 stars (11.1%)."
+      "Maintenance cadence: Last push 2 days ago.",
+      "Fork-to-star ratio: 1,805 forks for 16,333 stars (11.1%)."
     ],
     "red_flags": []
   }

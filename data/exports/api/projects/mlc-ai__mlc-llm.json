@@ -4,7 +4,12 @@
   "description": "Universal LLM Deployment Engine with ML Compilation",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llm",
+    "machine-learning-compilation",
+    "language-model",
+    "tvm"
+  ],
   "stars": 23561,
   "forks": 2216,
   "open_issues": 316,
@@ -14,27 +19,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/mlc-ai.png",
   "radar_score": 73.48,
-  "impact": 95.83,
-  "velocity": 57.37,
+  "impact": 95.84,
+  "velocity": 57.36,
   "health": 60.27,
-  "global_percentile": 32.43,
+  "global_percentile": 34.43,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "Universal LLM Deployment Engine with ML Compilation",
   "maturity": "Unknown",
   "stars_7d": 98,
-  "stars_30d": 151,
-  "stars_90d": 144,
+  "stars_30d": 111,
+  "stars_90d": 143,
   "star_growth_rate_7d": 16.333333333333332,
-  "star_growth_rate_30d": 5.033333333333333,
-  "star_growth_acceleration": 3.245033112582781,
+  "star_growth_rate_30d": 3.7,
+  "star_growth_acceleration": 4.414414414414414,
   "forks_7d": 19,
-  "forks_30d": 13,
+  "forks_30d": 16,
   "days_since_last_push": 10,
   "freshness_score": 0.9048374180359595,
-  "snapshot_count": 285,
+  "snapshot_count": 286,
   "authenticity": {
-    "organic_confidence": 64.3,
+    "organic_confidence": 63.8,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -48,9 +53,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 13.5,
+        "score": 12,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 32 stars (-1 forks, 14.5x the daily average)."
+        "detail": "Largest 24h jump was 32 stars (-1 forks, 19.5x the daily average)."
       },
       {
         "key": "alignment",
@@ -87,7 +92,7 @@
       "Fork-to-star ratio: 2,216 forks for 23,561 stars (9.4%)."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 32 stars (-1 forks, 14.5x the daily average)."
+      "Burst pattern: Largest 24h jump was 32 stars (-1 forks, 19.5x the daily average)."
     ]
   }
 }

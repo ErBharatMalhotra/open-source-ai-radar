@@ -56,7 +56,7 @@
   "snapshot_count": 83,
   "why_trending": "Strong momentum with 270 new stars this week. Above-average growth velocity. High developer adoption with 66 new forks this week. Active in the AI Agents category.",
   "authenticity": {
-    "organic_confidence": 93.2,
+    "organic_confidence": 89.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -70,9 +70,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": 90.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 12 stars (1 forks, 0.3x the daily average)."
+        "detail": "No single-day star surge in the last 30 days."
       },
       {
         "key": "alignment",
@@ -104,9 +104,9 @@
       }
     ],
     "reasons": [
+      "Burst pattern: No single-day star surge in the last 30 days.",
       "Fork-to-star ratio: 2,281 forks for 9,274 stars (24.6%).",
-      "Maintenance cadence: Last push 1 days ago.",
-      "Burst pattern: Largest 24h jump was 12 stars (1 forks, 0.3x the daily average)."
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []
   }

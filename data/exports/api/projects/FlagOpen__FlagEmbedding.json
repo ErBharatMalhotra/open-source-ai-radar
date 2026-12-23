@@ -4,7 +4,14 @@
   "description": "Retrieval and Retrieval-augmented LLMs",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "embeddings",
+    "information-retrieval",
+    "llm",
+    "sentence-embeddings",
+    "text-semantic-similarity",
+    "retrieval-augmented-generation"
+  ],
   "stars": 12436,
   "forks": 977,
   "open_issues": 894,
@@ -17,24 +24,24 @@
   "impact": 91.36,
   "velocity": 47.53,
   "health": 45.94,
-  "global_percentile": 4.71,
+  "global_percentile": 5.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Retrieval and Retrieval-augmented LLMs",
   "maturity": "Unknown",
   "stars_7d": 18,
   "stars_30d": 81,
-  "stars_90d": 142,
-  "star_growth_rate_7d": 3.0,
+  "stars_90d": 139,
+  "star_growth_rate_7d": 2.5714285714285716,
   "star_growth_rate_30d": 2.793103448275862,
-  "star_growth_acceleration": 1.074074074074074,
-  "forks_7d": 7,
-  "forks_30d": 24,
+  "star_growth_acceleration": 0.9206349206349207,
+  "forks_7d": 8,
+  "forks_30d": 25,
   "days_since_last_push": 56,
   "freshness_score": 0.5712090638488149,
-  "snapshot_count": 249,
+  "snapshot_count": 250,
   "authenticity": {
-    "organic_confidence": 86.1,
+    "organic_confidence": 86.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 92.3,
         "weight": 0.22,
-        "detail": "976 forks for 12,436 stars (7.8%)."
+        "detail": "977 forks for 12,436 stars (7.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.7,
+        "score": 76.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 8 stars (2 forks, 2.9x the daily average)."
       },
@@ -84,7 +91,7 @@
     "reasons": [
       "Burst pattern: Largest 24h jump was 8 stars (2 forks, 2.9x the daily average).",
       "Maintenance cadence: Last push 56 days ago.",
-      "Fork-to-star ratio: 976 forks for 12,436 stars (7.8%)."
+      "Fork-to-star ratio: 977 forks for 12,436 stars (7.9%)."
     ],
     "red_flags": []
   }

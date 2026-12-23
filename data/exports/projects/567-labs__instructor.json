@@ -4,7 +4,14 @@
   "description": "structured outputs for llms ",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "openai",
+    "python",
+    "pydantic-v2",
+    "openai-functions",
+    "validation",
+    "openai-function-calli"
+  ],
   "stars": 14207,
   "forks": 1490,
   "open_issues": 19,
@@ -17,24 +24,24 @@
   "impact": 92.32,
   "velocity": 57.01,
   "health": 63.75,
-  "global_percentile": 31.0,
+  "global_percentile": 30.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "structured outputs for llms ",
   "maturity": "Unknown",
   "stars_7d": 15,
   "stars_30d": 71,
-  "stars_90d": 97,
-  "star_growth_rate_7d": 2.5,
+  "stars_90d": 98,
+  "star_growth_rate_7d": 2.142857142857143,
   "star_growth_rate_30d": 2.4482758620689653,
-  "star_growth_acceleration": 1.0211267605633805,
-  "forks_7d": 21,
-  "forks_30d": 83,
+  "star_growth_acceleration": 0.875251509054326,
+  "forks_7d": 20,
+  "forks_30d": 82,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 318,
+  "snapshot_count": 319,
   "authenticity": {
-    "organic_confidence": 83.1,
+    "organic_confidence": 82.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "1,491 forks for 14,207 stars (10.5%)."
+        "detail": "1,490 forks for 14,207 stars (10.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 82.9,
+        "score": 82.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 6 stars (3 forks, 2.5x the daily average)."
       },
@@ -83,7 +90,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 6 stars (3 forks, 2.5x the daily average).",
-      "Fork-to-star ratio: 1,491 forks for 14,207 stars (10.5%).",
+      "Fork-to-star ratio: 1,490 forks for 14,207 stars (10.5%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [

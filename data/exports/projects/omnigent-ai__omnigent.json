@@ -35,7 +35,7 @@
   "snapshot_count": 428,
   "why_trending": "Steady growth with 99 new stars this week. Above-average growth velocity. High developer adoption with 37 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 96.9,
+    "organic_confidence": 97.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,35 +44,35 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "2,048 forks for 11,903 stars (17.2%)."
+        "detail": "2,048 forks for 11,907 stars (17.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.2,
+        "score": 95.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 20 stars (3 forks, 1.5x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 95,
+        "score": null,
         "weight": 0.18,
-        "detail": "+99 stars vs +37 forks this week (expected ~17 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 94.7,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 1.02x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "1,076 open issues for 11,903 stars (9.0%)."
+        "detail": "1,075 open issues for 11,907 stars (9.0%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +83,9 @@
       }
     ],
     "reasons": [
-      "Growth acceleration: Weekly growth is 1.02x the monthly baseline.",
-      "Star/fork velocity alignment: +99 stars vs +37 forks this week (expected ~17 forks).",
-      "Burst pattern: Largest 24h jump was 20 stars (3 forks, 1.5x the daily average)."
+      "Burst pattern: Largest 24h jump was 20 stars (3 forks, 1.5x the daily average).",
+      "Fork-to-star ratio: 2,048 forks for 11,907 stars (17.2%).",
+      "Issue engagement: 1,075 open issues for 11,907 stars (9.0%)."
     ],
     "red_flags": []
   }

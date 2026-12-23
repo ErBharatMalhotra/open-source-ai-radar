@@ -4,35 +4,42 @@
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 60147,
+  "topics": [
+    "agent",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context",
+    "agent-skills"
+  ],
+  "stars": 60152,
   "forks": 4659,
-  "open_issues": 96,
+  "open_issues": 97,
   "watchers": 168,
   "created_at": "2026-05-18T02:16:36Z",
-  "pushed_at": "2026-12-23T07:53:30Z",
+  "pushed_at": "2026-12-23T08:36:33Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/alibaba.png",
-  "radar_score": 79.14,
+  "radar_score": 79.13,
   "impact": 97.82,
-  "velocity": 68.77,
+  "velocity": 68.76,
   "health": 63.75,
-  "global_percentile": 88.86,
+  "global_percentile": 88.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "maturity": "Unknown",
-  "stars_7d": 597,
-  "stars_30d": 4810,
-  "stars_90d": 5874,
-  "star_growth_rate_7d": 85.28571428571429,
-  "star_growth_rate_30d": 160.33333333333334,
-  "star_growth_acceleration": 0.531927531927532,
-  "forks_7d": -50,
-  "forks_30d": 74,
+  "stars_7d": 686,
+  "stars_30d": 4937,
+  "stars_90d": 5986,
+  "star_growth_rate_7d": 98.0,
+  "star_growth_rate_30d": 164.56666666666666,
+  "star_growth_acceleration": 0.5955033421105935,
+  "forks_7d": -46,
+  "forks_30d": 79,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 444,
+  "snapshot_count": 445,
   "authenticity": {
     "organic_confidence": 82.2,
     "verdict": "organic",
@@ -43,7 +50,7 @@
         "label": "Fork-to-star ratio",
         "score": 91.9,
         "weight": 0.22,
-        "detail": "4,654 forks for 60,025 stars (7.8%)."
+        "detail": "4,659 forks for 60,152 stars (7.7%)."
       },
       {
         "key": "burst",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 41.3,
+        "score": 41.1,
         "weight": 0.12,
-        "detail": "98 open issues for 60,025 stars (0.2%)."
+        "detail": "97 open issues for 60,152 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +90,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 341 stars (23 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 4,654 forks for 60,025 stars (7.8%).",
+      "Fork-to-star ratio: 4,659 forks for 60,152 stars (7.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

@@ -4,37 +4,49 @@
   "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "amd",
+    "cuda",
+    "inference",
+    "kv-cache",
+    "llm",
+    "pytorch",
+    "rocm",
+    "vllm",
+    "fast",
+    "speed",
+    "intel"
+  ],
   "stars": 12683,
-  "forks": 2335,
+  "forks": 2336,
   "open_issues": 360,
   "watchers": 67,
   "created_at": "2024-05-28T21:06:04Z",
-  "pushed_at": "2026-12-23T08:17:50Z",
+  "pushed_at": "2026-12-23T08:35:58Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/LMCache.png",
-  "radar_score": 75.49,
+  "radar_score": 75.5,
   "impact": 92.9,
-  "velocity": 63.99,
+  "velocity": 64.0,
   "health": 63.75,
-  "global_percentile": 50.43,
+  "global_percentile": 51.29,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
   "maturity": "Unknown",
   "stars_7d": 41,
-  "stars_30d": 270,
-  "stars_90d": 303,
+  "stars_30d": 274,
+  "stars_90d": 307,
   "star_growth_rate_7d": 5.857142857142857,
-  "star_growth_rate_30d": 9.0,
-  "star_growth_acceleration": 0.6507936507936507,
+  "star_growth_rate_30d": 9.133333333333333,
+  "star_growth_acceleration": 0.6412930135557873,
   "forks_7d": 41,
-  "forks_30d": 153,
+  "forks_30d": 157,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 407,
+  "snapshot_count": 408,
   "authenticity": {
-    "organic_confidence": 94.6,
+    "organic_confidence": 94.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +55,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.3,
         "weight": 0.22,
-        "detail": "2,332 forks for 12,679 stars (18.4%)."
+        "detail": "2,336 forks for 12,683 stars (18.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.8,
+        "score": 89.3,
         "weight": 0.24,
         "detail": "Largest 24h jump was 16 stars (3 forks, 2.0x the daily average)."
       },
@@ -71,7 +83,7 @@
         "label": "Issue engagement",
         "score": 92.8,
         "weight": 0.12,
-        "detail": "359 open issues for 12,679 stars (2.8%)."
+        "detail": "360 open issues for 12,683 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +95,8 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 16 stars (3 forks, 2.0x the daily average).",
-      "Issue engagement: 359 open issues for 12,679 stars (2.8%).",
-      "Fork-to-star ratio: 2,332 forks for 12,679 stars (18.4%)."
+      "Issue engagement: 360 open issues for 12,683 stars (2.8%).",
+      "Fork-to-star ratio: 2,336 forks for 12,683 stars (18.4%)."
     ],
     "red_flags": []
   }

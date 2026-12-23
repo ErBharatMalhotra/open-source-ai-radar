@@ -4,8 +4,14 @@
   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 129895,
+  "topics": [
+    "agent-skills",
+    "ai",
+    "anti-slop",
+    "design",
+    "slop"
+  ],
+  "stars": 129899,
   "forks": 7950,
   "open_issues": 36,
   "watchers": 219,
@@ -13,26 +19,26 @@
   "pushed_at": "2026-12-23T06:25:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/pbakaus.png",
-  "radar_score": 76.38,
-  "impact": 98.86,
-  "velocity": 63.57,
+  "radar_score": 76.4,
+  "impact": 98.87,
+  "velocity": 63.6,
   "health": 58.35,
   "global_percentile": 60.71,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
   "maturity": "Unknown",
-  "stars_7d": 3148,
-  "stars_30d": 15068,
-  "stars_90d": 16987,
-  "star_growth_rate_7d": 449.7142857142857,
-  "star_growth_rate_30d": 502.26666666666665,
-  "star_growth_acceleration": 0.8953695627441314,
-  "forks_7d": 192,
-  "forks_30d": 1101,
+  "stars_7d": 2927,
+  "stars_30d": 15199,
+  "stars_90d": 17030,
+  "star_growth_rate_7d": 418.14285714285717,
+  "star_growth_rate_30d": 506.6333333333333,
+  "star_growth_acceleration": 0.8253362533249369,
+  "forks_7d": 200,
+  "forks_30d": 1115,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 179,
+  "snapshot_count": 180,
   "authenticity": {
     "organic_confidence": 81.4,
     "verdict": "organic",
@@ -43,12 +49,12 @@
         "label": "Fork-to-star ratio",
         "score": 86.0,
         "weight": 0.22,
-        "detail": "7,936 forks for 129,768 stars (6.1%)."
+        "detail": "7,950 forks for 129,899 stars (6.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 96.2,
+        "score": 96.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 675 stars (53 forks, 1.4x the daily average)."
       },
@@ -69,9 +75,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 27.7,
+        "score": 27.8,
         "weight": 0.12,
-        "detail": "35 open issues for 129,768 stars (0.0%)."
+        "detail": "36 open issues for 129,899 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +88,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 7,936 forks for 129,768 stars (6.1%).",
+      "Fork-to-star ratio: 7,950 forks for 129,899 stars (6.1%).",
       "Burst pattern: Largest 24h jump was 675 stars (53 forks, 1.4x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 35 open issues for 129,768 stars (0.0%)."
+      "Issue engagement: 36 open issues for 129,899 stars (0.0%)."
     ]
   }
 }

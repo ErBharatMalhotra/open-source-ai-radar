@@ -4,7 +4,11 @@
   "description": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "claude-code",
+    "claude-code-system-prompts",
+    "system-prompts"
+  ],
   "stars": 13373,
   "forks": 2047,
   "open_issues": 5,
@@ -17,24 +21,24 @@
   "impact": 93.78,
   "velocity": 62.57,
   "health": 58.35,
-  "global_percentile": 37.57,
+  "global_percentile": 37.14,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
   "maturity": "Unknown",
-  "stars_7d": 42,
+  "stars_7d": 39,
   "stars_30d": 156,
-  "stars_90d": 258,
-  "star_growth_rate_7d": 6.0,
+  "stars_90d": 257,
+  "star_growth_rate_7d": 5.571428571428571,
   "star_growth_rate_30d": 5.379310344827586,
-  "star_growth_acceleration": 1.1153846153846154,
+  "star_growth_acceleration": 1.0357142857142856,
   "forks_7d": 1,
-  "forks_30d": 1,
+  "forks_30d": 4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 326,
+  "snapshot_count": 327,
   "authenticity": {
-    "organic_confidence": 84.0,
+    "organic_confidence": 83.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +47,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,044 forks for 13,373 stars (15.3%)."
+        "detail": "2,047 forks for 13,373 stars (15.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.2,
+        "score": 91.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (1 forks, 1.9x the daily average)."
       },
@@ -83,7 +87,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (1 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 2,044 forks for 13,373 stars (15.3%).",
+      "Fork-to-star ratio: 2,047 forks for 13,373 stars (15.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [

@@ -4,7 +4,11 @@
   "description": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "claude-code",
+    "claude-code-system-prompts",
+    "system-prompts"
+  ],
   "stars": 13375,
   "forks": 2047,
   "open_issues": 5,
@@ -13,26 +17,26 @@
   "pushed_at": "2026-12-23T04:12:19Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Piebald-AI.png",
-  "radar_score": 74.0,
-  "impact": 93.78,
-  "velocity": 62.57,
+  "radar_score": 74.02,
+  "impact": 93.81,
+  "velocity": 62.6,
   "health": 58.35,
-  "global_percentile": 37.14,
+  "global_percentile": 37.29,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
   "maturity": "Unknown",
-  "stars_7d": 39,
-  "stars_30d": 156,
-  "stars_90d": 257,
-  "star_growth_rate_7d": 5.571428571428571,
-  "star_growth_rate_30d": 5.379310344827586,
-  "star_growth_acceleration": 1.0357142857142856,
+  "stars_7d": 41,
+  "stars_30d": 158,
+  "stars_90d": 253,
+  "star_growth_rate_7d": 5.857142857142857,
+  "star_growth_rate_30d": 5.266666666666667,
+  "star_growth_acceleration": 1.1121157323688968,
   "forks_7d": 1,
   "forks_30d": 4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 327,
+  "snapshot_count": 328,
   "authenticity": {
     "organic_confidence": 83.9,
     "verdict": "organic",
@@ -43,7 +47,7 @@
         "label": "Fork-to-star ratio",
         "score": 98.9,
         "weight": 0.22,
-        "detail": "2,047 forks for 13,373 stars (15.3%)."
+        "detail": "2,047 forks for 13,375 stars (15.3%)."
       },
       {
         "key": "burst",
@@ -71,7 +75,7 @@
         "label": "Issue engagement",
         "score": 28.7,
         "weight": 0.12,
-        "detail": "5 open issues for 13,373 stars (0.0%)."
+        "detail": "5 open issues for 13,375 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +87,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (1 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 2,047 forks for 13,373 stars (15.3%).",
+      "Fork-to-star ratio: 2,047 forks for 13,375 stars (15.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 5 open issues for 13,373 stars (0.0%)."
+      "Issue engagement: 5 open issues for 13,375 stars (0.0%)."
     ]
   }
 }

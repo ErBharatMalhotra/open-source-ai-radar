@@ -4,20 +4,32 @@
   "description": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
+  "topics": [
+    "python",
+    "ssh-server",
+    "django",
+    "terminal",
+    "bastion-host",
+    "cyberark",
+    "teleport",
+    "pam",
+    "jumpserver",
+    "ai",
+    "codex"
+  ],
   "stars": 32181,
-  "forks": 5845,
+  "forks": 5846,
   "open_issues": 32,
   "watchers": 654,
   "created_at": "2014-07-04T03:54:59Z",
   "pushed_at": "2026-12-23T16:40:48Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jumpserver.png",
-  "radar_score": 73.6,
-  "impact": 97.75,
-  "velocity": 56.9,
+  "radar_score": 73.61,
+  "impact": 97.76,
+  "velocity": 56.91,
   "health": 58.35,
-  "global_percentile": 47.86,
+  "global_percentile": 34.43,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unified workspace to securely access SSH, RDP, Kubernetes, databases, websites, RemoteApp, VirtualApp, and more.",
@@ -26,15 +38,15 @@
   "stars_30d": 158,
   "stars_90d": 228,
   "star_growth_rate_7d": 5.428571428571429,
-  "star_growth_rate_30d": 5.448275862068965,
-  "star_growth_acceleration": 0.9963833634719712,
-  "forks_7d": 1,
-  "forks_30d": 19,
+  "star_growth_rate_30d": 5.266666666666667,
+  "star_growth_acceleration": 1.030741410488246,
+  "forks_7d": 2,
+  "forks_30d": 20,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 237,
+  "snapshot_count": 238,
   "authenticity": {
-    "organic_confidence": 81.0,
+    "organic_confidence": 82.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +55,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.4,
         "weight": 0.22,
-        "detail": "5,845 forks for 32,181 stars (18.2%)."
+        "detail": "5,846 forks for 32,181 stars (18.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 80.3,
+        "score": 85.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (2 forks, 2.6x the daily average)."
+        "detail": "Largest 24h jump was 12 stars (2 forks, 2.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,8 +94,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 14 stars (2 forks, 2.6x the daily average).",
-      "Fork-to-star ratio: 5,845 forks for 32,181 stars (18.2%).",
+      "Burst pattern: Largest 24h jump was 12 stars (2 forks, 2.3x the daily average).",
+      "Fork-to-star ratio: 5,846 forks for 32,181 stars (18.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [

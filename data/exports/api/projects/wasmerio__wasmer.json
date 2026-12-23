@@ -4,7 +4,18 @@
   "description": "\ud83d\ude80 Fast and lightweight sandboxes for your apps and AI agents",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "webassembly",
+    "wasm",
+    "wasi",
+    "emscripten",
+    "rust",
+    "windows",
+    "macos",
+    "linux",
+    "wasmer",
+    "wasix"
+  ],
   "stars": 21330,
   "forks": 1052,
   "open_issues": 143,
@@ -13,28 +24,28 @@
   "pushed_at": "2026-12-04T10:19:18Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/wasmerio.png",
-  "radar_score": 67.34,
-  "impact": 94.43,
+  "radar_score": 67.28,
+  "impact": 94.45,
   "velocity": 46.41,
-  "health": 53.28,
+  "health": 53.0,
   "global_percentile": 10.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "\ud83d\ude80 Fast and lightweight sandboxes for your apps and AI agents",
   "maturity": "Unknown",
-  "stars_7d": 25,
-  "stars_30d": 68,
-  "stars_90d": 102,
-  "star_growth_rate_7d": 3.5714285714285716,
-  "star_growth_rate_30d": 2.3448275862068964,
-  "star_growth_acceleration": 1.5231092436974791,
+  "stars_7d": 27,
+  "stars_30d": 70,
+  "stars_90d": 103,
+  "star_growth_rate_7d": 3.857142857142857,
+  "star_growth_rate_30d": 2.3333333333333335,
+  "star_growth_acceleration": 1.6530612244897958,
   "forks_7d": 1,
   "forks_30d": 10,
-  "days_since_last_push": 18,
-  "freshness_score": 0.835270211411272,
-  "snapshot_count": 142,
+  "days_since_last_push": 19,
+  "freshness_score": 0.8269591339433623,
+  "snapshot_count": 143,
   "authenticity": {
-    "organic_confidence": 75.6,
+    "organic_confidence": 75.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +54,14 @@
         "label": "Fork-to-star ratio",
         "score": 81.5,
         "weight": 0.22,
-        "detail": "1,052 forks for 21,328 stars (4.9%)."
+        "detail": "1,052 forks for 21,330 stars (4.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 69.5,
+        "score": 70.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (0 forks, 3.5x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (0 forks, 3.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +80,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 65.0,
+        "score": 65.1,
         "weight": 0.12,
-        "detail": "142 open issues for 21,328 stars (0.7%)."
+        "detail": "143 open issues for 21,330 stars (0.7%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +93,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,052 forks for 21,328 stars (4.9%).",
+      "Fork-to-star ratio: 1,052 forks for 21,330 stars (4.9%).",
       "Maintenance cadence: Last push 19 days ago."
     ],
     "red_flags": []

@@ -4,7 +4,11 @@
   "description": "MCP for xiaohongshu.com",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "mcp",
+    "mcp-server",
+    "xiaohongshu-mcp"
+  ],
   "stars": 17866,
   "forks": 2612,
   "open_issues": 50,
@@ -13,28 +17,28 @@
   "pushed_at": "2026-12-21T04:36:44Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/xpzouying.png",
-  "radar_score": 75.72,
-  "impact": 92.96,
-  "velocity": 65.11,
+  "radar_score": 75.74,
+  "impact": 93.0,
+  "velocity": 65.12,
   "health": 63.01,
-  "global_percentile": 64.57,
+  "global_percentile": 53.71,
   "category": "MCP",
   "sub_category": "",
   "summary": "MCP for xiaohongshu.com",
   "maturity": "Unknown",
   "stars_7d": 127,
   "stars_30d": 570,
-  "stars_90d": 773,
+  "stars_90d": 769,
   "star_growth_rate_7d": 18.142857142857142,
-  "star_growth_rate_30d": 19.655172413793103,
-  "star_growth_acceleration": 0.9230576441102757,
+  "star_growth_rate_30d": 19.0,
+  "star_growth_acceleration": 0.9548872180451128,
   "forks_7d": 20,
   "forks_30d": 59,
   "days_since_last_push": 2,
   "freshness_score": 0.9801986733067553,
-  "snapshot_count": 351,
+  "snapshot_count": 352,
   "authenticity": {
-    "organic_confidence": 86.2,
+    "organic_confidence": 86.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +52,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 87.8,
+        "score": 87.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 41 stars (2 forks, 2.1x the daily average)."
+        "detail": "Largest 24h jump was 41 stars (2 forks, 2.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,7 +86,7 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 41 stars (2 forks, 2.1x the daily average).",
+      "Burst pattern: Largest 24h jump was 41 stars (2 forks, 2.2x the daily average).",
       "Maintenance cadence: Last push 2 days ago.",
       "Fork-to-star ratio: 2,612 forks for 17,866 stars (14.6%)."
     ],

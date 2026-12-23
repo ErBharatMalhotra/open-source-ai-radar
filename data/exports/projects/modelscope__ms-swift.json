@@ -4,7 +4,26 @@
   "description": "ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang \u2014 from a single GPU to multi-node clusters.(AAAI 2025).",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llm",
+    "lora",
+    "sft",
+    "multimodal",
+    "peft",
+    "embedding",
+    "grpo",
+    "megatron",
+    "reranker",
+    "moe",
+    "deepseek",
+    "glm",
+    "qwen",
+    "jev",
+    "auto-research",
+    "muse-glimmer",
+    "opd",
+    "tinker"
+  ],
   "stars": 16360,
   "forks": 1899,
   "open_issues": 443,
@@ -13,18 +32,18 @@
   "pushed_at": "2026-12-23T16:56:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/modelscope.png",
-  "radar_score": 74.78,
-  "impact": 92.99,
-  "velocity": 61.83,
+  "radar_score": 74.79,
+  "impact": 93.03,
+  "velocity": 61.84,
   "health": 63.75,
-  "global_percentile": 56.71,
+  "global_percentile": 44.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
   "maturity": "Unknown",
   "stars_7d": 37,
   "stars_30d": 218,
-  "stars_90d": 256,
+  "stars_90d": 247,
   "star_growth_rate_7d": 5.285714285714286,
   "star_growth_rate_30d": 7.266666666666667,
   "star_growth_acceleration": 0.727391874180865,
@@ -32,7 +51,7 @@
   "forks_30d": 77,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 340,
+  "snapshot_count": 341,
   "authenticity": {
     "organic_confidence": 96.0,
     "verdict": "organic",
@@ -48,7 +67,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.9,
+        "score": 92.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 12 stars (3 forks, 1.7x the daily average)."
       },
@@ -69,9 +88,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 92.3,
+        "score": 92.4,
         "weight": 0.12,
-        "detail": "442 open issues for 16,360 stars (2.7%)."
+        "detail": "443 open issues for 16,360 stars (2.7%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +101,7 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 442 open issues for 16,360 stars (2.7%).",
+      "Issue engagement: 443 open issues for 16,360 stars (2.7%).",
       "Burst pattern: Largest 24h jump was 12 stars (3 forks, 1.7x the daily average).",
       "Fork-to-star ratio: 1,899 forks for 16,360 stars (11.6%)."
     ],

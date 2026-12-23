@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:15:37.731131+00:00",
+  "generated_at": "2026-12-23T19:58:51.624507+00:00",
   "overall_status": "warning",
   "checks": [
     {
@@ -7,34 +7,34 @@
       "status": "healthy",
       "last_snapshot": "2026-12-23T17:15:18.163549+00:00",
       "last_score": "2026-12-23T17:15:18.666440+00:00",
-      "last_discovery": "2026-12-23T08:37:31.424860+00:00",
+      "last_discovery": "2026-12-23T19:58:25.275391+00:00",
       "issues": []
     },
     {
       "name": "Snapshot Coverage",
       "status": "warning",
-      "total_repos": 11569,
+      "total_repos": 11645,
       "snapshotted": 2212,
-      "coverage_pct": 19.1,
+      "coverage_pct": 19.0,
       "issues": [
-        "Only 19.1% of repos have snapshots"
+        "Only 19.0% of repos have snapshots"
       ]
     },
     {
       "name": "Scoring Coverage",
       "status": "warning",
-      "total_repos": 11569,
+      "total_repos": 11645,
       "scored": 700,
-      "coverage_pct": 6.1,
+      "coverage_pct": 6.0,
       "issues": [
-        "Only 6.1% of repos have scores"
+        "Only 6.0% of repos have scores"
       ]
     },
     {
       "name": "Category Coverage",
       "status": "healthy",
-      "total_repos": 11569,
-      "classified": 11569,
+      "total_repos": 11645,
+      "classified": 11645,
       "coverage_pct": 100.0,
       "issues": []
     },
@@ -42,23 +42,23 @@
       "name": "Database Health",
       "status": "healthy",
       "table_sizes": {
-        "repositories": 11569,
-        "snapshots": 313052,
-        "scores": 305200,
-        "growth_metrics": 305181,
-        "ai_analysis": 11569
+        "repositories": 11645,
+        "snapshots": 313050,
+        "scores": 303800,
+        "growth_metrics": 303781,
+        "ai_analysis": 11645
       },
       "issues": []
     },
     {
       "name": "Processing Stats",
       "status": "warning",
-      "total_repos": 11569,
+      "total_repos": 11645,
       "processed": 2214,
-      "unprocessed": 9355,
+      "unprocessed": 9431,
       "last_run": "2026-12-23T17:15:19.048461+00:00",
       "issues": [
-        "Only 19.1% of repos have processing signatures"
+        "Only 19.0% of repos have processing signatures"
       ]
     }
   ]

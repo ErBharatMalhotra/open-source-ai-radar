@@ -4,37 +4,41 @@
   "description": "GitHub's official MCP Server",
   "language": "Go",
   "license": "MIT",
-  "topics": [],
-  "stars": 35511,
-  "forks": 5620,
-  "open_issues": 276,
+  "topics": [
+    "github",
+    "mcp",
+    "mcp-server"
+  ],
+  "stars": 35513,
+  "forks": 5623,
+  "open_issues": 273,
   "watchers": 428,
   "created_at": "2025-03-04T16:42:04Z",
-  "pushed_at": "2026-12-24T07:03:24Z",
+  "pushed_at": "2026-12-24T12:53:20Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/github.png",
   "radar_score": 79.02,
   "impact": 97.85,
-  "velocity": 68.42,
+  "velocity": 68.41,
   "health": 63.75,
   "global_percentile": 87.71,
   "category": "MCP",
   "sub_category": "server",
   "summary": "GitHub's official MCP Server",
   "maturity": "Unknown",
-  "stars_7d": 195,
-  "stars_30d": 830,
-  "stars_90d": 938,
-  "star_growth_rate_7d": 27.857142857142858,
-  "star_growth_rate_30d": 27.666666666666668,
-  "star_growth_acceleration": 1.0068846815834767,
-  "forks_7d": 58,
+  "stars_7d": 199,
+  "stars_30d": 818,
+  "stars_90d": 941,
+  "star_growth_rate_7d": 28.428571428571427,
+  "star_growth_rate_30d": 27.266666666666666,
+  "star_growth_acceleration": 1.0426126440796368,
+  "forks_7d": 62,
   "forks_30d": 210,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 441,
+  "snapshot_count": 442,
   "authenticity": {
-    "organic_confidence": 90.2,
+    "organic_confidence": 90.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +47,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.8,
         "weight": 0.22,
-        "detail": "5,619 forks for 35,509 stars (15.8%)."
+        "detail": "5,623 forks for 35,513 stars (15.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.1,
+        "score": 88.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 55 stars (2 forks, 2.1x the daily average)."
       },
@@ -69,9 +73,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 68.3,
+        "score": 68.1,
         "weight": 0.12,
-        "detail": "276 open issues for 35,509 stars (0.8%)."
+        "detail": "273 open issues for 35,513 stars (0.8%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +87,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 55 stars (2 forks, 2.1x the daily average).",
-      "Fork-to-star ratio: 5,619 forks for 35,509 stars (15.8%).",
+      "Fork-to-star ratio: 5,623 forks for 35,513 stars (15.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

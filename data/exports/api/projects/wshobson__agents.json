@@ -4,37 +4,58 @@
   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 44078,
-  "forks": 4658,
-  "open_issues": 6,
+  "topics": [
+    "anthropic",
+    "agent-skills",
+    "agentic-ai",
+    "ai-agents",
+    "cursor",
+    "cursor-rules",
+    "mcp",
+    "multi-agent",
+    "opencode",
+    "claude-code",
+    "antigravity",
+    "claude",
+    "claude-skills",
+    "subagents",
+    "codex",
+    "claude-code-marketplace",
+    "claude-code-plugin",
+    "github-copilot",
+    "pi-coding-agent",
+    "coding-agents"
+  ],
+  "stars": 44083,
+  "forks": 4657,
+  "open_issues": 5,
   "watchers": 312,
   "created_at": "2025-07-24T23:28:14Z",
-  "pushed_at": "2026-12-24T02:51:31Z",
+  "pushed_at": "2026-12-24T13:24:43Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/wshobson.png",
-  "radar_score": 75.36,
+  "radar_score": 75.21,
   "impact": 98.01,
-  "velocity": 61.61,
+  "velocity": 61.2,
   "health": 58.35,
-  "global_percentile": 48.43,
+  "global_percentile": 47.57,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
   "maturity": "Unknown",
-  "stars_7d": 273,
-  "stars_30d": 1263,
-  "stars_90d": 1427,
-  "star_growth_rate_7d": 39.0,
-  "star_growth_rate_30d": 42.1,
-  "star_growth_acceleration": 0.9263657957244655,
+  "stars_7d": 282,
+  "stars_30d": 1242,
+  "stars_90d": 1425,
+  "star_growth_rate_7d": 40.285714285714285,
+  "star_growth_rate_30d": 41.4,
+  "star_growth_acceleration": 0.9730848861283644,
   "forks_7d": 20,
-  "forks_30d": 130,
+  "forks_30d": 123,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 432,
+  "snapshot_count": 433,
   "authenticity": {
-    "organic_confidence": 78.6,
+    "organic_confidence": 78.4,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "4,657 forks for 44,074 stars (10.6%)."
+        "detail": "4,657 forks for 44,083 stars (10.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.1,
+        "score": 76.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 120 stars (12 forks, 2.9x the daily average)."
       },
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 26.4,
+        "score": 26.1,
         "weight": 0.12,
-        "detail": "6 open issues for 44,074 stars (0.0%)."
+        "detail": "5 open issues for 44,083 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +104,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 120 stars (12 forks, 2.9x the daily average).",
-      "Fork-to-star ratio: 4,657 forks for 44,074 stars (10.6%).",
+      "Fork-to-star ratio: 4,657 forks for 44,083 stars (10.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 6 open issues for 44,074 stars (0.0%)."
+      "Issue engagement: 5 open issues for 44,083 stars (0.0%)."
     ]
   }
 }

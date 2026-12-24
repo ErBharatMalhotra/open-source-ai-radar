@@ -4,9 +4,30 @@
   "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "language": "C",
   "license": "MIT",
-  "topics": [],
-  "stars": 50335,
-  "forks": 4180,
+  "topics": [
+    "claude-code",
+    "code-analysis",
+    "code-intelligence",
+    "developer-tools",
+    "knowledge-graph",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sqlite",
+    "tree-sitter",
+    "codex",
+    "cursor",
+    "windsurf",
+    "aider",
+    "gemini-cli",
+    "graph-visualization",
+    "kilocode",
+    "opencode",
+    "ast",
+    "cypher"
+  ],
+  "stars": 50344,
+  "forks": 4182,
   "open_issues": 468,
   "watchers": 164,
   "created_at": "2026-02-24T22:01:00Z",
@@ -22,19 +43,19 @@
   "sub_category": "tool",
   "summary": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
   "maturity": "Unknown",
-  "stars_7d": 248,
-  "stars_30d": 1270,
-  "stars_90d": 1489,
-  "star_growth_rate_7d": 35.42857142857143,
-  "star_growth_rate_30d": 42.333333333333336,
-  "star_growth_acceleration": 0.8368953880764904,
-  "forks_7d": 12,
-  "forks_30d": 102,
+  "stars_7d": 268,
+  "stars_30d": 1265,
+  "stars_90d": 1486,
+  "star_growth_rate_7d": 38.285714285714285,
+  "star_growth_rate_30d": 42.166666666666664,
+  "star_growth_acceleration": 0.9079616036137775,
+  "forks_7d": 14,
+  "forks_30d": 104,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 449,
+  "snapshot_count": 450,
   "authenticity": {
-    "organic_confidence": 90.5,
+    "organic_confidence": 90.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 93.9,
         "weight": 0.22,
-        "detail": "4,180 forks for 50,324 stars (8.3%)."
+        "detail": "4,182 forks for 50,344 stars (8.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.4,
+        "score": 92.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 72 stars (9 forks, 1.8x the daily average)."
       },
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 72.8,
+        "score": 72.9,
         "weight": 0.12,
-        "detail": "466 open issues for 50,324 stars (0.9%)."
+        "detail": "468 open issues for 50,344 stars (0.9%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +104,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 72 stars (9 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 4,180 forks for 50,324 stars (8.3%).",
+      "Fork-to-star ratio: 4,182 forks for 50,344 stars (8.3%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

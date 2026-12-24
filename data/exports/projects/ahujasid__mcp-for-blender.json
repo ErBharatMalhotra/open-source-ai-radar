@@ -4,51 +4,63 @@
   "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
   "language": "Python",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 41044,
-  "forks": 3881,
-  "open_issues": 34,
-  "watchers": 229,
+  "topics": [
+    "3d-modeling",
+    "ai",
+    "blender",
+    "blender-addon",
+    "claude",
+    "generative-ai",
+    "llm",
+    "mcp",
+    "model-context-protocol",
+    "python",
+    "blender-mcp"
+  ],
+  "stars": 41093,
+  "forks": 3887,
+  "open_issues": 33,
+  "watchers": 230,
   "created_at": "2025-03-07T09:58:58Z",
   "pushed_at": "2026-12-21T11:01:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ahujasid.png",
-  "radar_score": 75.48,
-  "impact": 97.52,
-  "velocity": 63.06,
-  "health": 57.61,
-  "global_percentile": 49.86,
+  "radar_score": 75.38,
+  "impact": 97.53,
+  "velocity": 63.02,
+  "health": 57.25,
+  "global_percentile": 49.43,
   "category": "MCP",
   "sub_category": "integration",
   "summary": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
   "maturity": "Unknown",
-  "stars_7d": 1608,
-  "stars_30d": 5581,
-  "stars_90d": 6010,
-  "star_growth_rate_7d": 229.71428571428572,
-  "star_growth_rate_30d": 186.03333333333333,
-  "star_growth_acceleration": 1.2348017508383036,
-  "forks_7d": 198,
-  "forks_30d": 626,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 346,
+  "stars_7d": 1690,
+  "stars_30d": 5583,
+  "stars_90d": 6057,
+  "star_growth_rate_7d": 241.42857142857142,
+  "star_growth_rate_30d": 186.1,
+  "star_growth_acceleration": 1.2973055960697013,
+  "forks_7d": 207,
+  "forks_30d": 624,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 347,
   "authenticity": {
-    "organic_confidence": 86.5,
+    "organic_confidence": 86.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 98.0,
+        "score": 98.1,
         "weight": 0.22,
-        "detail": "3,878 forks for 41,011 stars (9.5%)."
+        "detail": "3,887 forks for 41,093 stars (9.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 97.5,
+        "score": 97.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 227 stars (42 forks, 1.2x the daily average)."
       },
@@ -69,25 +81,25 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 33.3,
+        "score": 33.0,
         "weight": 0.12,
-        "detail": "34 open issues for 41,011 stars (0.1%)."
+        "detail": "33 open issues for 41,093 stars (0.1%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 227 stars (42 forks, 1.2x the daily average).",
-      "Fork-to-star ratio: 3,878 forks for 41,011 stars (9.5%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 3,887 forks for 41,093 stars (9.5%)."
     ],
     "red_flags": [
-      "Issue engagement: 34 open issues for 41,011 stars (0.1%)."
+      "Issue engagement: 33 open issues for 41,093 stars (0.1%)."
     ]
   }
 }

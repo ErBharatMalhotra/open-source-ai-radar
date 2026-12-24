@@ -4,17 +4,36 @@
   "description": "ModelScope's open-source LLM training framework: fine-tune and post-train 1000+ LLMs, multimodal and MoE models with SFT, LoRA, RLHF, GRPO and agentic RL on Megatron, Transformers, vLLM or SGLang \u2014 from a single GPU to multi-node clusters.(AAAI 2025).",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 16363,
-  "forks": 1901,
-  "open_issues": 442,
+  "topics": [
+    "llm",
+    "lora",
+    "sft",
+    "multimodal",
+    "peft",
+    "embedding",
+    "grpo",
+    "megatron",
+    "reranker",
+    "moe",
+    "deepseek",
+    "glm",
+    "qwen",
+    "jev",
+    "auto-research",
+    "muse-glimmer",
+    "opd",
+    "tinker"
+  ],
+  "stars": 16364,
+  "forks": 1900,
+  "open_issues": 438,
   "watchers": 53,
   "created_at": "2023-08-01T15:06:39Z",
-  "pushed_at": "2026-12-24T07:09:52Z",
+  "pushed_at": "2026-12-24T11:48:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/modelscope.png",
-  "radar_score": 74.79,
-  "impact": 93.03,
+  "radar_score": 74.8,
+  "impact": 93.05,
   "velocity": 61.84,
   "health": 63.75,
   "global_percentile": 44.0,
@@ -23,18 +42,18 @@
   "summary": "Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3, Gemma4, Llava, Phi4, ...) (AAAI 2025).",
   "maturity": "Unknown",
   "stars_7d": 37,
-  "stars_30d": 218,
-  "stars_90d": 247,
+  "stars_30d": 214,
+  "stars_90d": 249,
   "star_growth_rate_7d": 5.285714285714286,
-  "star_growth_rate_30d": 7.266666666666667,
-  "star_growth_acceleration": 0.727391874180865,
-  "forks_7d": 18,
-  "forks_30d": 77,
+  "star_growth_rate_30d": 7.133333333333334,
+  "star_growth_acceleration": 0.7409879839786381,
+  "forks_7d": 15,
+  "forks_30d": 75,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 341,
+  "snapshot_count": 342,
   "authenticity": {
-    "organic_confidence": 95.9,
+    "organic_confidence": 95.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +62,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "1,899 forks for 16,360 stars (11.6%)."
+        "detail": "1,900 forks for 16,364 stars (11.6%)."
       },
       {
         "key": "burst",
@@ -69,9 +88,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 92.4,
+        "score": 92.3,
         "weight": 0.12,
-        "detail": "443 open issues for 16,360 stars (2.7%)."
+        "detail": "438 open issues for 16,364 stars (2.7%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +101,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 443 open issues for 16,360 stars (2.7%).",
+      "Issue engagement: 438 open issues for 16,364 stars (2.7%).",
       "Burst pattern: Largest 24h jump was 12 stars (3 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 1,899 forks for 16,360 stars (11.6%)."
+      "Fork-to-star ratio: 1,900 forks for 16,364 stars (11.6%)."
     ],
     "red_flags": []
   }

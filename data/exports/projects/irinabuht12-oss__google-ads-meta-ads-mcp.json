@@ -4,74 +4,95 @@
   "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "language": null,
   "license": "MIT",
-  "topics": [],
-  "stars": 9847,
-  "forks": 379,
+  "topics": [
+    "advertising",
+    "chatgpt",
+    "claude",
+    "cursor",
+    "facebook-ads",
+    "ga4",
+    "google-ads",
+    "google-analytics",
+    "mcp",
+    "mcp-server",
+    "meta-ads",
+    "model-context-protocol",
+    "n8n",
+    "google-ads-mcp",
+    "meta-ads-mcp",
+    "facebook-ads-mcp",
+    "google-analytics-mcp",
+    "remote-mcp",
+    "google-ads-mcp-server",
+    "meta-ads-mcp-server"
+  ],
+  "stars": 9846,
+  "forks": 380,
   "open_issues": 1,
   "watchers": 5,
   "created_at": "2026-04-06T04:41:14Z",
   "pushed_at": "2026-10-27T08:57:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/irinabuht12-oss.png",
-  "radar_score": 58.9,
-  "impact": 81.03,
-  "velocity": 47.52,
+  "radar_score": 58.99,
+  "impact": 81.18,
+  "velocity": 47.59,
   "health": 39.43,
-  "global_percentile": 1.86,
+  "global_percentile": 0.57,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.",
   "maturity": "Unknown",
-  "stars_7d": 100,
-  "stars_30d": 1526,
-  "stars_90d": 5416,
-  "star_growth_rate_7d": 33.333333333333336,
-  "star_growth_rate_30d": 50.86666666666667,
-  "star_growth_acceleration": 0.6553079947575361,
-  "forks_7d": 2,
-  "forks_30d": 11,
+  "stars_7d": 101,
+  "stars_30d": 1512,
+  "stars_90d": 5417,
+  "star_growth_rate_7d": 33.666666666666664,
+  "star_growth_rate_30d": 54.0,
+  "star_growth_acceleration": 0.6234567901234568,
+  "forks_7d": 3,
+  "forks_30d": 8,
   "days_since_last_push": 57,
   "freshness_score": 0.5655254386995371,
-  "snapshot_count": 52,
+  "snapshot_count": 53,
   "authenticity": {
-    "organic_confidence": 74.4,
+    "organic_confidence": 79.5,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
-        "score": 74.3,
+        "score": 74.4,
         "weight": 0.22,
-        "detail": "379 forks for 9,847 stars (3.8%)."
+        "detail": "380 forks for 9,846 stars (3.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 96.9,
+        "score": 96.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 71 stars (0 forks, 1.3x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 85.7,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+101 stars vs +3 forks this week (expected ~4 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 96.9,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 0.62x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 26.0,
         "weight": 0.12,
-        "detail": "1 open issues for 9,847 stars (0.0%)."
+        "detail": "1 open issues for 9,846 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -83,10 +104,11 @@
     ],
     "reasons": [
       "Maintenance cadence: Last push 57 days ago.",
+      "Star/fork velocity alignment: +101 stars vs +3 forks this week (expected ~4 forks).",
       "Burst pattern: Largest 24h jump was 71 stars (0 forks, 1.3x the daily average)."
     ],
     "red_flags": [
-      "Issue engagement: 1 open issues for 9,847 stars (0.0%)."
+      "Issue engagement: 1 open issues for 9,846 stars (0.0%)."
     ]
   }
 }

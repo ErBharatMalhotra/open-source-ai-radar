@@ -1,16 +1,33 @@
 {
-  "detected_at": "2026-12-24T00:09:26.993910+00:00",
-  "total_anomalies": 0,
+  "detected_at": "2026-12-24T05:20:46.524352+00:00",
+  "total_anomalies": 1,
   "by_type": {
     "star_spikes": 0,
     "fork_spikes": 0,
-    "score_jumps": 0,
+    "score_jumps": 1,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
   "star_spikes": [],
   "fork_spikes": [],
-  "score_jumps": [],
+  "score_jumps": [
+    {
+      "repo_full_name": "GreyDGL/PentestGPT",
+      "stars": 17084,
+      "language": "Python",
+      "url": "https://github.com/GreyDGL/PentestGPT",
+      "metric": "radar_score",
+      "previous_score": 65.7,
+      "current_score": 76.0,
+      "change": 10.3,
+      "direction": "up",
+      "cause": "Impact surge, Velocity acceleration, Health improvement",
+      "impact": 95.8,
+      "velocity": 62.1,
+      "health": 63.8,
+      "anomaly_type": "score_jumps"
+    }
+  ],
   "velocity_anomalies": [],
   "health_drops": []
 }

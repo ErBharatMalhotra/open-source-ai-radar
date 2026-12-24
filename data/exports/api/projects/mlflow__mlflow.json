@@ -4,53 +4,74 @@
   "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 29407,
-  "forks": 6796,
-  "open_issues": 1012,
-  "watchers": 372,
+  "topics": [
+    "machine-learning",
+    "ai",
+    "mlflow",
+    "apache-spark",
+    "model-management",
+    "agentops",
+    "agents",
+    "evaluation",
+    "langchain",
+    "llm-evaluation",
+    "llmops",
+    "observability",
+    "open-source",
+    "openai",
+    "prompt-engineering",
+    "ai-governance",
+    "mlops",
+    "llm-observability",
+    "self-hosted",
+    "tracing"
+  ],
+  "stars": 29680,
+  "forks": 6811,
+  "open_issues": 1015,
+  "watchers": 373,
   "created_at": "2018-06-05T16:05:58Z",
-  "pushed_at": "2026-12-23T23:01:13Z",
+  "pushed_at": "2026-12-24T05:05:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mlflow.png",
-  "radar_score": 76.92,
-  "impact": 97.43,
-  "velocity": 62.9,
+  "radar_score": 76.95,
+  "impact": 97.47,
+  "velocity": 62.92,
   "health": 63.75,
-  "global_percentile": 67.71,
+  "global_percentile": 66.71,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
   "maturity": "Unknown",
-  "stars_7d": 145,
-  "stars_30d": 452,
-  "stars_90d": 512,
-  "star_growth_rate_7d": 20.714285714285715,
-  "star_growth_rate_30d": 15.066666666666666,
-  "star_growth_acceleration": 1.374841972187105,
-  "forks_7d": 43,
-  "forks_30d": 144,
+  "stars_7d": 429,
+  "stars_30d": 741,
+  "stars_90d": 804,
+  "star_growth_rate_7d": 61.285714285714285,
+  "star_growth_rate_30d": 24.7,
+  "star_growth_acceleration": 2.481203007518797,
+  "forks_7d": 60,
+  "forks_30d": 160,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 433,
+  "snapshot_count": 434,
   "authenticity": {
-    "organic_confidence": 87.6,
-    "verdict": "organic",
-    "label": "High Confidence",
+    "organic_confidence": 69.8,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 97.4,
         "weight": 0.22,
-        "detail": "6,792 forks for 29,386 stars (23.1%)."
+        "detail": "6,811 forks for 29,680 stars (22.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 69.8,
+        "score": 19.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 51 stars (20 forks, 3.4x the daily average)."
+        "detail": "Largest 24h jump was 305 stars (20 forks, 12.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 94.8,
+        "score": 94.7,
         "weight": 0.12,
-        "detail": "1,012 open issues for 29,386 stars (3.4%)."
+        "detail": "1,015 open issues for 29,680 stars (3.4%)."
       },
       {
         "key": "maintenance",
@@ -82,10 +103,12 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 1,012 open issues for 29,386 stars (3.4%).",
-      "Fork-to-star ratio: 6,792 forks for 29,386 stars (23.1%).",
+      "Issue engagement: 1,015 open issues for 29,680 stars (3.4%).",
+      "Fork-to-star ratio: 6,811 forks for 29,680 stars (22.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Burst pattern: Largest 24h jump was 305 stars (20 forks, 12.4x the daily average)."
+    ]
   }
 }

@@ -4,38 +4,59 @@
   "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
-  "stars": 18176,
-  "forks": 1524,
-  "open_issues": 5,
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "ffi",
+    "mcp",
+    "migration",
+    "napi",
+    "performance",
+    "pyo3",
+    "rust",
+    "code-migration",
+    "porting",
+    "rewrite",
+    "cli",
+    "golang",
+    "java",
+    "javascript",
+    "python",
+    "typescript",
+    "rea"
+  ],
+  "stars": 18195,
+  "forks": 1527,
+  "open_issues": 8,
   "watchers": 49,
   "created_at": "2026-11-16T12:10:36Z",
   "pushed_at": "2026-12-23T19:04:31Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/erkamyaman.png",
-  "radar_score": 75.66,
-  "impact": 92.82,
-  "velocity": 68.42,
+  "radar_score": 76.47,
+  "impact": 92.84,
+  "velocity": 70.7,
   "health": 58.35,
-  "global_percentile": 52.86,
+  "global_percentile": 60.29,
   "category": "AI Coding Tools",
   "sub_category": "",
   "summary": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
   "maturity": "Unknown",
-  "stars_7d": 1243,
-  "stars_30d": 10200,
-  "stars_90d": 10541,
-  "star_growth_rate_7d": 177.57142857142858,
-  "star_growth_rate_30d": 340.0,
-  "star_growth_acceleration": 0.5222689075630252,
-  "forks_7d": 85,
-  "forks_30d": 885,
+  "stars_7d": 1182,
+  "stars_30d": 10031,
+  "stars_90d": 10562,
+  "star_growth_rate_7d": 168.85714285714286,
+  "star_growth_rate_30d": 334.3666666666667,
+  "star_growth_acceleration": 0.5050059102496547,
+  "forks_7d": 90,
+  "forks_30d": 868,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 68,
+  "snapshot_count": 69,
   "why_trending": "Strong momentum with 1349 new stars this week. Above-average growth velocity. High developer adoption with 100 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 82.3,
+    "organic_confidence": 82.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +65,12 @@
         "label": "Fork-to-star ratio",
         "score": 94.2,
         "weight": 0.22,
-        "detail": "1,524 forks for 18,174 stars (8.4%)."
+        "detail": "1,527 forks for 18,195 stars (8.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.7,
+        "score": 91.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 560 stars (46 forks, 1.8x the daily average)."
       },
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 26.7,
+        "score": 29.4,
         "weight": 0.12,
-        "detail": "3 open issues for 18,174 stars (0.0%)."
+        "detail": "8 open issues for 18,195 stars (0.0%)."
       },
       {
         "key": "maintenance",
@@ -84,11 +105,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 560 stars (46 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 1,524 forks for 18,174 stars (8.4%).",
+      "Fork-to-star ratio: 1,527 forks for 18,195 stars (8.4%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 3 open issues for 18,174 stars (0.0%)."
+      "Issue engagement: 8 open issues for 18,195 stars (0.0%)."
     ]
   }
 }

@@ -4,7 +4,14 @@
   "description": "Modern embedded framework, using Rust and async.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "async",
+    "embedded",
+    "executor",
+    "rust",
+    "hal",
+    "drivers"
+  ],
   "stars": 10258,
   "forks": 1802,
   "open_issues": 291,
@@ -13,28 +20,28 @@
   "pushed_at": "2026-12-23T22:06:55Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/embassy-rs.png",
-  "radar_score": 71.97,
-  "impact": 91.5,
-  "velocity": 55.79,
-  "health": 63.38,
-  "global_percentile": 37.86,
+  "radar_score": 72.1,
+  "impact": 91.57,
+  "velocity": 55.8,
+  "health": 63.75,
+  "global_percentile": 24.71,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Modern embedded framework, using Rust and async.",
   "maturity": "Unknown",
-  "stars_7d": 23,
-  "stars_30d": 111,
-  "stars_90d": 285,
-  "star_growth_rate_7d": 4.6,
-  "star_growth_rate_30d": 4.111111111111111,
-  "star_growth_acceleration": 1.118918918918919,
+  "stars_7d": 22,
+  "stars_30d": 110,
+  "stars_90d": 284,
+  "star_growth_rate_7d": 3.6666666666666665,
+  "star_growth_rate_30d": 3.9285714285714284,
+  "star_growth_acceleration": 0.9333333333333333,
   "forks_7d": 7,
   "forks_30d": 40,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 253,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 254,
   "authenticity": {
-    "organic_confidence": 98.0,
+    "organic_confidence": 98.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,7 +55,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 100.0,
+        "score": 99.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
       },
@@ -76,15 +83,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Issue engagement: 291 open issues for 10,258 stars (2.8%).",
       "Fork-to-star ratio: 1,802 forks for 10,258 stars (17.6%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Burst pattern: Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
     ],
     "red_flags": []
   }

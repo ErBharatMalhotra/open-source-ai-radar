@@ -4,37 +4,44 @@
   "description": "Deterministic testing tools for MCP servers",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 11551,
+  "topics": [
+    "tool",
+    "debug",
+    "mcp",
+    "cli",
+    "tui",
+    "web"
+  ],
+  "stars": 11554,
   "forks": 1621,
-  "open_issues": 15,
+  "open_issues": 23,
   "watchers": 69,
   "created_at": "2024-10-03T21:47:42Z",
-  "pushed_at": "2026-12-23T21:35:48Z",
+  "pushed_at": "2026-12-24T05:09:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/modelcontextprotocol.png",
-  "radar_score": 73.0,
-  "impact": 92.26,
-  "velocity": 59.75,
+  "radar_score": 73.25,
+  "impact": 92.31,
+  "velocity": 60.39,
   "health": 60.75,
-  "global_percentile": 44.57,
+  "global_percentile": 31.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Deterministic testing tools for MCP servers",
   "maturity": "Unknown",
-  "stars_7d": 34,
-  "stars_30d": 202,
-  "stars_90d": 340,
-  "star_growth_rate_7d": 6.8,
-  "star_growth_rate_30d": 6.9655172413793105,
-  "star_growth_acceleration": 0.9762376237623762,
+  "stars_7d": 37,
+  "stars_30d": 205,
+  "stars_90d": 339,
+  "star_growth_rate_7d": 6.166666666666667,
+  "star_growth_rate_30d": 6.833333333333333,
+  "star_growth_acceleration": 0.902439024390244,
   "forks_7d": 5,
   "forks_30d": 35,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 325,
+  "snapshot_count": 326,
   "authenticity": {
-    "organic_confidence": 86.8,
+    "organic_confidence": 87.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.2,
         "weight": 0.22,
-        "detail": "1,621 forks for 11,551 stars (14.0%)."
+        "detail": "1,621 forks for 11,554 stars (14.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.9,
+        "score": 93.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 11 stars (2 forks, 1.6x the daily average)."
       },
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 38.9,
+        "score": 44.9,
         "weight": 0.12,
-        "detail": "16 open issues for 11,551 stars (0.1%)."
+        "detail": "23 open issues for 11,554 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -83,11 +90,9 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 11 stars (2 forks, 1.6x the daily average).",
-      "Fork-to-star ratio: 1,621 forks for 11,551 stars (14.0%).",
+      "Fork-to-star ratio: 1,621 forks for 11,554 stars (14.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": [
-      "Issue engagement: 16 open issues for 11,551 stars (0.1%)."
-    ]
+    "red_flags": []
   }
 }

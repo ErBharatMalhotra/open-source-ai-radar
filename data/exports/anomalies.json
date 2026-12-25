@@ -1,31 +1,30 @@
 {
-  "detected_at": "2026-12-25T00:19:25.317751+00:00",
+  "detected_at": "2026-12-25T05:28:10.980967+00:00",
   "total_anomalies": 1,
   "by_type": {
-    "star_spikes": 0,
-    "fork_spikes": 1,
+    "star_spikes": 1,
+    "fork_spikes": 0,
     "score_jumps": 0,
     "velocity_anomalies": 0,
     "health_drops": 0
   },
-  "star_spikes": [],
-  "fork_spikes": [
+  "star_spikes": [
     {
-      "repo_full_name": "gary23w/f-ck_data_brokers",
-      "stars": 11714,
-      "forks": 853,
-      "language": "Python",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "radar_score": 77.73,
-      "metric": "forks",
-      "current_rate": 12.6,
-      "normal_rate": 2.9,
-      "deviation": 4.3,
-      "forks_7d": 88,
-      "forks_30d": 88,
-      "anomaly_type": "fork_spikes"
+      "repo_full_name": "kyrolabs/awesome-langchain",
+      "stars": 9625,
+      "language": null,
+      "url": "https://github.com/kyrolabs/awesome-langchain",
+      "radar_score": 65.97,
+      "metric": "stars",
+      "current_rate": 2.8,
+      "normal_rate": 0.8,
+      "deviation": 3.6,
+      "stars_7d": 11,
+      "stars_30d": 22,
+      "anomaly_type": "star_spikes"
     }
   ],
+  "fork_spikes": [],
   "score_jumps": [],
   "velocity_anomalies": [],
   "health_drops": []

@@ -4,7 +4,28 @@
   "description": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "claude-code",
+    "reliability",
+    "agent-reliability",
+    "hooks",
+    "agent-failure",
+    "ai-agent",
+    "codex",
+    "llm",
+    "llm-failures",
+    "npm-package",
+    "agent-harness",
+    "agent-observability",
+    "agent-tracing",
+    "enforcement",
+    "evals",
+    "guardrails",
+    "hermes",
+    "llm-observability",
+    "observability",
+    "openclaw"
+  ],
   "stars": 10569,
   "forks": 595,
   "open_issues": 31,
@@ -13,28 +34,28 @@
   "pushed_at": "2026-12-23T05:57:32Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/FailproofAI.png",
-  "radar_score": 72.38,
-  "impact": 84.55,
-  "velocity": 66.77,
-  "health": 60.75,
-  "global_percentile": 26.14,
+  "radar_score": 72.3,
+  "impact": 84.59,
+  "velocity": 66.76,
+  "health": 60.38,
+  "global_percentile": 27.14,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.  ",
   "maturity": "Unknown",
-  "stars_7d": 0,
-  "stars_30d": 465,
-  "stars_90d": 5405,
-  "star_growth_rate_7d": 0.0,
-  "star_growth_rate_30d": 15.5,
-  "star_growth_acceleration": 0.0,
-  "forks_7d": 2,
-  "forks_30d": 16,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 79,
+  "stars_7d": -7,
+  "stars_30d": 390,
+  "stars_90d": 5398,
+  "star_growth_rate_7d": -1.0,
+  "star_growth_rate_30d": 13.448275862068966,
+  "star_growth_acceleration": -0.07435897435897436,
+  "forks_7d": 1,
+  "forks_30d": 14,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 80,
   "authenticity": {
-    "organic_confidence": 64.6,
+    "organic_confidence": 63.8,
     "verdict": "mixed",
     "label": "Mixed Signals",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 84.3,
         "weight": 0.22,
-        "detail": "596 forks for 10,569 stars (5.6%)."
+        "detail": "595 forks for 10,569 stars (5.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 39.7,
+        "score": 37.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 96 stars (0 forks, 6.9x the daily average)."
+        "detail": "Largest 24h jump was 96 stars (0 forks, 7.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,11 +103,11 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 596 forks for 10,569 stars (5.6%).",
+      "Fork-to-star ratio: 595 forks for 10,569 stars (5.6%).",
       "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 96 stars (0 forks, 6.9x the daily average)."
+      "Burst pattern: Largest 24h jump was 96 stars (0 forks, 7.2x the daily average)."
     ]
   }
 }

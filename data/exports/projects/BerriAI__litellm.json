@@ -4,37 +4,54 @@
   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 65880,
-  "forks": 14393,
-  "open_issues": 1140,
+  "topics": [
+    "anthropic",
+    "langchain",
+    "llm",
+    "llmops",
+    "openai",
+    "ai-gateway",
+    "azure-openai",
+    "bedrock",
+    "gateway",
+    "openai-proxy",
+    "vertex-ai",
+    "llm-gateway",
+    "litellm",
+    "mcp-gateway",
+    "rust",
+    "rust-ai"
+  ],
+  "stars": 65940,
+  "forks": 14404,
+  "open_issues": 1141,
   "watchers": 246,
   "created_at": "2023-07-27T00:09:52Z",
-  "pushed_at": "2026-12-25T08:40:27Z",
+  "pushed_at": "2026-12-25T13:13:38Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/BerriAI.png",
   "radar_score": 79.38,
   "impact": 98.69,
-  "velocity": 70.63,
+  "velocity": 70.62,
   "health": 60.75,
-  "global_percentile": 90.71,
+  "global_percentile": 91.0,
   "category": "LLM Frameworks",
   "sub_category": "serving",
   "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
   "maturity": "Unknown",
-  "stars_7d": 631,
-  "stars_30d": 2006,
-  "stars_90d": 2221,
-  "star_growth_rate_7d": 90.14285714285714,
-  "star_growth_rate_30d": 66.86666666666666,
-  "star_growth_acceleration": 1.3480985614584817,
-  "forks_7d": 226,
-  "forks_30d": 863,
+  "stars_7d": 715,
+  "stars_30d": 2117,
+  "stars_90d": 2318,
+  "star_growth_rate_7d": 102.14285714285714,
+  "star_growth_rate_30d": 70.56666666666666,
+  "star_growth_acceleration": 1.4474660908293406,
+  "forks_7d": 230,
+  "forks_30d": 878,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 454,
+  "snapshot_count": 455,
   "authenticity": {
-    "organic_confidence": 92.2,
+    "organic_confidence": 85.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +60,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.6,
         "weight": 0.22,
-        "detail": "14,389 forks for 65,829 stars (21.9%)."
+        "detail": "14,404 forks for 65,940 stars (21.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 87.1,
+        "score": 66.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 144 stars (22 forks, 2.2x the daily average)."
+        "detail": "Largest 24h jump was 255 stars (37 forks, 3.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +86,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 85.9,
+        "score": 86.0,
         "weight": 0.12,
-        "detail": "1,136 open issues for 65,829 stars (1.7%)."
+        "detail": "1,141 open issues for 65,940 stars (1.7%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +99,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 1,136 open issues for 65,829 stars (1.7%).",
-      "Burst pattern: Largest 24h jump was 144 stars (22 forks, 2.2x the daily average).",
-      "Fork-to-star ratio: 14,389 forks for 65,829 stars (21.9%)."
+      "Issue engagement: 1,141 open issues for 65,940 stars (1.7%).",
+      "Fork-to-star ratio: 14,404 forks for 65,940 stars (21.8%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

@@ -35,7 +35,7 @@
   "snapshot_count": 13,
   "why_trending": "Strong momentum with 262 new stars this week. Above-average growth velocity. High developer adoption with 65 new forks this week. Active in the Generative AI category.",
   "authenticity": {
-    "organic_confidence": 87.2,
+    "organic_confidence": 87.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,7 +44,7 @@
         "label": "Fork-to-star ratio",
         "score": 96.8,
         "weight": 0.22,
-        "detail": "2,839 forks for 10,981 stars (25.9%)."
+        "detail": "2,847 forks for 11,004 stars (25.9%)."
       },
       {
         "key": "burst",
@@ -70,9 +70,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 39.6,
+        "score": 40.4,
         "weight": 0.12,
-        "detail": "16 open issues for 10,981 stars (0.1%)."
+        "detail": "17 open issues for 11,004 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -84,11 +84,9 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 59 stars (23 forks, 1.3x the daily average).",
-      "Fork-to-star ratio: 2,839 forks for 10,981 stars (25.9%).",
+      "Fork-to-star ratio: 2,847 forks for 11,004 stars (25.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": [
-      "Issue engagement: 16 open issues for 10,981 stars (0.1%)."
-    ]
+    "red_flags": []
   }
 }

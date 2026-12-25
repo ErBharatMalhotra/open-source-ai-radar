@@ -4,37 +4,53 @@
   "description": "The open-source agent for CI/CD reliability.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "alerting",
+    "datadog",
+    "grafana",
+    "observability",
+    "remediation",
+    "root-cause-analysis",
+    "site-reliability-engineering",
+    "slack",
+    "incident-management",
+    "ci-cd",
+    "cli",
+    "devops",
+    "gitlab-ci",
+    "llm",
+    "ollama"
+  ],
   "stars": 18456,
   "forks": 2214,
-  "open_issues": 15,
+  "open_issues": 16,
   "watchers": 71,
   "created_at": "2026-01-13T00:04:47Z",
   "pushed_at": "2026-12-24T00:59:48Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Tracer-Cloud.png",
-  "radar_score": 75.79,
-  "impact": 93.99,
-  "velocity": 67.45,
+  "radar_score": 75.84,
+  "impact": 94.0,
+  "velocity": 67.56,
   "health": 58.35,
-  "global_percentile": 54.29,
+  "global_percentile": 54.57,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "The open-source agent for CI/CD reliability.",
   "maturity": "Unknown",
-  "stars_7d": 42,
-  "stars_30d": 3706,
-  "stars_90d": 5603,
-  "star_growth_rate_7d": 6.0,
-  "star_growth_rate_30d": 123.53333333333333,
-  "star_growth_acceleration": 0.048569886670264434,
-  "forks_7d": -127,
-  "forks_30d": 227,
+  "stars_7d": 39,
+  "stars_30d": 3567,
+  "stars_90d": 5593,
+  "star_growth_rate_7d": 5.571428571428571,
+  "star_growth_rate_30d": 118.9,
+  "star_growth_acceleration": 0.04685810404902078,
+  "forks_7d": -118,
+  "forks_30d": 219,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 139,
+  "snapshot_count": 140,
   "authenticity": {
-    "organic_confidence": 80.8,
+    "organic_confidence": 80.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +59,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.6,
         "weight": 0.22,
-        "detail": "2,213 forks for 18,455 stars (12.0%)."
+        "detail": "2,214 forks for 18,456 stars (12.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 79.3,
+        "score": 78.7,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 299 stars (42 forks, 2.7x the daily average)."
+        "detail": "Largest 24h jump was 299 stars (42 forks, 2.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +85,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 33.1,
+        "score": 33.7,
         "weight": 0.12,
-        "detail": "15 open issues for 18,455 stars (0.1%)."
+        "detail": "16 open issues for 18,456 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +98,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 299 stars (42 forks, 2.7x the daily average).",
-      "Fork-to-star ratio: 2,213 forks for 18,455 stars (12.0%).",
+      "Burst pattern: Largest 24h jump was 299 stars (42 forks, 2.8x the daily average).",
+      "Fork-to-star ratio: 2,214 forks for 18,456 stars (12.0%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 15 open issues for 18,455 stars (0.1%)."
+      "Issue engagement: 16 open issues for 18,456 stars (0.1%)."
     ]
   }
 }

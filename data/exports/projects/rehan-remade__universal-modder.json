@@ -4,38 +4,49 @@
   "description": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
   "language": "Python",
   "license": "MIT",
-  "topics": [],
-  "stars": 10340,
+  "topics": [
+    "age-of-empires",
+    "claude-code",
+    "claude-code-plugin",
+    "fal",
+    "game-assets",
+    "game-modding",
+    "mcp",
+    "modding",
+    "reverse-engineering",
+    "tmodloader"
+  ],
+  "stars": 10346,
   "forks": 1184,
   "open_issues": 11,
   "watchers": 58,
   "created_at": "2026-09-30T05:00:35Z",
-  "pushed_at": "2026-12-25T06:27:04Z",
+  "pushed_at": "2026-12-25T18:20:44Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/rehan-remade.png",
   "radar_score": 77.74,
-  "impact": 91.25,
+  "impact": 91.26,
   "velocity": 72.28,
   "health": 63.75,
-  "global_percentile": 75.57,
+  "global_percentile": 75.0,
   "category": "MCP",
   "sub_category": "tool",
   "summary": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
   "maturity": "Unknown",
-  "stars_7d": 118,
-  "stars_30d": 463,
-  "stars_90d": 1560,
-  "star_growth_rate_7d": 16.857142857142858,
-  "star_growth_rate_30d": 15.96551724137931,
-  "star_growth_acceleration": 1.0558469608145635,
+  "stars_7d": 124,
+  "stars_30d": 469,
+  "stars_90d": 1530,
+  "star_growth_rate_7d": 17.714285714285715,
+  "star_growth_rate_30d": 16.17241379310345,
+  "star_growth_acceleration": 1.095339628388669,
   "forks_7d": 14,
   "forks_30d": 69,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 113,
-  "why_trending": "Strong momentum with 118 new stars this week. Above-average growth velocity. High developer adoption with 14 new forks this week. Active in the MCP category.",
+  "snapshot_count": 114,
+  "why_trending": "Strong momentum with 124 new stars this week. Above-average growth velocity. High developer adoption with 14 new forks this week. Active in the MCP category.",
   "authenticity": {
-    "organic_confidence": 87.8,
+    "organic_confidence": 90.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,35 +55,35 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "1,184 forks for 10,340 stars (11.5%)."
+        "detail": "1,184 forks for 10,346 stars (11.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 98.0,
+        "score": 97.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 19 stars (2 forks, 1.2x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 99.2,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+124 stars vs +14 forks this week (expected ~14 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 93.1,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 1.10x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 35.6,
         "weight": 0.12,
-        "detail": "11 open issues for 10,340 stars (0.1%)."
+        "detail": "11 open issues for 10,346 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,12 +94,12 @@
       }
     ],
     "reasons": [
+      "Growth acceleration: Weekly growth is 1.10x the monthly baseline.",
       "Burst pattern: Largest 24h jump was 19 stars (2 forks, 1.2x the daily average).",
-      "Fork-to-star ratio: 1,184 forks for 10,340 stars (11.5%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Star/fork velocity alignment: +124 stars vs +14 forks this week (expected ~14 forks)."
     ],
     "red_flags": [
-      "Issue engagement: 11 open issues for 10,340 stars (0.1%)."
+      "Issue engagement: 11 open issues for 10,346 stars (0.1%)."
     ]
   }
 }

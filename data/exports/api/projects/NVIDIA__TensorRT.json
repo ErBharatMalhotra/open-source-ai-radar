@@ -4,7 +4,13 @@
   "description": "NVIDIA\u00ae TensorRT\u2122 is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
   "language": "C++",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "tensorrt",
+    "nvidia",
+    "deep-learning",
+    "inference",
+    "gpu-acceleration"
+  ],
   "stars": 13552,
   "forks": 2444,
   "open_issues": 670,
@@ -13,28 +19,28 @@
   "pushed_at": "2026-12-22T20:42:24Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 72.77,
-  "impact": 94.23,
+  "radar_score": 72.68,
+  "impact": 94.24,
   "velocity": 55.2,
-  "health": 63.01,
-  "global_percentile": 29.0,
+  "health": 62.65,
+  "global_percentile": 27.86,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "NVIDIA\u00ae TensorRT\u2122 is an SDK for high-performance deep learning inference on NVIDIA GPUs. This repository contains the open source components of TensorRT.",
   "maturity": "Unknown",
-  "stars_7d": 25,
-  "stars_30d": 70,
-  "stars_90d": 109,
-  "star_growth_rate_7d": 3.5714285714285716,
-  "star_growth_rate_30d": 2.3333333333333335,
-  "star_growth_acceleration": 1.530612244897959,
-  "forks_7d": 4,
-  "forks_30d": 16,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 241,
+  "stars_7d": 27,
+  "stars_30d": 71,
+  "stars_90d": 108,
+  "star_growth_rate_7d": 3.857142857142857,
+  "star_growth_rate_30d": 2.3666666666666667,
+  "star_growth_acceleration": 1.6297786720321932,
+  "forks_7d": 3,
+  "forks_30d": 17,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 242,
   "authenticity": {
-    "organic_confidence": 89.9,
+    "organic_confidence": 89.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +49,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.4,
         "weight": 0.22,
-        "detail": "2,443 forks for 13,550 stars (18.0%)."
+        "detail": "2,444 forks for 13,552 stars (18.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 73.5,
+        "score": 73.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 7 stars (1 forks, 3.1x the daily average)."
       },
@@ -69,22 +75,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 99.7,
+        "score": 99.8,
         "weight": 0.12,
-        "detail": "667 open issues for 13,550 stars (4.9%)."
+        "detail": "670 open issues for 13,552 stars (4.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,443 forks for 13,550 stars (18.0%).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Issue engagement: 667 open issues for 13,550 stars (4.9%)."
+      "Maintenance cadence: Last push 3 days ago.",
+      "Fork-to-star ratio: 2,444 forks for 13,552 stars (18.0%).",
+      "Issue engagement: 670 open issues for 13,552 stars (4.9%)."
     ],
     "red_flags": []
   }

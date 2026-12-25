@@ -33,7 +33,7 @@
         "label": "Fork-to-star ratio",
         "score": 95,
         "weight": 0.22,
-        "detail": "515 forks for 1,034 stars (49.8%)."
+        "detail": "514 forks for 1,034 stars (49.7%)."
       },
       {
         "key": "burst",
@@ -66,15 +66,17 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 40.0,
+        "score": 39.9,
         "weight": 0.1,
-        "detail": "Last push 226 days ago."
+        "detail": "Last push 227 days ago."
       }
     ],
     "reasons": [
       "Issue engagement: 25 open issues for 1,034 stars (2.4%).",
-      "Fork-to-star ratio: 515 forks for 1,034 stars (49.8%)."
+      "Fork-to-star ratio: 514 forks for 1,034 stars (49.7%)."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Maintenance cadence: Last push 227 days ago."
+    ]
   }
 }

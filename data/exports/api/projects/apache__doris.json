@@ -4,7 +4,26 @@
   "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "olap",
+    "database",
+    "hudi",
+    "iceberg",
+    "real-time",
+    "sql",
+    "bigquery",
+    "delta-lake",
+    "lakehouse",
+    "query-engine",
+    "redshift",
+    "snowflake",
+    "agent",
+    "ai",
+    "paimon",
+    "observability",
+    "search",
+    "vector"
+  ],
   "stars": 16354,
   "forks": 4076,
   "open_issues": 545,
@@ -17,22 +36,22 @@
   "impact": 95.77,
   "velocity": 58.62,
   "health": 63.75,
-  "global_percentile": 43.14,
+  "global_percentile": 43.29,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "maturity": "Unknown",
-  "stars_7d": 31,
+  "stars_7d": 32,
   "stars_30d": 93,
-  "stars_90d": 118,
-  "star_growth_rate_7d": 4.428571428571429,
+  "stars_90d": 115,
+  "star_growth_rate_7d": 4.571428571428571,
   "star_growth_rate_30d": 3.1,
-  "star_growth_acceleration": 1.4285714285714286,
-  "forks_7d": 14,
+  "star_growth_acceleration": 1.4746543778801842,
+  "forks_7d": 15,
   "forks_30d": 36,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 169,
+  "snapshot_count": 170,
   "authenticity": {
     "organic_confidence": 89.2,
     "verdict": "organic",
@@ -48,7 +67,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 75.0,
+        "score": 74.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 9 stars (1 forks, 3.0x the daily average)."
       },
@@ -82,9 +101,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 9 stars (1 forks, 3.0x the daily average).",
       "Issue engagement: 545 open issues for 16,354 stars (3.3%).",
-      "Fork-to-star ratio: 4,076 forks for 16,354 stars (24.9%)."
+      "Fork-to-star ratio: 4,076 forks for 16,354 stars (24.9%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

@@ -4,7 +4,17 @@
   "description": "Unified framework for building enterprise RAG pipelines with small, specialized models",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "parsing",
+    "retrieval-augmented-generation",
+    "agents",
+    "generative-ai-tools",
+    "llamacpp",
+    "llm",
+    "small-specialized-models",
+    "onnx",
+    "openvino"
+  ],
   "stars": 14824,
   "forks": 2911,
   "open_issues": 73,
@@ -13,37 +23,37 @@
   "pushed_at": "2026-12-25T11:22:30Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/llmware-ai.png",
-  "radar_score": 66.81,
-  "impact": 93.38,
-  "velocity": 51.42,
-  "health": 45.84,
-  "global_percentile": 8.86,
+  "radar_score": 75.23,
+  "impact": 93.4,
+  "velocity": 62.67,
+  "health": 63.75,
+  "global_percentile": 48.0,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "Unified framework for building enterprise RAG pipelines with small, specialized models",
   "maturity": "Unknown",
-  "stars_7d": 5,
+  "stars_7d": 4,
   "stars_30d": 6,
   "stars_90d": 6,
-  "star_growth_rate_7d": 0.7142857142857143,
+  "star_growth_rate_7d": 0.5714285714285714,
   "star_growth_rate_30d": 0.2,
-  "star_growth_acceleration": 3.571428571428571,
-  "forks_7d": -5,
-  "forks_30d": -12,
-  "days_since_last_push": 84,
-  "freshness_score": 0.43171052342907973,
-  "snapshot_count": 173,
+  "star_growth_acceleration": 2.8571428571428568,
+  "forks_7d": -3,
+  "forks_30d": -9,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 174,
   "authenticity": {
-    "organic_confidence": 79.2,
-    "verdict": "likely_organic",
-    "label": "Moderate Confidence",
+    "organic_confidence": 83.4,
+    "verdict": "organic",
+    "label": "High Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 98.1,
         "weight": 0.22,
-        "detail": "2,909 forks for 14,825 stars (19.6%)."
+        "detail": "2,911 forks for 14,824 stars (19.6%)."
       },
       {
         "key": "burst",
@@ -71,19 +81,20 @@
         "label": "Issue engagement",
         "score": 59.6,
         "weight": 0.12,
-        "detail": "73 open issues for 14,825 stars (0.5%)."
+        "detail": "73 open issues for 14,824 stars (0.5%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 71.2,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 85 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 3 stars (0 forks, 3.0x the daily average).",
-      "Fork-to-star ratio: 2,909 forks for 14,825 stars (19.6%)."
+      "Fork-to-star ratio: 2,911 forks for 14,824 stars (19.6%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

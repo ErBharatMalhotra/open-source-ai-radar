@@ -34,7 +34,7 @@
   "freshness_score": 1.0,
   "snapshot_count": 70,
   "authenticity": {
-    "organic_confidence": 95.8,
+    "organic_confidence": 98.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +43,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.9,
         "weight": 0.22,
-        "detail": "613 forks for 6,518 stars (9.4%)."
+        "detail": "614 forks for 6,524 stars (9.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": null,
         "weight": 0.24,
-        "detail": "No single-day star surge in the last 30 days."
+        "detail": "Not enough snapshots yet."
       },
       {
         "key": "alignment",
@@ -71,7 +71,7 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "532 open issues for 6,518 stars (8.2%)."
+        "detail": "533 open issues for 6,524 stars (8.2%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +82,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: No single-day star surge in the last 30 days.",
-      "Fork-to-star ratio: 613 forks for 6,518 stars (9.4%).",
-      "Issue engagement: 532 open issues for 6,518 stars (8.2%)."
+      "Fork-to-star ratio: 614 forks for 6,524 stars (9.4%).",
+      "Issue engagement: 533 open issues for 6,524 stars (8.2%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

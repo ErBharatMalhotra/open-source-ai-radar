@@ -4,8 +4,12 @@
   "description": "Embeddable Postgres with real-time, reactive bindings.",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 16486,
+  "topics": [
+    "database",
+    "postgres",
+    "wasm"
+  ],
+  "stars": 16487,
   "forks": 509,
   "open_issues": 123,
   "watchers": 65,
@@ -13,28 +17,28 @@
   "pushed_at": "2026-12-23T20:57:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/electric-sql.png",
-  "radar_score": 72.16,
-  "impact": 91.1,
-  "velocity": 60.04,
-  "health": 58.83,
-  "global_percentile": 26.43,
+  "radar_score": 71.55,
+  "impact": 91.11,
+  "velocity": 58.54,
+  "health": 58.46,
+  "global_percentile": 23.29,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Embeddable Postgres with real-time, reactive bindings.",
   "maturity": "Unknown",
-  "stars_7d": 21,
-  "stars_30d": 122,
-  "stars_90d": 244,
-  "star_growth_rate_7d": 3.0,
-  "star_growth_rate_30d": 4.066666666666666,
-  "star_growth_acceleration": 0.7377049180327869,
-  "forks_7d": 2,
-  "forks_30d": 25,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 265,
+  "stars_7d": 22,
+  "stars_30d": 123,
+  "stars_90d": 246,
+  "star_growth_rate_7d": 3.142857142857143,
+  "star_growth_rate_30d": 4.1,
+  "star_growth_acceleration": 0.7665505226480837,
+  "forks_7d": 4,
+  "forks_30d": 27,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 266,
   "authenticity": {
-    "organic_confidence": 77.8,
+    "organic_confidence": 77.6,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +47,12 @@
         "label": "Fork-to-star ratio",
         "score": 69.2,
         "weight": 0.22,
-        "detail": "507 forks for 16,485 stars (3.1%)."
+        "detail": "509 forks for 16,487 stars (3.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 82.1,
+        "score": 81.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (1 forks, 2.5x the daily average)."
       },
@@ -71,19 +75,19 @@
         "label": "Issue engagement",
         "score": 67.4,
         "weight": 0.12,
-        "detail": "123 open issues for 16,485 stars (0.7%)."
+        "detail": "123 open issues for 16,487 stars (0.7%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (1 forks, 2.5x the daily average).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Maintenance cadence: Last push 2 days ago."
     ],
     "red_flags": []
   }

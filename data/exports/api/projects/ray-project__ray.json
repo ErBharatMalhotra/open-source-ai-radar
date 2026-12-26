@@ -4,11 +4,32 @@
   "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 44649,
-  "forks": 8479,
+  "topics": [
+    "ray",
+    "distributed",
+    "parallel",
+    "machine-learning",
+    "reinforcement-learning",
+    "deep-learning",
+    "python",
+    "rllib",
+    "hyperparameter-search",
+    "optimization",
+    "data-science",
+    "hyperparameter-optimization",
+    "serving",
+    "deployment",
+    "pytorch",
+    "tensorflow",
+    "llm-serving",
+    "large-language-models",
+    "llm",
+    "llm-inference"
+  ],
+  "stars": 44654,
+  "forks": 8480,
   "open_issues": 2956,
-  "watchers": 527,
+  "watchers": 529,
   "created_at": "2016-10-25T19:38:30Z",
   "pushed_at": "2026-12-26T16:07:13Z",
   "owner_login": "",
@@ -17,24 +38,24 @@
   "impact": 98.55,
   "velocity": 63.59,
   "health": 60.15,
-  "global_percentile": 64.71,
+  "global_percentile": 65.43,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
   "maturity": "Unknown",
-  "stars_7d": 89,
-  "stars_30d": 264,
-  "stars_90d": 308,
-  "star_growth_rate_7d": 12.714285714285714,
-  "star_growth_rate_30d": 8.8,
-  "star_growth_acceleration": 1.4448051948051945,
-  "forks_7d": 65,
-  "forks_30d": 171,
+  "stars_7d": 95,
+  "stars_30d": 269,
+  "stars_90d": 310,
+  "star_growth_rate_7d": 13.571428571428571,
+  "star_growth_rate_30d": 8.966666666666667,
+  "star_growth_acceleration": 1.5135422198619224,
+  "forks_7d": 67,
+  "forks_30d": 173,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 428,
+  "snapshot_count": 429,
   "authenticity": {
-    "organic_confidence": 84.9,
+    "organic_confidence": 85.4,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.2,
         "weight": 0.22,
-        "detail": "8,478 forks for 44,649 stars (19.0%)."
+        "detail": "8,480 forks for 44,654 stars (19.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 58.8,
+        "score": 60.2,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 38 stars (27 forks, 4.4x the daily average)."
+        "detail": "Largest 24h jump was 38 stars (27 forks, 4.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +92,7 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "2,956 open issues for 44,649 stars (6.6%)."
+        "detail": "2,956 open issues for 44,654 stars (6.6%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,8 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 8,478 forks for 44,649 stars (19.0%).",
-      "Issue engagement: 2,956 open issues for 44,649 stars (6.6%).",
+      "Fork-to-star ratio: 8,480 forks for 44,654 stars (19.0%).",
+      "Issue engagement: 2,956 open issues for 44,654 stars (6.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

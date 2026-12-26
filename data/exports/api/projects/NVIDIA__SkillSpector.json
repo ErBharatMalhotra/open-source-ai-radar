@@ -4,37 +4,49 @@
   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 30748,
-  "forks": 2833,
+  "topics": [
+    "agent-security",
+    "agent-skills",
+    "agentic-ai",
+    "ai-security",
+    "claude-code",
+    "mcp",
+    "prompt-injection",
+    "security-scanner",
+    "security-tools",
+    "security-workflow",
+    "supply-chain-security"
+  ],
+  "stars": 30763,
+  "forks": 2834,
   "open_issues": 192,
   "watchers": 114,
   "created_at": "2026-03-21T00:28:43Z",
   "pushed_at": "2026-12-18T19:04:22Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/NVIDIA.png",
-  "radar_score": 76.78,
-  "impact": 95.92,
-  "velocity": 65.99,
-  "health": 61.26,
-  "global_percentile": 65.57,
+  "radar_score": 75.91,
+  "impact": 95.93,
+  "velocity": 63.74,
+  "health": 60.92,
+  "global_percentile": 55.57,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
   "maturity": "Unknown",
-  "stars_7d": 744,
-  "stars_30d": 3053,
-  "stars_90d": 3582,
-  "star_growth_rate_7d": 106.28571428571429,
-  "star_growth_rate_30d": 101.76666666666667,
-  "star_growth_acceleration": 1.044405970707969,
-  "forks_7d": 84,
-  "forks_30d": 352,
-  "days_since_last_push": 7,
-  "freshness_score": 0.9323938199059483,
-  "snapshot_count": 459,
+  "stars_7d": 743,
+  "stars_30d": 3070,
+  "stars_90d": 3578,
+  "star_growth_rate_7d": 106.14285714285714,
+  "star_growth_rate_30d": 102.33333333333333,
+  "star_growth_acceleration": 1.0372266170311772,
+  "forks_7d": 78,
+  "forks_30d": 353,
+  "days_since_last_push": 8,
+  "freshness_score": 0.9231163463866358,
+  "snapshot_count": 460,
   "authenticity": {
-    "organic_confidence": 90.1,
+    "organic_confidence": 90.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +55,7 @@
         "label": "Fork-to-star ratio",
         "score": 97.2,
         "weight": 0.22,
-        "detail": "2,833 forks for 30,746 stars (9.2%)."
+        "detail": "2,834 forks for 30,763 stars (9.2%)."
       },
       {
         "key": "burst",
@@ -71,20 +83,20 @@
         "label": "Issue engagement",
         "score": 63.7,
         "weight": 0.12,
-        "detail": "192 open issues for 30,746 stars (0.6%)."
+        "detail": "192 open issues for 30,763 stars (0.6%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 95.0,
+        "score": 94.6,
         "weight": 0.1,
-        "detail": "Last push 7 days ago."
+        "detail": "Last push 8 days ago."
       }
     ],
     "reasons": [
+      "Maintenance cadence: Last push 8 days ago.",
       "Burst pattern: Largest 24h jump was 151 stars (14 forks, 1.5x the daily average).",
-      "Maintenance cadence: Last push 7 days ago.",
-      "Fork-to-star ratio: 2,833 forks for 30,746 stars (9.2%)."
+      "Fork-to-star ratio: 2,834 forks for 30,763 stars (9.2%)."
     ],
     "red_flags": []
   }

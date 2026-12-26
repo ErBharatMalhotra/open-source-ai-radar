@@ -4,8 +4,16 @@
   "description": "High-performance In-browser LLM Inference Engine ",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 19511,
+  "topics": [
+    "deep-learning",
+    "llm",
+    "tvm",
+    "webgpu",
+    "webml",
+    "chatgpt",
+    "language-model"
+  ],
+  "stars": 19512,
   "forks": 1443,
   "open_issues": 143,
   "watchers": 134,
@@ -13,28 +21,28 @@
   "pushed_at": "2026-12-12T07:36:43Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mlc-ai.png",
-  "radar_score": 71.75,
+  "radar_score": 71.68,
   "impact": 94.44,
   "velocity": 54.71,
-  "health": 59.32,
-  "global_percentile": 24.86,
+  "health": 59.01,
+  "global_percentile": 24.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "High-performance In-browser LLM Inference Engine ",
   "maturity": "Unknown",
-  "stars_7d": 24,
-  "stars_30d": 105,
+  "stars_7d": 22,
+  "stars_30d": 101,
   "stars_90d": 139,
-  "star_growth_rate_7d": 3.4285714285714284,
-  "star_growth_rate_30d": 3.5,
-  "star_growth_acceleration": 0.9795918367346939,
+  "star_growth_rate_7d": 3.142857142857143,
+  "star_growth_rate_30d": 3.4827586206896552,
+  "star_growth_acceleration": 0.9024045261669024,
   "forks_7d": 10,
   "forks_30d": 27,
-  "days_since_last_push": 13,
-  "freshness_score": 0.8780954309205613,
-  "snapshot_count": 300,
+  "days_since_last_push": 14,
+  "freshness_score": 0.8693582353988059,
+  "snapshot_count": 301,
   "authenticity": {
-    "organic_confidence": 81.4,
+    "organic_confidence": 81.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +51,12 @@
         "label": "Fork-to-star ratio",
         "score": 90.6,
         "weight": 0.22,
-        "detail": "1,443 forks for 19,511 stars (7.4%)."
+        "detail": "1,443 forks for 19,512 stars (7.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 75.6,
+        "score": 75.5,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (-1 forks, 3.0x the daily average)."
       },
@@ -71,20 +79,20 @@
         "label": "Issue engagement",
         "score": 67.0,
         "weight": 0.12,
-        "detail": "143 open issues for 19,511 stars (0.7%)."
+        "detail": "143 open issues for 19,512 stars (0.7%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 92.4,
+        "score": 92.0,
         "weight": 0.1,
-        "detail": "Last push 13 days ago."
+        "detail": "Last push 14 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 10 stars (-1 forks, 3.0x the daily average).",
-      "Fork-to-star ratio: 1,443 forks for 19,511 stars (7.4%).",
-      "Maintenance cadence: Last push 13 days ago."
+      "Fork-to-star ratio: 1,443 forks for 19,512 stars (7.4%).",
+      "Maintenance cadence: Last push 14 days ago."
     ],
     "red_flags": []
   }

@@ -4,7 +4,14 @@
   "description": "Deterministic testing tools for MCP servers",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "tool",
+    "debug",
+    "mcp",
+    "cli",
+    "tui",
+    "web"
+  ],
   "stars": 11567,
   "forks": 1622,
   "open_issues": 19,
@@ -14,27 +21,27 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/modelcontextprotocol.png",
   "radar_score": 73.15,
-  "impact": 92.33,
-  "velocity": 60.08,
+  "impact": 92.34,
+  "velocity": 60.09,
   "health": 60.75,
-  "global_percentile": 32.0,
+  "global_percentile": 32.43,
   "category": "MCP",
   "sub_category": "server",
   "summary": "Deterministic testing tools for MCP servers",
   "maturity": "Unknown",
   "stars_7d": 44,
-  "stars_30d": 212,
-  "stars_90d": 343,
+  "stars_30d": 208,
+  "stars_90d": 337,
   "star_growth_rate_7d": 6.285714285714286,
-  "star_growth_rate_30d": 7.066666666666666,
-  "star_growth_acceleration": 0.889487870619946,
+  "star_growth_rate_30d": 6.933333333333334,
+  "star_growth_acceleration": 0.9065934065934066,
   "forks_7d": 5,
-  "forks_30d": 34,
+  "forks_30d": 32,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 331,
+  "snapshot_count": 332,
   "authenticity": {
-    "organic_confidence": 87.8,
+    "organic_confidence": 89.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,23 +55,23 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.4,
+        "score": 95.2,
         "weight": 0.24,
         "detail": "Largest 24h jump was 10 stars (-1 forks, 1.5x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 88.6,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+44 stars vs +5 forks this week (expected ~6 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 95.5,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 0.91x the monthly baseline."
       },
       {
         "key": "engagement",
@@ -82,9 +89,9 @@
       }
     ],
     "reasons": [
+      "Star/fork velocity alignment: +44 stars vs +5 forks this week (expected ~6 forks).",
       "Burst pattern: Largest 24h jump was 10 stars (-1 forks, 1.5x the daily average).",
-      "Fork-to-star ratio: 1,622 forks for 11,567 stars (14.0%).",
-      "Maintenance cadence: Last push 0 days ago."
+      "Growth acceleration: Weekly growth is 0.91x the monthly baseline."
     ],
     "red_flags": []
   }

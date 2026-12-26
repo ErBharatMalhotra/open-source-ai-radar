@@ -4,37 +4,58 @@
   "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
   "language": "Shell",
   "license": "MIT",
-  "topics": [],
-  "stars": 28802,
-  "forks": 2374,
+  "topics": [
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "manus",
+    "agent-skills",
+    "planning",
+    "autonomous-agents",
+    "codex",
+    "cursor",
+    "multi-agent-systems",
+    "coding-agent",
+    "context-engineering",
+    "github-copilot",
+    "llm-agents",
+    "long-running-agents",
+    "claude-code-skills",
+    "context-rot",
+    "session-recovery",
+    "hermes-plugin",
+    "hermes-skill"
+  ],
+  "stars": 28806,
+  "forks": 2373,
   "open_issues": 10,
   "watchers": 112,
   "created_at": "2026-01-03T07:37:28Z",
   "pushed_at": "2026-12-23T11:58:54Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OthmanAdi.png",
-  "radar_score": 75.03,
+  "radar_score": 74.94,
   "impact": 95.55,
   "velocity": 64.03,
-  "health": 57.61,
+  "health": 57.25,
   "global_percentile": 47.71,
   "category": "AI Coding Tools",
   "sub_category": "code completion",
   "summary": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
   "maturity": "Unknown",
-  "stars_7d": 145,
-  "stars_30d": 575,
-  "stars_90d": 659,
-  "star_growth_rate_7d": 20.714285714285715,
-  "star_growth_rate_30d": 19.166666666666668,
-  "star_growth_acceleration": 1.0807453416149069,
-  "forks_7d": 7,
-  "forks_30d": 41,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 411,
+  "stars_7d": 141,
+  "stars_30d": 569,
+  "stars_90d": 662,
+  "star_growth_rate_7d": 20.142857142857142,
+  "star_growth_rate_30d": 18.966666666666665,
+  "star_growth_acceleration": 1.0620135576198846,
+  "forks_7d": 5,
+  "forks_30d": 39,
+  "days_since_last_push": 3,
+  "freshness_score": 0.9704455335485082,
+  "snapshot_count": 412,
   "authenticity": {
-    "organic_confidence": 82.5,
+    "organic_confidence": 82.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 93.7,
         "weight": 0.22,
-        "detail": "2,373 forks for 28,802 stars (8.2%)."
+        "detail": "2,373 forks for 28,806 stars (8.2%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.5,
+        "score": 92.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 33 stars (1 forks, 1.8x the daily average)."
       },
@@ -71,23 +92,23 @@
         "label": "Issue engagement",
         "score": 28.5,
         "weight": 0.12,
-        "detail": "10 open issues for 28,802 stars (0.0%)."
+        "detail": "10 open issues for 28,806 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 97.9,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 3 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 33 stars (1 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 2,373 forks for 28,802 stars (8.2%).",
-      "Maintenance cadence: Last push 2 days ago."
+      "Fork-to-star ratio: 2,373 forks for 28,806 stars (8.2%).",
+      "Maintenance cadence: Last push 3 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 10 open issues for 28,802 stars (0.0%)."
+      "Issue engagement: 10 open issues for 28,806 stars (0.0%)."
     ]
   }
 }

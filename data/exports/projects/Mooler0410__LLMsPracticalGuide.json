@@ -4,7 +4,12 @@
   "description": "A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)",
   "language": null,
   "license": null,
-  "topics": [],
+  "topics": [
+    "large-language-models",
+    "natural-language-processing",
+    "nlp",
+    "survey"
+  ],
   "stars": 10222,
   "forks": 783,
   "open_issues": 9,
@@ -16,25 +21,25 @@
   "radar_score": 57.06,
   "impact": 91.97,
   "velocity": 38.03,
-  "health": 27.86,
-  "global_percentile": 0.29,
+  "health": 27.85,
+  "global_percentile": 0.14,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)",
   "maturity": "Unknown",
   "stars_7d": -1,
-  "stars_30d": 4,
-  "stars_90d": 9,
-  "star_growth_rate_7d": -0.14285714285714285,
-  "star_growth_rate_30d": 0.13793103448275862,
-  "star_growth_acceleration": -1.0357142857142856,
+  "stars_30d": 5,
+  "stars_90d": 10,
+  "star_growth_rate_7d": -0.16666666666666666,
+  "star_growth_rate_30d": 0.16666666666666666,
+  "star_growth_acceleration": -1.0,
   "forks_7d": 0,
   "forks_30d": 2,
-  "days_since_last_push": 260,
-  "freshness_score": 0.07427357821433388,
-  "snapshot_count": 69,
+  "days_since_last_push": 261,
+  "freshness_score": 0.0735345437630571,
+  "snapshot_count": 70,
   "authenticity": {
-    "organic_confidence": 72.7,
+    "organic_confidence": 76.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +53,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 90.0,
+        "score": 100.0,
         "weight": 0.24,
-        "detail": "No single-day star surge in the last 30 days."
+        "detail": "Largest 24h jump was 1 stars (0 forks, 1.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,8 +87,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: No single-day star surge in the last 30 days.",
-      "Fork-to-star ratio: 783 forks for 10,222 stars (7.7%)."
+      "Fork-to-star ratio: 783 forks for 10,222 stars (7.7%).",
+      "Burst pattern: Largest 24h jump was 1 stars (0 forks, 1.0x the daily average)."
     ],
     "red_flags": [
       "Issue engagement: 9 open issues for 10,222 stars (0.1%).",

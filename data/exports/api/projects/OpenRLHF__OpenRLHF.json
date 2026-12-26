@@ -4,8 +4,17 @@
   "description": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 10244,
+  "topics": [
+    "transformers",
+    "vllm",
+    "large-language-models",
+    "raylib",
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning",
+    "proximal-policy-optimization",
+    "visual-language-models"
+  ],
+  "stars": 10243,
   "forks": 1097,
   "open_issues": 332,
   "watchers": 51,
@@ -13,28 +22,28 @@
   "pushed_at": "2026-12-17T05:22:03Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenRLHF.png",
-  "radar_score": 69.74,
-  "impact": 90.88,
+  "radar_score": 69.73,
+  "impact": 90.85,
   "velocity": 51.89,
   "health": 60.92,
-  "global_percentile": 16.14,
+  "global_percentile": 15.71,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
   "maturity": "Unknown",
-  "stars_7d": 11,
-  "stars_30d": 57,
+  "stars_7d": 12,
+  "stars_30d": 61,
   "stars_90d": 156,
-  "star_growth_rate_7d": 1.5714285714285714,
-  "star_growth_rate_30d": 1.9655172413793103,
-  "star_growth_acceleration": 0.7994987468671679,
+  "star_growth_rate_7d": 1.7142857142857142,
+  "star_growth_rate_30d": 2.033333333333333,
+  "star_growth_acceleration": 0.8430913348946136,
   "forks_7d": 7,
-  "forks_30d": 27,
+  "forks_30d": 28,
   "days_since_last_push": 8,
   "freshness_score": 0.9231163463866358,
-  "snapshot_count": 207,
+  "snapshot_count": 208,
   "authenticity": {
-    "organic_confidence": 96.3,
+    "organic_confidence": 94.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +57,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 94.9,
+        "score": 90.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 3 stars (1 forks, 1.5x the daily average)."
+        "detail": "Largest 24h jump was 4 stars (1 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,9 +91,9 @@
       }
     ],
     "reasons": [
+      "Burst pattern: Largest 24h jump was 4 stars (1 forks, 2.0x the daily average).",
       "Issue engagement: 332 open issues for 10,243 stars (3.2%).",
-      "Maintenance cadence: Last push 8 days ago.",
-      "Burst pattern: Largest 24h jump was 3 stars (1 forks, 1.5x the daily average)."
+      "Maintenance cadence: Last push 8 days ago."
     ],
     "red_flags": []
   }

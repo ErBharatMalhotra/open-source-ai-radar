@@ -4,7 +4,14 @@
   "description": "Modern embedded framework, using Rust and async.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "async",
+    "embedded",
+    "executor",
+    "rust",
+    "hal",
+    "drivers"
+  ],
   "stars": 10268,
   "forks": 1805,
   "open_issues": 290,
@@ -14,7 +21,7 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/embassy-rs.png",
   "radar_score": 72.11,
-  "impact": 91.6,
+  "impact": 91.61,
   "velocity": 55.8,
   "health": 63.75,
   "global_percentile": 26.14,
@@ -23,16 +30,16 @@
   "summary": "Modern embedded framework, using Rust and async.",
   "maturity": "Unknown",
   "stars_7d": 28,
-  "stars_30d": 116,
-  "stars_90d": 287,
+  "stars_30d": 120,
+  "stars_90d": 290,
   "star_growth_rate_7d": 4.0,
   "star_growth_rate_30d": 4.0,
   "star_growth_acceleration": 1.0,
-  "forks_7d": 8,
-  "forks_30d": 41,
+  "forks_7d": 7,
+  "forks_30d": 43,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 255,
+  "snapshot_count": 256,
   "authenticity": {
     "organic_confidence": 98.1,
     "verdict": "organic",
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.5,
         "weight": 0.22,
-        "detail": "1,804 forks for 10,267 stars (17.6%)."
+        "detail": "1,805 forks for 10,268 stars (17.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 99.5,
+        "score": 99.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
       },
@@ -71,7 +78,7 @@
         "label": "Issue engagement",
         "score": 92.7,
         "weight": 0.12,
-        "detail": "290 open issues for 10,267 stars (2.8%)."
+        "detail": "290 open issues for 10,268 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 290 open issues for 10,267 stars (2.8%).",
-      "Fork-to-star ratio: 1,804 forks for 10,267 stars (17.6%).",
+      "Issue engagement: 290 open issues for 10,268 stars (2.8%).",
+      "Fork-to-star ratio: 1,805 forks for 10,268 stars (17.6%).",
       "Burst pattern: Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
     ],
     "red_flags": []

@@ -34,7 +34,7 @@
   "freshness_score": 1.0,
   "snapshot_count": 128,
   "authenticity": {
-    "organic_confidence": 95.4,
+    "organic_confidence": 95.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -76,15 +76,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: No single-day star surge in the last 30 days.",
       "Issue engagement: 238 open issues for 7,225 stars (3.3%).",
-      "Fork-to-star ratio: 756 forks for 7,225 stars (10.5%)."
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []
   }

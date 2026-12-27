@@ -22,5 +22,59 @@
   "sub_category": "client",
   "summary": "\u7c73\u5bb6\u684c\u9762\u7248\uff08Mijia Desktop\uff09\u662f\u9002\u7528\u4e8e Windows 10/11 \u7684\u5f00\u6e90\u7c73\u5bb6\u5ba2\u6237\u7aef\u3002\u7528\u7c73\u5bb6\u7535\u8111\u7248\u63a7\u5236\u667a\u80fd\u5bb6\u5c45\u8bbe\u5907\uff0c\u628a\u5e38\u7528\u8bbe\u5907\u56fa\u5b9a\u4e3a\u684c\u9762\u5c0f\u7ec4\u4ef6\uff0c\u5728\u7c73\u5bb6\u76d1\u63a7\u4e2d\u540c\u5c4f\u67e5\u770b\u591a\u8def\u6444\u50cf\u5934\uff0c\u6216\u901a\u8fc7\u7c73\u5bb6 MCP \u63a5\u5165 AI \u52a9\u624b\u3002An independent Xiaomi Home desktop client for Windows (Mi Home).",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 87.0,
+    "verdict": "organic",
+    "label": "High Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 94.5,
+        "weight": 0.22,
+        "detail": "59 forks for 696 stars (8.5%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 62.2,
+        "weight": 0.12,
+        "detail": "4 open issues for 696 stars (0.6%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 100,
+        "weight": 0.1,
+        "detail": "Last push 0 days ago."
+      }
+    ],
+    "reasons": [
+      "Fork-to-star ratio: 59 forks for 696 stars (8.5%).",
+      "Maintenance cadence: Last push 0 days ago."
+    ],
+    "red_flags": []
+  }
 }

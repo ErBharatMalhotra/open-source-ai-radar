@@ -5,7 +5,7 @@
   "language": "Python",
   "license": "MIT",
   "topics": [],
-  "stars": 8,
+  "stars": 9,
   "forks": 2,
   "open_issues": 0,
   "watchers": 0,
@@ -18,9 +18,9 @@
   "velocity": 0,
   "health": 0,
   "global_percentile": 0,
-  "category": "Local AI",
-  "sub_category": "",
-  "summary": "Open-source CUDA inference for local AI. Mistral Nano 95B on two RTX 3090s with 128K context, streaming and tool calls. 144.68 tok/s decode on a 16K code prompt with MTP (median of 3 runs).",
+  "category": "Evaluation & Benchmarks",
+  "sub_category": "benchmark",
+  "summary": "Local CUDA inference on consumer GPUs. Muse Glimmer 1.5 30B NVFP4 on one RTX 5090 Laptop \u2014 Truth Benchmark 200 #1 (184/200 \u00b7 92.0, 185.7 tok/s decode, 2.4K+ tok/s prefill, zero-VRAM on-demand vision) & Mistral Nano 95B on 2\u00d7 RTX 3090. 2-command Windows setup \u00b7 OpenAI API \u00b7 tool calls.",
   "maturity": "Unknown",
   "snapshot_count": 0
 }

@@ -4,37 +4,44 @@
   "description": "Modern embedded framework, using Rust and async.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "async",
+    "embedded",
+    "executor",
+    "rust",
+    "hal",
+    "drivers"
+  ],
   "stars": 10271,
   "forks": 1805,
   "open_issues": 289,
   "watchers": 52,
   "created_at": "2020-09-22T16:04:20Z",
-  "pushed_at": "2026-12-26T22:55:13Z",
+  "pushed_at": "2026-12-27T00:24:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/embassy-rs.png",
-  "radar_score": 72.11,
-  "impact": 91.61,
+  "radar_score": 72.12,
+  "impact": 91.63,
   "velocity": 55.8,
   "health": 63.75,
-  "global_percentile": 26.14,
+  "global_percentile": 27.0,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Modern embedded framework, using Rust and async.",
   "maturity": "Unknown",
   "stars_7d": 28,
-  "stars_30d": 120,
+  "stars_30d": 115,
   "stars_90d": 290,
   "star_growth_rate_7d": 4.0,
-  "star_growth_rate_30d": 4.0,
-  "star_growth_acceleration": 1.0,
+  "star_growth_rate_30d": 3.8333333333333335,
+  "star_growth_acceleration": 1.0434782608695652,
   "forks_7d": 7,
-  "forks_30d": 43,
+  "forks_30d": 41,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 256,
+  "snapshot_count": 257,
   "authenticity": {
-    "organic_confidence": 98.2,
+    "organic_confidence": 97.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,35 +50,35 @@
         "label": "Fork-to-star ratio",
         "score": 98.5,
         "weight": 0.22,
-        "detail": "1,805 forks for 10,269 stars (17.6%)."
+        "detail": "1,805 forks for 10,271 stars (17.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 99.9,
+        "score": 99.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
       },
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": null,
+        "score": 97.9,
         "weight": 0.18,
-        "detail": "Weekly star growth too small to compare."
+        "detail": "+28 stars vs +7 forks this week (expected ~5 forks)."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": null,
+        "score": 94.1,
         "weight": 0.14,
-        "detail": "No acceleration data."
+        "detail": "Weekly growth is 1.04x the monthly baseline."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 92.7,
         "weight": 0.12,
-        "detail": "289 open issues for 10,269 stars (2.8%)."
+        "detail": "289 open issues for 10,271 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +89,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 289 open issues for 10,269 stars (2.8%).",
-      "Fork-to-star ratio: 1,805 forks for 10,269 stars (17.6%).",
-      "Burst pattern: Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
+      "Issue engagement: 289 open issues for 10,271 stars (2.8%).",
+      "Growth acceleration: Weekly growth is 1.04x the monthly baseline.",
+      "Star/fork velocity alignment: +28 stars vs +7 forks this week (expected ~5 forks)."
     ],
     "red_flags": []
   }

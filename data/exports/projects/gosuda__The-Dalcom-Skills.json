@@ -24,9 +24,9 @@
   "maturity": "Unknown",
   "snapshot_count": 0,
   "authenticity": {
-    "organic_confidence": 48.4,
-    "verdict": "mixed",
-    "label": "Mixed Signals",
+    "organic_confidence": 42.8,
+    "verdict": "suspicious",
+    "label": "Low Confidence",
     "signals": [
       {
         "key": "fork_ratio",
@@ -59,9 +59,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 56.2,
+        "score": 35.6,
         "weight": 0.12,
-        "detail": "4 open issues for 945 stars (0.4%)."
+        "detail": "1 open issues for 945 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -75,7 +75,8 @@
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Fork-to-star ratio: 2 forks for 945 stars (0.2%)."
+      "Fork-to-star ratio: 2 forks for 945 stars (0.2%).",
+      "Issue engagement: 1 open issues for 945 stars (0.1%)."
     ]
   }
 }

@@ -4,8 +4,29 @@
   "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 11398,
+  "topics": [
+    "python",
+    "fine-tuning",
+    "gguf",
+    "huggingface",
+    "llm",
+    "lora",
+    "ollama",
+    "peft",
+    "qlora",
+    "cli",
+    "dpo",
+    "llmops",
+    "local-llm",
+    "machine-learning",
+    "sft",
+    "transformers",
+    "pytorch",
+    "consumer-gpu",
+    "local-ai",
+    "low-vram"
+  ],
+  "stars": 11403,
   "forks": 1886,
   "open_issues": 179,
   "watchers": 67,
@@ -17,25 +38,25 @@
   "impact": 92.46,
   "velocity": 71.89,
   "health": 63.38,
-  "global_percentile": 78.43,
+  "global_percentile": 79.29,
   "category": "AI Infrastructure",
   "sub_category": "gpu management",
   "summary": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
   "maturity": "Unknown",
-  "stars_7d": 112,
-  "stars_30d": 596,
-  "stars_90d": 1253,
-  "star_growth_rate_7d": 16.0,
-  "star_growth_rate_30d": 19.866666666666667,
-  "star_growth_acceleration": 0.8053691275167785,
-  "forks_7d": 17,
+  "stars_7d": 116,
+  "stars_30d": 603,
+  "stars_90d": 1238,
+  "star_growth_rate_7d": 16.571428571428573,
+  "star_growth_rate_30d": 20.1,
+  "star_growth_acceleration": 0.8244491826581379,
+  "forks_7d": 16,
   "forks_30d": 92,
   "days_since_last_push": 1,
   "freshness_score": 0.9900498337491681,
-  "snapshot_count": 212,
-  "why_trending": "Strong momentum with 112 new stars this week. Above-average growth velocity. High developer adoption with 17 new forks this week. Active in the AI Infrastructure category.",
+  "snapshot_count": 213,
+  "why_trending": "Strong momentum with 116 new stars this week. Above-average growth velocity. High developer adoption with 16 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 83.4,
+    "organic_confidence": 82.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,14 +65,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.7,
         "weight": 0.22,
-        "detail": "1,886 forks for 11,396 stars (16.5%)."
+        "detail": "1,886 forks for 11,403 stars (16.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 62.8,
+        "score": 61.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 80 stars (7 forks, 4.1x the daily average)."
+        "detail": "Largest 24h jump was 80 stars (7 forks, 4.2x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 83.6,
+        "score": 83.5,
         "weight": 0.12,
-        "detail": "179 open issues for 11,396 stars (1.6%)."
+        "detail": "179 open issues for 11,403 stars (1.6%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +104,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 179 open issues for 11,396 stars (1.6%).",
-      "Fork-to-star ratio: 1,886 forks for 11,396 stars (16.5%).",
+      "Issue engagement: 179 open issues for 11,403 stars (1.6%).",
+      "Fork-to-star ratio: 1,886 forks for 11,403 stars (16.5%).",
       "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []

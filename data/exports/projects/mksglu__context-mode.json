@@ -4,37 +4,58 @@
   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
   "language": "JavaScript",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 44734,
-  "forks": 2946,
-  "open_issues": 48,
+  "topics": [
+    "claude",
+    "claude-code",
+    "claude-code-plugins",
+    "mcp",
+    "skills",
+    "codex",
+    "copilot",
+    "opencode",
+    "antigravity",
+    "kiro",
+    "openclaw",
+    "claude-code-hooks",
+    "claude-code-skill",
+    "codex-cli",
+    "cursor-plugin",
+    "mcp-server",
+    "mcp-tools",
+    "pi-agent",
+    "zed-extension",
+    "context-mode"
+  ],
+  "stars": 44780,
+  "forks": 2948,
+  "open_issues": 50,
   "watchers": 136,
   "created_at": "2026-02-23T05:56:28Z",
   "pushed_at": "2026-12-27T04:25:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/mksglu.png",
-  "radar_score": 77.65,
+  "radar_score": 77.68,
   "impact": 96.97,
-  "velocity": 67.65,
+  "velocity": 67.72,
   "health": 60.75,
-  "global_percentile": 73.86,
+  "global_percentile": 74.86,
   "category": "AI Coding Tools",
   "sub_category": "cli tool",
   "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
   "maturity": "Unknown",
-  "stars_7d": 2018,
-  "stars_30d": 10198,
-  "stars_90d": 10347,
-  "star_growth_rate_7d": 288.2857142857143,
-  "star_growth_rate_30d": 339.93333333333334,
-  "star_growth_acceleration": 0.8480654470064158,
-  "forks_7d": 135,
-  "forks_30d": 569,
+  "stars_7d": 2003,
+  "stars_30d": 10270,
+  "stars_90d": 10413,
+  "star_growth_rate_7d": 286.14285714285717,
+  "star_growth_rate_30d": 342.3333333333333,
+  "star_growth_acceleration": 0.8358603421894563,
+  "forks_7d": 130,
+  "forks_30d": 571,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 458,
+  "snapshot_count": 459,
   "authenticity": {
-    "organic_confidence": 66.5,
+    "organic_confidence": 66.7,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 87.7,
         "weight": 0.22,
-        "detail": "2,946 forks for 44,708 stars (6.6%)."
+        "detail": "2,948 forks for 44,780 stars (6.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 48.6,
+        "score": 49.0,
         "weight": 0.24,
         "detail": "Largest 24h jump was 1,062 stars (-121 forks, 3.1x the daily average). Forks did not move at all."
       },
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 35.5,
+        "score": 36.2,
         "weight": 0.12,
-        "detail": "47 open issues for 44,708 stars (0.1%)."
+        "detail": "50 open issues for 44,780 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,11 +103,11 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 2,946 forks for 44,708 stars (6.6%).",
+      "Fork-to-star ratio: 2,948 forks for 44,780 stars (6.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 47 open issues for 44,708 stars (0.1%)."
+      "Issue engagement: 50 open issues for 44,780 stars (0.1%)."
     ]
   }
 }

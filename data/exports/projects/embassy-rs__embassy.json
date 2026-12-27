@@ -34,7 +34,7 @@
   "freshness_score": 1.0,
   "snapshot_count": 257,
   "authenticity": {
-    "organic_confidence": 97.5,
+    "organic_confidence": 98.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +43,7 @@
         "label": "Fork-to-star ratio",
         "score": 98.5,
         "weight": 0.22,
-        "detail": "1,805 forks for 10,271 stars (17.6%)."
+        "detail": "1,805 forks for 10,272 stars (17.6%)."
       },
       {
         "key": "burst",
@@ -55,23 +55,23 @@
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 97.9,
+        "score": null,
         "weight": 0.18,
-        "detail": "+28 stars vs +7 forks this week (expected ~5 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 94.1,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 1.04x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
         "label": "Issue engagement",
         "score": 92.7,
         "weight": 0.12,
-        "detail": "289 open issues for 10,271 stars (2.8%)."
+        "detail": "289 open issues for 10,272 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -82,9 +82,9 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 289 open issues for 10,271 stars (2.8%).",
-      "Growth acceleration: Weekly growth is 1.04x the monthly baseline.",
-      "Star/fork velocity alignment: +28 stars vs +7 forks this week (expected ~5 forks)."
+      "Issue engagement: 289 open issues for 10,272 stars (2.8%).",
+      "Fork-to-star ratio: 1,805 forks for 10,272 stars (17.6%).",
+      "Burst pattern: Largest 24h jump was 4 stars (3 forks, 1.0x the daily average)."
     ],
     "red_flags": []
   }

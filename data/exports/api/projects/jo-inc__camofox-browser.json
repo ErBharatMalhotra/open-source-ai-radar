@@ -4,37 +4,53 @@
   "description": "Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 12852,
+  "topics": [
+    "ai-agent",
+    "anti-bot",
+    "antidetect-browser",
+    "automation",
+    "bot-detection",
+    "browser-automation",
+    "cloudflare-bypass",
+    "headless-browser",
+    "javascript",
+    "nodejs",
+    "playwright",
+    "puppeteer",
+    "scraping",
+    "stealth-browser",
+    "web-scraping"
+  ],
+  "stars": 12853,
   "forks": 1316,
-  "open_issues": 34,
+  "open_issues": 14,
   "watchers": 27,
   "created_at": "2026-01-26T07:31:13Z",
-  "pushed_at": "2026-12-26T23:32:08Z",
+  "pushed_at": "2026-12-27T09:59:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/jo-inc.png",
-  "radar_score": 76.03,
+  "radar_score": 75.52,
   "impact": 90.52,
-  "velocity": 68.26,
+  "velocity": 66.8,
   "health": 63.75,
-  "global_percentile": 57.86,
+  "global_percentile": 52.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Stealth headless browser for AI agents \u2014 bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.",
   "maturity": "Unknown",
-  "stars_7d": 81,
-  "stars_30d": 350,
-  "stars_90d": 416,
-  "star_growth_rate_7d": 11.571428571428571,
-  "star_growth_rate_30d": 11.666666666666666,
-  "star_growth_acceleration": 0.9918367346938776,
+  "stars_7d": 85,
+  "stars_30d": 355,
+  "stars_90d": 421,
+  "star_growth_rate_7d": 12.142857142857142,
+  "star_growth_rate_30d": 11.833333333333334,
+  "star_growth_acceleration": 1.0261569416498992,
   "forks_7d": 8,
   "forks_30d": 36,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 390,
+  "snapshot_count": 391,
   "authenticity": {
-    "organic_confidence": 87.1,
+    "organic_confidence": 85.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +59,7 @@
         "label": "Fork-to-star ratio",
         "score": 100.0,
         "weight": 0.22,
-        "detail": "1,316 forks for 12,848 stars (10.2%)."
+        "detail": "1,316 forks for 12,853 stars (10.2%)."
       },
       {
         "key": "burst",
@@ -69,9 +85,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 47.8,
+        "score": 35.9,
         "weight": 0.12,
-        "detail": "33 open issues for 12,848 stars (0.3%)."
+        "detail": "14 open issues for 12,853 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -83,9 +99,11 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 23 stars (2 forks, 2.0x the daily average).",
-      "Fork-to-star ratio: 1,316 forks for 12,848 stars (10.2%).",
+      "Fork-to-star ratio: 1,316 forks for 12,853 stars (10.2%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": []
+    "red_flags": [
+      "Issue engagement: 14 open issues for 12,853 stars (0.1%)."
+    ]
   }
 }

@@ -4,28 +4,7 @@
   "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [
-    "python",
-    "fine-tuning",
-    "gguf",
-    "huggingface",
-    "llm",
-    "lora",
-    "ollama",
-    "peft",
-    "qlora",
-    "cli",
-    "dpo",
-    "llmops",
-    "local-llm",
-    "machine-learning",
-    "sft",
-    "transformers",
-    "pytorch",
-    "consumer-gpu",
-    "local-ai",
-    "low-vram"
-  ],
+  "topics": [],
   "stars": 11406,
   "forks": 1886,
   "open_issues": 179,
@@ -56,7 +35,7 @@
   "snapshot_count": 215,
   "why_trending": "Strong momentum with 119 new stars this week. Above-average growth velocity. High developer adoption with 16 new forks this week. Active in the AI Infrastructure category.",
   "authenticity": {
-    "organic_confidence": 85.8,
+    "organic_confidence": 82.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -77,16 +56,16 @@
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 89.5,
+        "score": null,
         "weight": 0.18,
-        "detail": "+110 stars vs +15 forks this week (expected ~18 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 96.1,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 0.79x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
@@ -105,8 +84,8 @@
     ],
     "reasons": [
       "Issue engagement: 179 open issues for 11,406 stars (1.6%).",
-      "Star/fork velocity alignment: +110 stars vs +15 forks this week (expected ~18 forks).",
-      "Growth acceleration: Weekly growth is 0.79x the monthly baseline."
+      "Maintenance cadence: Last push 2 days ago.",
+      "Fork-to-star ratio: 1,886 forks for 11,406 stars (16.5%)."
     ],
     "red_flags": []
   }

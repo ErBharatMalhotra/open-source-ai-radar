@@ -4,37 +4,58 @@
   "description": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
   "language": "Python",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 18646,
-  "forks": 2172,
-  "open_issues": 135,
+  "topics": [
+    "bigquery",
+    "duckdb",
+    "llm",
+    "postgresql",
+    "rag",
+    "text-to-sql",
+    "sql",
+    "text2sql",
+    "charts",
+    "context-engineering",
+    "genbi",
+    "ai-agents",
+    "business-intelligence",
+    "clickhouse",
+    "dashboard",
+    "databricks",
+    "generative-ai",
+    "mcp",
+    "semantic-layer",
+    "snowflake"
+  ],
+  "stars": 18647,
+  "forks": 2173,
+  "open_issues": 131,
   "watchers": 101,
   "created_at": "2024-03-13T06:18:20Z",
-  "pushed_at": "2026-12-25T11:23:56Z",
+  "pushed_at": "2026-12-28T02:32:05Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Canner.png",
-  "radar_score": 74.62,
+  "radar_score": 75.32,
   "impact": 94.49,
-  "velocity": 62.34,
-  "health": 60.01,
-  "global_percentile": 43.29,
+  "velocity": 63.81,
+  "health": 60.75,
+  "global_percentile": 50.71,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language questions into trusted dashboards, charts, and SQL across 20+ data sources, such as BigQuery, Snowflake, PostgreSQL, ClickHouse, Amazon Redshift, Databricks and more.",
   "maturity": "Unknown",
-  "stars_7d": 57,
-  "stars_30d": 233,
-  "stars_90d": 303,
-  "star_growth_rate_7d": 8.142857142857142,
-  "star_growth_rate_30d": 7.766666666666667,
-  "star_growth_acceleration": 1.0484365419987738,
-  "forks_7d": 12,
-  "forks_30d": 45,
-  "days_since_last_push": 2,
-  "freshness_score": 0.9801986733067553,
-  "snapshot_count": 373,
+  "stars_7d": 55,
+  "stars_30d": 234,
+  "stars_90d": 302,
+  "star_growth_rate_7d": 7.857142857142857,
+  "star_growth_rate_30d": 7.8,
+  "star_growth_acceleration": 1.0073260073260073,
+  "forks_7d": 15,
+  "forks_30d": 46,
+  "days_since_last_push": 0,
+  "freshness_score": 1.0,
+  "snapshot_count": 374,
   "authenticity": {
-    "organic_confidence": 90.8,
+    "organic_confidence": 90.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "2,172 forks for 18,646 stars (11.6%)."
+        "detail": "2,173 forks for 18,647 stars (11.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.4,
+        "score": 91.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 14 stars (3 forks, 1.9x the daily average)."
+        "detail": "Largest 24h jump was 14 stars (3 forks, 1.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,22 +90,22 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 66.7,
+        "score": 66.1,
         "weight": 0.12,
-        "detail": "135 open issues for 18,646 stars (0.7%)."
+        "detail": "131 open issues for 18,647 stars (0.7%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 98.6,
+        "score": 100,
         "weight": 0.1,
-        "detail": "Last push 2 days ago."
+        "detail": "Last push 0 days ago."
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 14 stars (3 forks, 1.9x the daily average).",
-      "Maintenance cadence: Last push 2 days ago.",
-      "Fork-to-star ratio: 2,172 forks for 18,646 stars (11.6%)."
+      "Burst pattern: Largest 24h jump was 14 stars (3 forks, 1.8x the daily average).",
+      "Fork-to-star ratio: 2,173 forks for 18,647 stars (11.7%).",
+      "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
   }

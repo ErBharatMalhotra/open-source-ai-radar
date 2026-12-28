@@ -4,35 +4,56 @@
   "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 28034,
+  "topics": [
+    "elasticsearch",
+    "hybrid-search",
+    "search-engine",
+    "vector-search",
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code",
+    "cli",
+    "code-search",
+    "cursor",
+    "full-text-search",
+    "jsonl",
+    "local-first",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "rag",
+    "rust",
+    "database"
+  ],
+  "stars": 28040,
   "forks": 1351,
-  "open_issues": 19,
+  "open_issues": 20,
   "watchers": 199,
   "created_at": "2026-06-30T04:32:45Z",
   "pushed_at": "2026-12-28T02:29:56Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/xerj-org.png",
-  "radar_score": 74.6,
-  "impact": 95.41,
-  "velocity": 65.67,
+  "radar_score": 74.66,
+  "impact": 95.42,
+  "velocity": 65.84,
   "health": 53.8,
-  "global_percentile": 42.86,
+  "global_percentile": 43.0,
   "category": "MCP",
   "sub_category": "server",
   "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
   "maturity": "Unknown",
-  "stars_7d": 272,
-  "stars_30d": 6330,
-  "stars_90d": 7767,
-  "star_growth_rate_7d": 38.857142857142854,
-  "star_growth_rate_30d": 211.0,
-  "star_growth_acceleration": 0.18415707515233581,
-  "forks_7d": -3,
-  "forks_30d": 10,
+  "stars_7d": 150,
+  "stars_30d": 6010,
+  "stars_90d": 6719,
+  "star_growth_rate_7d": 21.428571428571427,
+  "star_growth_rate_30d": 200.33333333333334,
+  "star_growth_acceleration": 0.10696458283812692,
+  "forks_7d": -6,
+  "forks_30d": -4,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 237,
+  "snapshot_count": 238,
   "authenticity": {
     "organic_confidence": 48.8,
     "verdict": "mixed",
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 80.8,
         "weight": 0.22,
-        "detail": "1,351 forks for 28,033 stars (4.8%)."
+        "detail": "1,351 forks for 28,040 stars (4.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 6.8,
+        "score": 6.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 1,518 stars (-1 forks, 8.1x the daily average). Forks did not move at all."
+        "detail": "Largest 24h jump was 1,518 stars (-1 forks, 8.2x the daily average). Forks did not move at all."
       },
       {
         "key": "alignment",
@@ -69,9 +90,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 31.4,
+        "score": 32.1,
         "weight": 0.12,
-        "detail": "18 open issues for 28,033 stars (0.1%)."
+        "detail": "20 open issues for 28,040 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,12 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,351 forks for 28,033 stars (4.8%).",
+      "Fork-to-star ratio: 1,351 forks for 28,040 stars (4.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 1,518 stars (-1 forks, 8.1x the daily average). Forks did not move at all.",
-      "Issue engagement: 18 open issues for 28,033 stars (0.1%)."
+      "Burst pattern: Largest 24h jump was 1,518 stars (-1 forks, 8.2x the daily average). Forks did not move at all.",
+      "Issue engagement: 20 open issues for 28,040 stars (0.1%)."
     ]
   }
 }

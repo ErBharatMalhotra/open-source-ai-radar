@@ -4,8 +4,21 @@
   "description": "\ud83d\udd0d\u5927\u6a21\u578b\u5e94\u7528\u5f00\u53d1\u5b9e\u6218\u4e00\uff1aRAG \u6280\u672f\u5168\u6808\u6307\u5357\uff0c\u5728\u7ebf\u9605\u8bfb\u5730\u5740\uff1ahttps://datawhalechina.github.io/all-in-rag/",
   "language": "Python",
   "license": null,
-  "topics": [],
-  "stars": 13856,
+  "topics": [
+    "embedding",
+    "kimi-k2",
+    "langchain",
+    "llama-index",
+    "llm",
+    "milvus",
+    "multimodal",
+    "rag",
+    "ai",
+    "neo4j",
+    "python",
+    "deepseek"
+  ],
+  "stars": 13859,
   "forks": 7149,
   "open_issues": 21,
   "watchers": 30,
@@ -13,29 +26,29 @@
   "pushed_at": "2026-11-16T11:47:34Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/datawhalechina.png",
-  "radar_score": 70.57,
-  "impact": 92.59,
+  "radar_score": 70.52,
+  "impact": 92.6,
   "velocity": 64.61,
-  "health": 43.67,
-  "global_percentile": 18.43,
+  "health": 43.46,
+  "global_percentile": 19.43,
   "category": "RAG",
   "sub_category": "rag framework",
   "summary": "\ud83d\udd0d\u5927\u6a21\u578b\u5e94\u7528\u5f00\u53d1\u5b9e\u6218\u4e00\uff1aRAG \u6280\u672f\u5168\u6808\u6307\u5357\uff0c\u5728\u7ebf\u9605\u8bfb\u5730\u5740\uff1ahttps://datawhalechina.github.io/all-in-rag/",
   "maturity": "Unknown",
-  "stars_7d": 94,
-  "stars_30d": 456,
-  "stars_90d": 606,
-  "star_growth_rate_7d": 13.428571428571429,
-  "star_growth_rate_30d": 15.2,
-  "star_growth_acceleration": 0.8834586466165414,
-  "forks_7d": 68,
-  "forks_30d": 260,
-  "days_since_last_push": 41,
-  "freshness_score": 0.6636502501363194,
-  "snapshot_count": 376,
+  "stars_7d": 115,
+  "stars_30d": 469,
+  "stars_90d": 617,
+  "star_growth_rate_7d": 16.428571428571427,
+  "star_growth_rate_30d": 15.633333333333333,
+  "star_growth_acceleration": 1.0508681084374047,
+  "forks_7d": 80,
+  "forks_30d": 266,
+  "days_since_last_push": 42,
+  "freshness_score": 0.6570468198150567,
+  "snapshot_count": 377,
   "why_trending": "Strong momentum with 142 new stars this week. Above-average growth velocity. High developer adoption with 104 new forks this week. Active in the RAG category.",
   "authenticity": {
-    "organic_confidence": 82.3,
+    "organic_confidence": 82.5,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +57,12 @@
         "label": "Fork-to-star ratio",
         "score": 95,
         "weight": 0.22,
-        "detail": "7,136 forks for 13,835 stars (51.6%)."
+        "detail": "7,149 forks for 13,859 stars (51.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.9,
+        "score": 92.4,
         "weight": 0.24,
         "detail": "Largest 24h jump was 27 stars (18 forks, 1.8x the daily average)."
       },
@@ -72,20 +85,20 @@
         "label": "Issue engagement",
         "score": 40.2,
         "weight": 0.12,
-        "detail": "21 open issues for 13,835 stars (0.2%)."
+        "detail": "21 open issues for 13,859 stars (0.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 82.2,
+        "score": 82.0,
         "weight": 0.1,
-        "detail": "Last push 41 days ago."
+        "detail": "Last push 42 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 41 days ago.",
+      "Maintenance cadence: Last push 42 days ago.",
       "Burst pattern: Largest 24h jump was 27 stars (18 forks, 1.8x the daily average).",
-      "Fork-to-star ratio: 7,136 forks for 13,835 stars (51.6%)."
+      "Fork-to-star ratio: 7,149 forks for 13,859 stars (51.6%)."
     ],
     "red_flags": []
   }

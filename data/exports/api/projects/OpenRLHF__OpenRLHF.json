@@ -4,37 +4,46 @@
   "description": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 10246,
-  "forks": 1104,
+  "topics": [
+    "transformers",
+    "vllm",
+    "large-language-models",
+    "raylib",
+    "reinforcement-learning-from-human-feedback",
+    "reinforcement-learning",
+    "proximal-policy-optimization",
+    "visual-language-models"
+  ],
+  "stars": 10247,
+  "forks": 1105,
   "open_issues": 333,
   "watchers": 51,
   "created_at": "2023-07-30T02:20:13Z",
   "pushed_at": "2026-12-17T05:22:03Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/OpenRLHF.png",
-  "radar_score": 69.58,
+  "radar_score": 69.42,
   "impact": 90.87,
   "velocity": 51.9,
-  "health": 60.27,
-  "global_percentile": 13.29,
+  "health": 59.63,
+  "global_percentile": 21.43,
   "category": "Multimodal AI",
   "sub_category": "vision-language",
   "summary": "An Easy-to-use, Scalable and High-performance Agentic RL Framework based on Ray (PPO & DAPO & REINFORCE++ &  VLM & TIS & vLLM & Ray & Async  RL)",
   "maturity": "Unknown",
-  "stars_7d": 12,
-  "stars_30d": 56,
-  "stars_90d": 155,
-  "star_growth_rate_7d": 1.7142857142857142,
-  "star_growth_rate_30d": 1.9310344827586208,
-  "star_growth_acceleration": 0.8877551020408162,
-  "forks_7d": 10,
-  "forks_30d": 30,
-  "days_since_last_push": 10,
-  "freshness_score": 0.9048374180359595,
-  "snapshot_count": 211,
+  "stars_7d": 14,
+  "stars_30d": 59,
+  "stars_90d": 157,
+  "star_growth_rate_7d": 2.0,
+  "star_growth_rate_30d": 1.9666666666666666,
+  "star_growth_acceleration": 1.0169491525423728,
+  "forks_7d": 13,
+  "forks_30d": 33,
+  "days_since_last_push": 12,
+  "freshness_score": 0.8869204367171575,
+  "snapshot_count": 212,
   "authenticity": {
-    "organic_confidence": 93.8,
+    "organic_confidence": 93.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +52,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.8,
         "weight": 0.22,
-        "detail": "1,104 forks for 10,246 stars (10.8%)."
+        "detail": "1,105 forks for 10,247 stars (10.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 88.4,
+        "score": 88.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 4 stars (1 forks, 2.1x the daily average)."
       },
@@ -71,20 +80,20 @@
         "label": "Issue engagement",
         "score": 94.2,
         "weight": 0.12,
-        "detail": "333 open issues for 10,246 stars (3.3%)."
+        "detail": "333 open issues for 10,247 stars (3.2%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 93.3,
+        "score": 92.8,
         "weight": 0.1,
-        "detail": "Last push 11 days ago."
+        "detail": "Last push 12 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 4 stars (1 forks, 2.1x the daily average).",
-      "Maintenance cadence: Last push 11 days ago.",
-      "Issue engagement: 333 open issues for 10,246 stars (3.3%)."
+      "Maintenance cadence: Last push 12 days ago.",
+      "Issue engagement: 333 open issues for 10,247 stars (3.2%)."
     ],
     "red_flags": []
   }

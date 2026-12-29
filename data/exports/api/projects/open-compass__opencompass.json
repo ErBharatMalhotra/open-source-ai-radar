@@ -4,37 +4,43 @@
   "description": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 7727,
-  "forks": 978,
+  "topics": [
+    "evaluation",
+    "benchmark",
+    "large-language-model",
+    "llm",
+    "llm-eval"
+  ],
+  "stars": 7731,
+  "forks": 981,
   "open_issues": 147,
   "watchers": 30,
   "created_at": "2023-06-15T12:42:58Z",
   "pushed_at": "2026-12-28T09:16:41Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/open-compass.png",
-  "radar_score": 70.92,
-  "impact": 88.46,
-  "velocity": 55.99,
-  "health": 63.75,
-  "global_percentile": 32.71,
+  "radar_score": 70.84,
+  "impact": 88.65,
+  "velocity": 55.82,
+  "health": 63.38,
+  "global_percentile": 26.71,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.",
   "maturity": "Unknown",
-  "stars_7d": 5,
-  "stars_30d": 70,
-  "stars_90d": 242,
-  "star_growth_rate_7d": 1.6666666666666667,
-  "star_growth_rate_30d": 2.5925925925925926,
-  "star_growth_acceleration": 0.6428571428571429,
-  "forks_7d": 5,
-  "forks_30d": 48,
-  "days_since_last_push": 0,
-  "freshness_score": 1.0,
-  "snapshot_count": 125,
+  "stars_7d": 22,
+  "stars_30d": 75,
+  "stars_90d": 246,
+  "star_growth_rate_7d": 3.142857142857143,
+  "star_growth_rate_30d": 2.586206896551724,
+  "star_growth_acceleration": 1.2152380952380952,
+  "forks_7d": 14,
+  "forks_30d": 54,
+  "days_since_last_push": 1,
+  "freshness_score": 0.9900498337491681,
+  "snapshot_count": 126,
   "authenticity": {
-    "organic_confidence": 94.3,
+    "organic_confidence": 94.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,7 +49,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "978 forks for 7,727 stars (12.7%)."
+        "detail": "981 forks for 7,731 stars (12.7%)."
       },
       {
         "key": "burst",
@@ -71,20 +77,20 @@
         "label": "Issue engagement",
         "score": 88.5,
         "weight": 0.12,
-        "detail": "147 open issues for 7,727 stars (1.9%)."
+        "detail": "147 open issues for 7,731 stars (1.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 100,
+        "score": 99.3,
         "weight": 0.1,
-        "detail": "Last push 0 days ago."
+        "detail": "Last push 1 days ago."
       }
     ],
     "reasons": [
-      "Issue engagement: 147 open issues for 7,727 stars (1.9%).",
+      "Issue engagement: 147 open issues for 7,731 stars (1.9%).",
       "Burst pattern: No single-day star surge in the last 30 days.",
-      "Fork-to-star ratio: 978 forks for 7,727 stars (12.7%)."
+      "Maintenance cadence: Last push 1 days ago."
     ],
     "red_flags": []
   }

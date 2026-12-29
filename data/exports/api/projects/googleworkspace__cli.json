@@ -4,7 +4,24 @@
   "description": " Community CLI for Google Workspace APIs.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "google-workspace",
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "cli",
+    "discovery-api",
+    "google-admin",
+    "google-api",
+    "google-calendar",
+    "google-chat",
+    "google-docs",
+    "google-drive",
+    "google-sheets",
+    "oauth2",
+    "rust",
+    "gemini-cli-extension"
+  ],
   "stars": 32954,
   "forks": 2067,
   "open_issues": 136,
@@ -13,28 +30,28 @@
   "pushed_at": "2026-12-15T16:08:39Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/googleworkspace.png",
-  "radar_score": 75.06,
+  "radar_score": 74.98,
   "impact": 95.57,
   "velocity": 62.64,
-  "health": 59.63,
-  "global_percentile": 48.14,
+  "health": 59.32,
+  "global_percentile": 47.29,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": " Community CLI for Google Workspace APIs.",
   "maturity": "Unknown",
-  "stars_7d": 106,
-  "stars_30d": 406,
-  "stars_90d": 508,
-  "star_growth_rate_7d": 15.142857142857142,
-  "star_growth_rate_30d": 13.533333333333333,
-  "star_growth_acceleration": 1.1189303307529908,
-  "forks_7d": 12,
+  "stars_7d": 104,
+  "stars_30d": 404,
+  "stars_90d": 503,
+  "star_growth_rate_7d": 14.857142857142858,
+  "star_growth_rate_30d": 13.466666666666667,
+  "star_growth_acceleration": 1.1032531824611034,
+  "forks_7d": 13,
   "forks_30d": 43,
-  "days_since_last_push": 12,
-  "freshness_score": 0.8869204367171575,
-  "snapshot_count": 430,
+  "days_since_last_push": 13,
+  "freshness_score": 0.8780954309205613,
+  "snapshot_count": 431,
   "authenticity": {
-    "organic_confidence": 81.7,
+    "organic_confidence": 81.3,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +60,12 @@
         "label": "Fork-to-star ratio",
         "score": 86.6,
         "weight": 0.22,
-        "detail": "2,066 forks for 32,953 stars (6.3%)."
+        "detail": "2,067 forks for 32,954 stars (6.3%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 85.5,
+        "score": 84.8,
         "weight": 0.24,
         "detail": "Largest 24h jump was 31 stars (4 forks, 2.3x the daily average)."
       },
@@ -71,20 +88,20 @@
         "label": "Issue engagement",
         "score": 55.6,
         "weight": 0.12,
-        "detail": "136 open issues for 32,953 stars (0.4%)."
+        "detail": "136 open issues for 32,954 stars (0.4%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 92.8,
+        "score": 92.4,
         "weight": 0.1,
-        "detail": "Last push 12 days ago."
+        "detail": "Last push 13 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 31 stars (4 forks, 2.3x the daily average).",
-      "Fork-to-star ratio: 2,066 forks for 32,953 stars (6.3%).",
-      "Maintenance cadence: Last push 12 days ago."
+      "Fork-to-star ratio: 2,067 forks for 32,954 stars (6.3%).",
+      "Maintenance cadence: Last push 13 days ago."
     ],
     "red_flags": []
   }

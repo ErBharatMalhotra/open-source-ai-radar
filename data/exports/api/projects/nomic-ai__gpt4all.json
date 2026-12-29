@@ -4,7 +4,10 @@
   "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "llm-inference",
+    "ai-chat"
+  ],
   "stars": 77335,
   "forks": 8239,
   "open_issues": 731,
@@ -17,22 +20,22 @@
   "impact": 99.08,
   "velocity": 53.24,
   "health": 38.75,
-  "global_percentile": 11.57,
+  "global_percentile": 12.0,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
   "maturity": "Unknown",
-  "stars_7d": 2,
-  "stars_30d": -9,
+  "stars_7d": 3,
+  "stars_30d": -8,
   "stars_90d": 3,
-  "star_growth_rate_7d": 0.2857142857142857,
-  "star_growth_rate_30d": -0.3,
+  "star_growth_rate_7d": 0.42857142857142855,
+  "star_growth_rate_30d": -0.26666666666666666,
   "star_growth_acceleration": 1.0,
-  "forks_7d": -9,
+  "forks_7d": -6,
   "forks_30d": -21,
-  "days_since_last_push": 579,
-  "freshness_score": 0.0030579821764233073,
-  "snapshot_count": 337,
+  "days_since_last_push": 580,
+  "freshness_score": 0.0030275547453758153,
+  "snapshot_count": 338,
   "authenticity": {
     "organic_confidence": 59.2,
     "verdict": "mixed",
@@ -43,7 +46,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.9,
         "weight": 0.22,
-        "detail": "8,239 forks for 77,336 stars (10.7%)."
+        "detail": "8,239 forks for 77,335 stars (10.7%)."
       },
       {
         "key": "burst",
@@ -71,21 +74,21 @@
         "label": "Issue engagement",
         "score": 73.4,
         "weight": 0.12,
-        "detail": "731 open issues for 77,336 stars (0.9%)."
+        "detail": "731 open issues for 77,335 stars (0.9%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
         "score": 25,
         "weight": 0.1,
-        "detail": "Last push 579 days ago."
+        "detail": "Last push 580 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 8,239 forks for 77,336 stars (10.7%)."
+      "Fork-to-star ratio: 8,239 forks for 77,335 stars (10.7%)."
     ],
     "red_flags": [
-      "Maintenance cadence: Last push 579 days ago.",
+      "Maintenance cadence: Last push 580 days ago.",
       "Burst pattern: Largest 24h jump was 9 stars (1 forks, 9.0x the daily average)."
     ]
   }

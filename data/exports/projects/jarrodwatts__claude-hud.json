@@ -4,7 +4,15 @@
   "description": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "language": "JavaScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "anthropic",
+    "claude",
+    "claude-code",
+    "cli",
+    "plugin",
+    "statusline",
+    "typescript"
+  ],
   "stars": 29455,
   "forks": 1367,
   "open_issues": 11,
@@ -17,24 +25,24 @@
   "impact": 93.13,
   "velocity": 58.64,
   "health": 50.0,
-  "global_percentile": 17.86,
+  "global_percentile": 19.0,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
   "maturity": "Unknown",
-  "stars_7d": 32,
-  "stars_30d": 137,
-  "stars_90d": 177,
-  "star_growth_rate_7d": 4.571428571428571,
-  "star_growth_rate_30d": 4.566666666666666,
-  "star_growth_acceleration": 1.0010427528675703,
+  "stars_7d": 28,
+  "stars_30d": 135,
+  "stars_90d": 173,
+  "star_growth_rate_7d": 4.0,
+  "star_growth_rate_30d": 4.5,
+  "star_growth_acceleration": 0.8888888888888888,
   "forks_7d": 5,
-  "forks_30d": 16,
+  "forks_30d": 17,
   "days_since_last_push": 11,
   "freshness_score": 0.8958341352965282,
-  "snapshot_count": 382,
+  "snapshot_count": 383,
   "authenticity": {
-    "organic_confidence": 72.4,
+    "organic_confidence": 72.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 79.6,
         "weight": 0.22,
-        "detail": "1,366 forks for 29,455 stars (4.6%)."
+        "detail": "1,367 forks for 29,455 stars (4.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 78.9,
+        "score": 77.8,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 12 stars (0 forks, 2.7x the daily average)."
+        "detail": "Largest 24h jump was 12 stars (0 forks, 2.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,8 +90,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 12 stars (0 forks, 2.7x the daily average).",
-      "Fork-to-star ratio: 1,366 forks for 29,455 stars (4.6%).",
+      "Burst pattern: Largest 24h jump was 12 stars (0 forks, 2.8x the daily average).",
+      "Fork-to-star ratio: 1,367 forks for 29,455 stars (4.6%).",
       "Maintenance cadence: Last push 11 days ago."
     ],
     "red_flags": [

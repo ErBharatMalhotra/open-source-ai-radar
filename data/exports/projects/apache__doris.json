@@ -4,7 +4,26 @@
   "description": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "language": "Java",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "olap",
+    "database",
+    "hudi",
+    "iceberg",
+    "real-time",
+    "sql",
+    "bigquery",
+    "delta-lake",
+    "lakehouse",
+    "query-engine",
+    "redshift",
+    "snowflake",
+    "agent",
+    "ai",
+    "paimon",
+    "observability",
+    "search",
+    "vector"
+  ],
   "stars": 16377,
   "forks": 4088,
   "open_issues": 557,
@@ -17,22 +36,22 @@
   "impact": 95.81,
   "velocity": 58.64,
   "health": 63.75,
-  "global_percentile": 44.29,
+  "global_percentile": 44.43,
   "category": "AI Agents",
   "sub_category": "",
   "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
   "maturity": "Unknown",
-  "stars_7d": 41,
-  "stars_30d": 103,
+  "stars_7d": 37,
+  "stars_30d": 100,
   "stars_90d": 130,
-  "star_growth_rate_7d": 5.857142857142857,
-  "star_growth_rate_30d": 3.433333333333333,
-  "star_growth_acceleration": 1.7059639389736476,
-  "forks_7d": 18,
-  "forks_30d": 42,
+  "star_growth_rate_7d": 5.285714285714286,
+  "star_growth_rate_30d": 3.3333333333333335,
+  "star_growth_acceleration": 1.5857142857142856,
+  "forks_7d": 19,
+  "forks_30d": 44,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 180,
+  "snapshot_count": 181,
   "authenticity": {
     "organic_confidence": 91.0,
     "verdict": "organic",
@@ -43,12 +62,12 @@
         "label": "Fork-to-star ratio",
         "score": 97.0,
         "weight": 0.22,
-        "detail": "4,086 forks for 16,377 stars (24.9%)."
+        "detail": "4,088 forks for 16,377 stars (25.0%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 79.8,
+        "score": 79.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 9 stars (1 forks, 2.7x the daily average)."
       },
@@ -84,7 +103,7 @@
     "reasons": [
       "Burst pattern: Largest 24h jump was 9 stars (1 forks, 2.7x the daily average).",
       "Issue engagement: 557 open issues for 16,377 stars (3.4%).",
-      "Fork-to-star ratio: 4,086 forks for 16,377 stars (24.9%)."
+      "Fork-to-star ratio: 4,088 forks for 16,377 stars (25.0%)."
     ],
     "red_flags": []
   }

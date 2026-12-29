@@ -4,7 +4,11 @@
   "description": "Embeddable Postgres with real-time, reactive bindings.",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "database",
+    "postgres",
+    "wasm"
+  ],
   "stars": 16495,
   "forks": 515,
   "open_issues": 125,
@@ -13,28 +17,28 @@
   "pushed_at": "2026-12-23T20:57:08Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/electric-sql.png",
-  "radar_score": 70.54,
-  "impact": 91.21,
-  "velocity": 56.3,
-  "health": 57.39,
-  "global_percentile": 19.86,
+  "radar_score": 70.45,
+  "impact": 91.22,
+  "velocity": 56.29,
+  "health": 57.05,
+  "global_percentile": 19.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Embeddable Postgres with real-time, reactive bindings.",
   "maturity": "Unknown",
-  "stars_7d": 21,
-  "stars_30d": 105,
+  "stars_7d": 19,
+  "stars_30d": 106,
   "stars_90d": 247,
-  "star_growth_rate_7d": 3.0,
-  "star_growth_rate_30d": 3.5,
-  "star_growth_acceleration": 0.8571428571428571,
+  "star_growth_rate_7d": 2.7142857142857144,
+  "star_growth_rate_30d": 3.533333333333333,
+  "star_growth_acceleration": 0.7681940700808626,
   "forks_7d": 10,
-  "forks_30d": 28,
-  "days_since_last_push": 5,
-  "freshness_score": 0.951229424500714,
-  "snapshot_count": 274,
+  "forks_30d": 29,
+  "days_since_last_push": 6,
+  "freshness_score": 0.9417645335842487,
+  "snapshot_count": 275,
   "authenticity": {
-    "organic_confidence": 78.6,
+    "organic_confidence": 78.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,7 +52,7 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 84.9,
+        "score": 86.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 8 stars (3 forks, 2.3x the daily average)."
       },
@@ -76,14 +80,14 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 96.4,
+        "score": 95.7,
         "weight": 0.1,
-        "detail": "Last push 5 days ago."
+        "detail": "Last push 6 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 8 stars (3 forks, 2.3x the daily average).",
-      "Maintenance cadence: Last push 5 days ago."
+      "Maintenance cadence: Last push 6 days ago."
     ],
     "red_flags": []
   }

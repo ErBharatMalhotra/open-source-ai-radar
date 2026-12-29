@@ -22,5 +22,61 @@
   "sub_category": "",
   "summary": "\u7075\u6816\uff1a\u5728\u81ea\u5df1\u7684\u7535\u8111\u4e0a\u521b\u5efa AI \u89d2\u8272\u3001\u7f16\u5199\u4e16\u754c\uff0c\u4e0e\u89d2\u8272\u804a\u5929\u5e76\u5171\u540c\u5ef6\u7eed\u6545\u4e8b\u3002",
   "maturity": "Unknown",
-  "snapshot_count": 0
+  "snapshot_count": 0,
+  "authenticity": {
+    "organic_confidence": 29.0,
+    "verdict": "suspicious",
+    "label": "Low Confidence",
+    "signals": [
+      {
+        "key": "fork_ratio",
+        "label": "Fork-to-star ratio",
+        "score": 5,
+        "weight": 0.22,
+        "detail": "0 forks for 131 stars (0.0%)."
+      },
+      {
+        "key": "burst",
+        "label": "Burst pattern",
+        "score": null,
+        "weight": 0.24,
+        "detail": "Not enough snapshots yet."
+      },
+      {
+        "key": "alignment",
+        "label": "Star/fork velocity alignment",
+        "score": null,
+        "weight": 0.18,
+        "detail": "Weekly star growth too small to compare."
+      },
+      {
+        "key": "acceleration",
+        "label": "Growth acceleration",
+        "score": null,
+        "weight": 0.14,
+        "detail": "No acceleration data."
+      },
+      {
+        "key": "engagement",
+        "label": "Issue engagement",
+        "score": 25,
+        "weight": 0.12,
+        "detail": "0 open issues for 131 stars (0.0%)."
+      },
+      {
+        "key": "maintenance",
+        "label": "Maintenance cadence",
+        "score": 86.7,
+        "weight": 0.1,
+        "detail": "Last push 26 days ago."
+      }
+    ],
+    "reasons": [
+      "Maintenance cadence: Last push 26 days ago."
+    ],
+    "red_flags": [
+      "Fork-to-star ratio: 0 forks for 131 stars (0.0%).",
+      "Issue engagement: 0 open issues for 131 stars (0.0%)."
+    ]
+  }
 }

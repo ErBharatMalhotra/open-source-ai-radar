@@ -4,7 +4,13 @@
   "description": "\u672c\u9879\u76ee\u65e8\u5728\u5206\u4eab\u5927\u6a21\u578b\u76f8\u5173\u6280\u672f\u539f\u7406\u4ee5\u53ca\u5b9e\u6218\u7ecf\u9a8c\uff08\u5927\u6a21\u578b\u5de5\u7a0b\u5316\u3001\u5927\u6a21\u578b\u5e94\u7528\u843d\u5730\uff09",
   "language": "HTML",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "llm",
+    "llm-inference",
+    "llm-serving",
+    "llm-training",
+    "llmops"
+  ],
   "stars": 25361,
   "forks": 2853,
   "open_issues": 17,
@@ -15,16 +21,16 @@
   "owner_avatar": "https://github.com/liguodongiot.png",
   "radar_score": 66.38,
   "impact": 96.12,
-  "velocity": 50.27,
+  "velocity": 50.26,
   "health": 41.35,
-  "global_percentile": 7.57,
+  "global_percentile": 7.43,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "\u672c\u9879\u76ee\u65e8\u5728\u5206\u4eab\u5927\u6a21\u578b\u76f8\u5173\u6280\u672f\u539f\u7406\u4ee5\u53ca\u5b9e\u6218\u7ecf\u9a8c\uff08\u5927\u6a21\u578b\u5de5\u7a0b\u5316\u3001\u5927\u6a21\u578b\u5e94\u7528\u843d\u5730\uff09",
   "maturity": "Unknown",
   "stars_7d": 17,
   "stars_30d": 49,
-  "stars_90d": 124,
+  "stars_90d": 121,
   "star_growth_rate_7d": 2.8333333333333335,
   "star_growth_rate_30d": 1.6333333333333333,
   "star_growth_acceleration": 1.7346938775510206,
@@ -32,9 +38,9 @@
   "forks_30d": -6,
   "days_since_last_push": 76,
   "freshness_score": 0.46766642700990924,
-  "snapshot_count": 261,
+  "snapshot_count": 262,
   "authenticity": {
-    "organic_confidence": 68.7,
+    "organic_confidence": 68.3,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -48,9 +54,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 56.8,
+        "score": 55.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 8 stars (-1 forks, 4.6x the daily average)."
+        "detail": "Largest 24h jump was 8 stars (-1 forks, 4.7x the daily average)."
       },
       {
         "key": "alignment",

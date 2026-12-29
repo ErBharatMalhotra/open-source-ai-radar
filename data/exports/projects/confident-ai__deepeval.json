@@ -4,10 +4,17 @@
   "description": "The LLM Evaluation Framework",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "evaluation-metrics",
+    "evaluation-framework",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-evaluation-metrics",
+    "python"
+  ],
   "stars": 20542,
   "forks": 2598,
-  "open_issues": 434,
+  "open_issues": 436,
   "watchers": 65,
   "created_at": "2023-08-10T05:35:04Z",
   "pushed_at": "2026-12-29T08:56:14Z",
@@ -15,26 +22,26 @@
   "owner_avatar": "https://github.com/confident-ai.png",
   "radar_score": 76.04,
   "impact": 94.29,
-  "velocity": 63.96,
+  "velocity": 63.97,
   "health": 63.75,
   "global_percentile": 57.14,
   "category": "Evaluation & Benchmarks",
   "sub_category": "benchmark",
   "summary": "The LLM Evaluation Framework",
   "maturity": "Unknown",
-  "stars_7d": 161,
-  "stars_30d": 823,
-  "stars_90d": 934,
-  "star_growth_rate_7d": 23.0,
-  "star_growth_rate_30d": 27.433333333333334,
-  "star_growth_acceleration": 0.8383961117861483,
-  "forks_7d": 106,
-  "forks_30d": 310,
+  "stars_7d": 145,
+  "stars_30d": 820,
+  "stars_90d": 926,
+  "star_growth_rate_7d": 20.714285714285715,
+  "star_growth_rate_30d": 27.333333333333332,
+  "star_growth_acceleration": 0.7578397212543555,
+  "forks_7d": 100,
+  "forks_30d": 311,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 419,
+  "snapshot_count": 420,
   "authenticity": {
-    "organic_confidence": 79.4,
+    "organic_confidence": 79.7,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "2,597 forks for 20,541 stars (12.6%)."
+        "detail": "2,598 forks for 20,542 stars (12.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 47.0,
+        "score": 47.7,
         "weight": 0.24,
         "detail": "Largest 24h jump was 156 stars (9 forks, 5.7x the daily average)."
       },
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 90.3,
+        "score": 90.4,
         "weight": 0.12,
-        "detail": "432 open issues for 20,541 stars (2.1%)."
+        "detail": "436 open issues for 20,542 stars (2.1%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 432 open issues for 20,541 stars (2.1%).",
-      "Fork-to-star ratio: 2,597 forks for 20,541 stars (12.6%).",
+      "Issue engagement: 436 open issues for 20,542 stars (2.1%).",
+      "Fork-to-star ratio: 2,598 forks for 20,542 stars (12.6%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

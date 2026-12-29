@@ -4,7 +4,13 @@
   "description": "MCP server to provide Figma layout information to AI coding agents like Cursor",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai",
+    "cursor",
+    "figma",
+    "mcp",
+    "typescript"
+  ],
   "stars": 16512,
   "forks": 1319,
   "open_issues": 3,
@@ -14,17 +20,17 @@
   "owner_login": "",
   "owner_avatar": "https://github.com/GLips.png",
   "radar_score": 69.36,
-  "impact": 92.84,
-  "velocity": 52.63,
+  "impact": 92.85,
+  "velocity": 52.64,
   "health": 55.19,
-  "global_percentile": 15.43,
+  "global_percentile": 15.14,
   "category": "MCP",
   "sub_category": "server",
   "summary": "MCP server to provide Figma layout information to AI coding agents like Cursor",
   "maturity": "Unknown",
   "stars_7d": 42,
   "stars_30d": 177,
-  "stars_90d": 286,
+  "stars_90d": 280,
   "star_growth_rate_7d": 6.0,
   "star_growth_rate_30d": 5.9,
   "star_growth_acceleration": 1.0169491525423728,
@@ -32,9 +38,9 @@
   "forks_30d": 19,
   "days_since_last_push": 9,
   "freshness_score": 0.9139311852712282,
-  "snapshot_count": 318,
+  "snapshot_count": 319,
   "authenticity": {
-    "organic_confidence": 81.4,
+    "organic_confidence": 81.2,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +54,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 93.0,
+        "score": 92.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 10 stars (-1 forks, 1.7x the daily average)."
+        "detail": "Largest 24h jump was 10 stars (0 forks, 1.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,8 +88,8 @@
       }
     ],
     "reasons": [
+      "Burst pattern: Largest 24h jump was 10 stars (0 forks, 1.8x the daily average).",
       "Fork-to-star ratio: 1,319 forks for 16,512 stars (8.0%).",
-      "Burst pattern: Largest 24h jump was 10 stars (-1 forks, 1.7x the daily average).",
       "Maintenance cadence: Last push 9 days ago."
     ],
     "red_flags": [

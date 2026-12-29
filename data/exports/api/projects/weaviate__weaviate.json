@@ -4,9 +4,30 @@
   "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database\u200b.",
   "language": "Go",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "search-engine",
+    "semantic-search",
+    "semantic-search-engine",
+    "vector-search",
+    "vector-search-engine",
+    "vector-database",
+    "approximate-nearest-neighbor-search",
+    "image-search",
+    "hnsw",
+    "information-retrieval",
+    "mlops",
+    "nearest-neighbor-search",
+    "neural-search",
+    "recommender-system",
+    "similarity-search",
+    "vectors",
+    "generative-search",
+    "hybrid-search",
+    "weaviate",
+    "grpc"
+  ],
   "stars": 17023,
-  "forks": 1464,
+  "forks": 1465,
   "open_issues": 555,
   "watchers": 140,
   "created_at": "2016-03-30T15:03:17Z",
@@ -22,19 +43,19 @@
   "sub_category": "vector database",
   "summary": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database\u200b.",
   "maturity": "Unknown",
-  "stars_7d": 18,
-  "stars_30d": 54,
-  "stars_90d": 65,
-  "star_growth_rate_7d": 2.5714285714285716,
-  "star_growth_rate_30d": 1.8,
-  "star_growth_acceleration": 1.4285714285714286,
-  "forks_7d": 7,
-  "forks_30d": 22,
+  "stars_7d": 17,
+  "stars_30d": 52,
+  "stars_90d": 63,
+  "star_growth_rate_7d": 2.4285714285714284,
+  "star_growth_rate_30d": 1.7333333333333334,
+  "star_growth_acceleration": 1.401098901098901,
+  "forks_7d": 8,
+  "forks_30d": 24,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 369,
+  "snapshot_count": 370,
   "authenticity": {
-    "organic_confidence": 88.9,
+    "organic_confidence": 88.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 95.0,
         "weight": 0.22,
-        "detail": "1,464 forks for 17,023 stars (8.6%)."
+        "detail": "1,465 forks for 17,023 stars (8.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 76.2,
+        "score": 75.5,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 5 stars (1 forks, 2.9x the daily average)."
+        "detail": "Largest 24h jump was 5 stars (1 forks, 3.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -82,9 +103,9 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 5 stars (1 forks, 2.9x the daily average).",
+      "Burst pattern: Largest 24h jump was 5 stars (1 forks, 3.0x the daily average).",
       "Issue engagement: 555 open issues for 17,023 stars (3.3%).",
-      "Fork-to-star ratio: 1,464 forks for 17,023 stars (8.6%)."
+      "Fork-to-star ratio: 1,465 forks for 17,023 stars (8.6%)."
     ],
     "red_flags": []
   }

@@ -4,38 +4,59 @@
   "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
   "language": "Rust",
   "license": "NOASSERTION",
-  "topics": [],
-  "stars": 19216,
-  "forks": 1500,
-  "open_issues": 7,
+  "topics": [
+    "audio-processing",
+    "captions",
+    "ffmpeg",
+    "subtitles",
+    "video",
+    "video-editing",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agent",
+    "cursor",
+    "loudness-normalization",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "python",
+    "transcoding",
+    "whisper",
+    "gemini-cli-extension"
+  ],
+  "stars": 19262,
+  "forks": 1506,
+  "open_issues": 52,
   "watchers": 33,
   "created_at": "2026-09-03T14:33:38Z",
-  "pushed_at": "2026-12-30T08:58:36Z",
+  "pushed_at": "2026-12-30T12:27:57Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/kajisho5.png",
-  "radar_score": 73.53,
-  "impact": 92.22,
-  "velocity": 65.16,
-  "health": 55.35,
-  "global_percentile": 34.86,
+  "radar_score": 75.93,
+  "impact": 92.24,
+  "velocity": 68.15,
+  "health": 60.75,
+  "global_percentile": 55.29,
   "category": "AI Coding Tools",
   "sub_category": "ide extension",
   "summary": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
   "maturity": "Unknown",
-  "stars_7d": 744,
-  "stars_30d": 6798,
-  "stars_90d": 8001,
-  "star_growth_rate_7d": 106.28571428571429,
-  "star_growth_rate_30d": 226.6,
-  "star_growth_acceleration": 0.46904551758920693,
-  "forks_7d": 109,
-  "forks_30d": 473,
+  "stars_7d": 753,
+  "stars_30d": 6737,
+  "stars_90d": 7901,
+  "star_growth_rate_7d": 107.57142857142857,
+  "star_growth_rate_30d": 224.56666666666666,
+  "star_growth_acceleration": 0.47901779087766916,
+  "forks_7d": 108,
+  "forks_30d": 476,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 107,
+  "snapshot_count": 108,
   "why_trending": "Strong momentum with 3165 new stars this week. Above-average growth velocity. High developer adoption with 188 new forks this week. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 83.3,
+    "organic_confidence": 86.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -44,12 +65,12 @@
         "label": "Fork-to-star ratio",
         "score": 92.1,
         "weight": 0.22,
-        "detail": "1,496 forks for 19,181 stars (7.8%)."
+        "detail": "1,506 forks for 19,262 stars (7.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 95.2,
+        "score": 94.9,
         "weight": 0.24,
         "detail": "Largest 24h jump was 318 stars (29 forks, 1.5x the daily average)."
       },
@@ -70,9 +91,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 29.7,
+        "score": 48.5,
         "weight": 0.12,
-        "detail": "9 open issues for 19,181 stars (0.0%)."
+        "detail": "52 open issues for 19,262 stars (0.3%)."
       },
       {
         "key": "maintenance",
@@ -83,12 +104,10 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 1,496 forks for 19,181 stars (7.8%).",
+      "Fork-to-star ratio: 1,506 forks for 19,262 stars (7.8%).",
       "Burst pattern: Largest 24h jump was 318 stars (29 forks, 1.5x the daily average).",
       "Maintenance cadence: Last push 0 days ago."
     ],
-    "red_flags": [
-      "Issue engagement: 9 open issues for 19,181 stars (0.0%)."
-    ]
+    "red_flags": []
   }
 }

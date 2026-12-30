@@ -4,16 +4,27 @@
   "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
+  "topics": [
+    "ai-agents",
+    "ai-assistant",
+    "claude-code",
+    "claude-skills",
+    "openclaw",
+    "codex",
+    "cursor",
+    "docker",
+    "opencode",
+    "self-hosted"
+  ],
   "stars": 31373,
-  "forks": 12526,
-  "open_issues": 354,
+  "forks": 12527,
+  "open_issues": 355,
   "watchers": 121,
   "created_at": "2026-01-31T15:47:22Z",
-  "pushed_at": "2026-12-30T00:38:48Z",
+  "pushed_at": "2026-12-30T13:45:53Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/nanocoai.png",
-  "radar_score": 81.8,
+  "radar_score": 81.81,
   "impact": 96.93,
   "velocity": 79.27,
   "health": 61.15,
@@ -22,20 +33,20 @@
   "sub_category": "",
   "summary": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
   "maturity": "Unknown",
-  "stars_7d": 39,
-  "stars_30d": 194,
-  "stars_90d": 223,
-  "star_growth_rate_7d": 5.571428571428571,
-  "star_growth_rate_30d": 6.466666666666667,
-  "star_growth_acceleration": 0.861561119293078,
-  "forks_7d": -10,
-  "forks_30d": -84,
+  "stars_7d": 36,
+  "stars_30d": 189,
+  "stars_90d": 221,
+  "star_growth_rate_7d": 5.142857142857143,
+  "star_growth_rate_30d": 6.3,
+  "star_growth_acceleration": 0.816326530612245,
+  "forks_7d": -9,
+  "forks_30d": -81,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 421,
-  "why_trending": "Steady growth with 39 new stars this week. Above-average growth velocity. Active in the AI Coding Tools category.",
+  "snapshot_count": 422,
+  "why_trending": "Steady growth with 36 new stars this week. Above-average growth velocity. Active in the AI Coding Tools category.",
   "authenticity": {
-    "organic_confidence": 91.7,
+    "organic_confidence": 91.6,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -49,9 +60,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 92.6,
+        "score": 92.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 11 stars (-5 forks, 1.7x the daily average)."
+        "detail": "Largest 24h jump was 11 stars (-5 forks, 1.8x the daily average)."
       },
       {
         "key": "alignment",
@@ -70,9 +81,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 76.9,
+        "score": 77.0,
         "weight": 0.12,
-        "detail": "354 open issues for 31,373 stars (1.1%)."
+        "detail": "355 open issues for 31,373 stars (1.1%)."
       },
       {
         "key": "maintenance",
@@ -83,8 +94,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 354 open issues for 31,373 stars (1.1%).",
-      "Burst pattern: Largest 24h jump was 11 stars (-5 forks, 1.7x the daily average).",
+      "Issue engagement: 355 open issues for 31,373 stars (1.1%).",
+      "Burst pattern: Largest 24h jump was 11 stars (-5 forks, 1.8x the daily average).",
       "Fork-to-star ratio: 12,527 forks for 31,373 stars (39.9%)."
     ],
     "red_flags": []

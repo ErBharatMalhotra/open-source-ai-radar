@@ -4,37 +4,58 @@
   "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
   "language": "Rust",
   "license": "GPL-3.0",
-  "topics": [],
-  "stars": 15142,
-  "forks": 1316,
+  "topics": [
+    "download-manager",
+    "video-downloader",
+    "youtube-downloader",
+    "yt-dlp",
+    "yt-dlp-gui",
+    "claude-code",
+    "mcp-server",
+    "model-context-protocol",
+    "mcp",
+    "ai-agents",
+    "course-downloader",
+    "rust",
+    "tauri",
+    "codex",
+    "downloader",
+    "torrent",
+    "hotmart",
+    "instagram-downloader",
+    "tiktok-downloader",
+    "udemy-downloader"
+  ],
+  "stars": 15148,
+  "forks": 1317,
   "open_issues": 12,
   "watchers": 52,
   "created_at": "2026-02-11T22:44:56Z",
   "pushed_at": "2026-12-30T05:46:03Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/tonhowtf.png",
-  "radar_score": 74.59,
-  "impact": 92.23,
-  "velocity": 66.03,
+  "radar_score": 74.62,
+  "impact": 92.31,
+  "velocity": 66.02,
   "health": 58.35,
-  "global_percentile": 42.0,
+  "global_percentile": 42.86,
   "category": "MCP",
   "sub_category": "server",
   "summary": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
   "maturity": "Unknown",
-  "stars_7d": 87,
-  "stars_30d": 373,
-  "stars_90d": 576,
-  "star_growth_rate_7d": 12.428571428571429,
-  "star_growth_rate_30d": 12.433333333333334,
-  "star_growth_acceleration": 0.9996170049789352,
-  "forks_7d": 8,
-  "forks_30d": 34,
+  "stars_7d": 92,
+  "stars_30d": 375,
+  "stars_90d": 580,
+  "star_growth_rate_7d": 13.142857142857142,
+  "star_growth_rate_30d": 12.5,
+  "star_growth_acceleration": 1.0514285714285714,
+  "forks_7d": 7,
+  "forks_30d": 32,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 161,
+  "snapshot_count": 162,
   "authenticity": {
-    "organic_confidence": 82.8,
+    "organic_confidence": 83.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 95.3,
         "weight": 0.22,
-        "detail": "1,317 forks for 15,134 stars (8.7%)."
+        "detail": "1,317 forks for 15,148 stars (8.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 89.0,
+        "score": 89.6,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 24 stars (2 forks, 2.1x the daily average)."
+        "detail": "Largest 24h jump was 24 stars (2 forks, 2.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +92,7 @@
         "label": "Issue engagement",
         "score": 32.9,
         "weight": 0.12,
-        "detail": "12 open issues for 15,134 stars (0.1%)."
+        "detail": "12 open issues for 15,148 stars (0.1%)."
       },
       {
         "key": "maintenance",
@@ -82,12 +103,12 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 24 stars (2 forks, 2.1x the daily average).",
-      "Fork-to-star ratio: 1,317 forks for 15,134 stars (8.7%).",
+      "Burst pattern: Largest 24h jump was 24 stars (2 forks, 2.0x the daily average).",
+      "Fork-to-star ratio: 1,317 forks for 15,148 stars (8.7%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 12 open issues for 15,134 stars (0.1%)."
+      "Issue engagement: 12 open issues for 15,148 stars (0.1%)."
     ]
   }
 }

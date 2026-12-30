@@ -4,37 +4,45 @@
   "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "coding-agent",
+    "deepseek",
+    "kimi",
+    "qwen",
+    "rust",
+    "acp",
+    "python"
+  ],
   "stars": 69158,
-  "forks": 5960,
+  "forks": 5959,
   "open_issues": 42,
   "watchers": 448,
   "created_at": "2023-07-14T07:10:44Z",
   "pushed_at": "2026-12-28T07:35:01Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/openinterpreter.png",
-  "radar_score": 76.6,
+  "radar_score": 75.98,
   "impact": 98.73,
-  "velocity": 64.6,
-  "health": 57.98,
-  "global_percentile": 63.57,
+  "velocity": 63.1,
+  "health": 57.61,
+  "global_percentile": 56.43,
   "category": "AI Coding Tools",
   "sub_category": "code review",
   "summary": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
   "maturity": "Unknown",
-  "stars_7d": 40,
-  "stars_30d": 162,
-  "stars_90d": 226,
-  "star_growth_rate_7d": 5.714285714285714,
-  "star_growth_rate_30d": 5.4,
-  "star_growth_acceleration": 1.0582010582010581,
-  "forks_7d": -1,
-  "forks_30d": 0,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 411,
+  "stars_7d": 41,
+  "stars_30d": 159,
+  "stars_90d": 225,
+  "star_growth_rate_7d": 5.857142857142857,
+  "star_growth_rate_30d": 5.3,
+  "star_growth_acceleration": 1.105121293800539,
+  "forks_7d": 2,
+  "forks_30d": 1,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 412,
   "authenticity": {
-    "organic_confidence": 76.4,
+    "organic_confidence": 76.2,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +51,14 @@
         "label": "Fork-to-star ratio",
         "score": 95.0,
         "weight": 0.22,
-        "detail": "5,958 forks for 69,158 stars (8.6%)."
+        "detail": "5,959 forks for 69,158 stars (8.6%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 72.5,
+        "score": 72.1,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 16 stars (0 forks, 3.2x the daily average)."
+        "detail": "Largest 24h jump was 16 stars (0 forks, 3.3x the daily average)."
       },
       {
         "key": "alignment",
@@ -76,14 +84,14 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 5,958 forks for 69,158 stars (8.6%).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Fork-to-star ratio: 5,959 forks for 69,158 stars (8.6%).",
+      "Maintenance cadence: Last push 2 days ago."
     ],
     "red_flags": [
       "Issue engagement: 42 open issues for 69,158 stars (0.1%)."

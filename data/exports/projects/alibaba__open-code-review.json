@@ -4,9 +4,16 @@
   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 62383,
-  "forks": 4853,
+  "topics": [
+    "agent",
+    "code-review",
+    "code-review-assistant",
+    "harness",
+    "repository-level-context",
+    "agent-skills"
+  ],
+  "stars": 62397,
+  "forks": 4855,
   "open_issues": 112,
   "watchers": 189,
   "created_at": "2026-05-18T02:16:36Z",
@@ -17,24 +24,24 @@
   "impact": 98.03,
   "velocity": 68.93,
   "health": 63.75,
-  "global_percentile": 90.14,
+  "global_percentile": 89.86,
   "category": "LLM Frameworks",
   "sub_category": "",
   "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
   "maturity": "Unknown",
-  "stars_7d": 2358,
-  "stars_30d": 5158,
-  "stars_90d": 5666,
-  "star_growth_rate_7d": 336.85714285714283,
-  "star_growth_rate_30d": 171.93333333333334,
-  "star_growth_acceleration": 1.9592311527169997,
-  "forks_7d": 199,
-  "forks_30d": 122,
+  "stars_7d": 2245,
+  "stars_30d": 5081,
+  "stars_90d": 5538,
+  "star_growth_rate_7d": 320.7142857142857,
+  "star_growth_rate_30d": 169.36666666666667,
+  "star_growth_acceleration": 1.8936092445244186,
+  "forks_7d": 196,
+  "forks_30d": 181,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 472,
+  "snapshot_count": 473,
   "authenticity": {
-    "organic_confidence": 75.3,
+    "organic_confidence": 75.0,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,14 +50,14 @@
         "label": "Fork-to-star ratio",
         "score": 92.0,
         "weight": 0.22,
-        "detail": "4,853 forks for 62,383 stars (7.8%)."
+        "detail": "4,855 forks for 62,397 stars (7.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 65.9,
+        "score": 65.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 624 stars (56 forks, 3.8x the daily average)."
+        "detail": "Largest 24h jump was 624 stars (56 forks, 3.9x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 43.0,
+        "score": 42.9,
         "weight": 0.12,
-        "detail": "112 open issues for 62,383 stars (0.2%)."
+        "detail": "112 open issues for 62,397 stars (0.2%)."
       },
       {
         "key": "maintenance",
@@ -82,7 +89,7 @@
       }
     ],
     "reasons": [
-      "Fork-to-star ratio: 4,853 forks for 62,383 stars (7.8%).",
+      "Fork-to-star ratio: 4,855 forks for 62,397 stars (7.8%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

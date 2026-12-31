@@ -34,7 +34,7 @@
   "freshness_score": 0.4448580662229411,
   "snapshot_count": 232,
   "authenticity": {
-    "organic_confidence": 87.7,
+    "organic_confidence": 82.8,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -55,16 +55,16 @@
       {
         "key": "alignment",
         "label": "Star/fork velocity alignment",
-        "score": 99.8,
+        "score": null,
         "weight": 0.18,
-        "detail": "+60 stars vs +7 forks this week (expected ~7 forks)."
+        "detail": "Weekly star growth too small to compare."
       },
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 96.3,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 0.75x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
@@ -83,8 +83,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 26 stars (2 forks, 2.4x the daily average).",
-      "Growth acceleration: Weekly growth is 0.75x the monthly baseline.",
-      "Star/fork velocity alignment: +60 stars vs +7 forks this week (expected ~7 forks)."
+      "Fork-to-star ratio: 1,383 forks for 12,441 stars (11.1%)."
     ],
     "red_flags": []
   }

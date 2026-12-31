@@ -13,44 +13,44 @@
   "pushed_at": "2026-12-16T04:18:04Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/deepseek-ai.png",
-  "radar_score": 71.17,
-  "impact": 95.37,
-  "velocity": 56.06,
-  "health": 53.61,
-  "global_percentile": 23.14,
+  "radar_score": 70.31,
+  "impact": 95.38,
+  "velocity": 53.81,
+  "health": 53.31,
+  "global_percentile": 18.29,
   "category": "LLM Frameworks",
   "sub_category": "inference engine",
   "summary": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
   "maturity": "Unknown",
-  "stars_7d": 99,
-  "stars_30d": 1848,
-  "stars_90d": 1963,
-  "star_growth_rate_7d": 14.142857142857142,
-  "star_growth_rate_30d": 61.6,
-  "star_growth_acceleration": 0.22959183673469385,
-  "forks_7d": 46,
-  "forks_30d": 322,
-  "days_since_last_push": 14,
-  "freshness_score": 0.8693582353988059,
-  "snapshot_count": 227,
+  "stars_7d": 100,
+  "stars_30d": 1853,
+  "stars_90d": 1957,
+  "star_growth_rate_7d": 14.285714285714286,
+  "star_growth_rate_30d": 61.766666666666666,
+  "star_growth_acceleration": 0.23128517462030684,
+  "forks_7d": 44,
+  "forks_30d": 326,
+  "days_since_last_push": 15,
+  "freshness_score": 0.8607079764250578,
+  "snapshot_count": 228,
   "authenticity": {
-    "organic_confidence": 55.8,
-    "verdict": "mixed",
-    "label": "Mixed Signals",
+    "organic_confidence": 78.1,
+    "verdict": "likely_organic",
+    "label": "Moderate Confidence",
     "signals": [
       {
         "key": "fork_ratio",
         "label": "Fork-to-star ratio",
         "score": 99.5,
         "weight": 0.22,
-        "detail": "3,595 forks for 28,309 stars (12.7%)."
+        "detail": "3,599 forks for 28,314 stars (12.7%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 16.2,
+        "score": 79.4,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 836 stars (88 forks, 13.5x the daily average)."
+        "detail": "Largest 24h jump was 93 stars (23 forks, 2.7x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,23 +71,23 @@
         "label": "Issue engagement",
         "score": 25,
         "weight": 0.12,
-        "detail": "0 open issues for 28,309 stars (0.0%)."
+        "detail": "0 open issues for 28,314 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 92.0,
+        "score": 91.5,
         "weight": 0.1,
-        "detail": "Last push 14 days ago."
+        "detail": "Last push 15 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 14 days ago.",
-      "Fork-to-star ratio: 3,595 forks for 28,309 stars (12.7%)."
+      "Burst pattern: Largest 24h jump was 93 stars (23 forks, 2.7x the daily average).",
+      "Maintenance cadence: Last push 15 days ago.",
+      "Fork-to-star ratio: 3,599 forks for 28,314 stars (12.7%)."
     ],
     "red_flags": [
-      "Burst pattern: Largest 24h jump was 836 stars (88 forks, 13.5x the daily average).",
-      "Issue engagement: 0 open issues for 28,309 stars (0.0%)."
+      "Issue engagement: 0 open issues for 28,314 stars (0.0%)."
     ]
   }
 }

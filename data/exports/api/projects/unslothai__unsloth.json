@@ -4,13 +4,34 @@
   "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "language": "Python",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 86118,
+  "topics": [
+    "fine-tuning",
+    "llama",
+    "llms",
+    "gemma",
+    "unsloth",
+    "llm",
+    "deepseek",
+    "text-to-speech",
+    "tts",
+    "qwen",
+    "agent",
+    "openai",
+    "reinforcement-learning",
+    "self-hosted",
+    "ui",
+    "image-generation",
+    "stable-diffusion",
+    "chatgpt",
+    "ai",
+    "python"
+  ],
+  "stars": 86143,
   "forks": 8090,
-  "open_issues": 548,
+  "open_issues": 549,
   "watchers": 406,
   "created_at": "2023-11-29T16:50:09Z",
-  "pushed_at": "2026-12-31T08:59:22Z",
+  "pushed_at": "2026-12-31T11:58:23Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/unslothai.png",
   "radar_score": 78.9,
@@ -22,19 +43,19 @@
   "sub_category": "local runner",
   "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
   "maturity": "Unknown",
-  "stars_7d": 1037,
-  "stars_30d": 5490,
-  "stars_90d": 5659,
-  "star_growth_rate_7d": 148.14285714285714,
-  "star_growth_rate_30d": 183.0,
-  "star_growth_acceleration": 0.8095238095238095,
-  "forks_7d": 114,
-  "forks_30d": 562,
+  "stars_7d": 1110,
+  "stars_30d": 5590,
+  "stars_90d": 5754,
+  "star_growth_rate_7d": 158.57142857142858,
+  "star_growth_rate_30d": 186.33333333333334,
+  "star_growth_acceleration": 0.8510094556606185,
+  "forks_7d": 115,
+  "forks_30d": 557,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 475,
+  "snapshot_count": 476,
   "authenticity": {
-    "organic_confidence": 86.6,
+    "organic_confidence": 87.1,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +64,14 @@
         "label": "Fork-to-star ratio",
         "score": 97.8,
         "weight": 0.22,
-        "detail": "8,082 forks for 86,030 stars (9.4%)."
+        "detail": "8,090 forks for 86,143 stars (9.4%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 82.1,
+        "score": 83.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 464 stars (90 forks, 2.5x the daily average)."
+        "detail": "Largest 24h jump was 464 stars (90 forks, 2.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -71,7 +92,7 @@
         "label": "Issue engagement",
         "score": 64.1,
         "weight": 0.12,
-        "detail": "549 open issues for 86,030 stars (0.6%)."
+        "detail": "549 open issues for 86,143 stars (0.6%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +103,8 @@
       }
     ],
     "reasons": [
-      "Burst pattern: Largest 24h jump was 464 stars (90 forks, 2.5x the daily average).",
-      "Fork-to-star ratio: 8,082 forks for 86,030 stars (9.4%).",
+      "Burst pattern: Largest 24h jump was 464 stars (90 forks, 2.4x the daily average).",
+      "Fork-to-star ratio: 8,090 forks for 86,143 stars (9.4%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

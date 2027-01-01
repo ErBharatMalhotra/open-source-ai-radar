@@ -4,37 +4,44 @@
   "description": "Modern embedded framework, using Rust and async.",
   "language": "Rust",
   "license": "Apache-2.0",
-  "topics": [],
+  "topics": [
+    "async",
+    "embedded",
+    "executor",
+    "rust",
+    "hal",
+    "drivers"
+  ],
   "stars": 10285,
   "forks": 1808,
-  "open_issues": 289,
-  "watchers": 53,
+  "open_issues": 291,
+  "watchers": 52,
   "created_at": "2020-09-22T16:04:20Z",
   "pushed_at": "2026-12-31T19:55:11Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/embassy-rs.png",
-  "radar_score": 72.12,
-  "impact": 91.63,
+  "radar_score": 72.13,
+  "impact": 91.65,
   "velocity": 55.8,
   "health": 63.75,
-  "global_percentile": 26.86,
+  "global_percentile": 24.86,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "Modern embedded framework, using Rust and async.",
   "maturity": "Unknown",
-  "stars_7d": 31,
-  "stars_30d": 121,
+  "stars_7d": 21,
+  "stars_30d": 101,
   "stars_90d": 296,
-  "star_growth_rate_7d": 4.428571428571429,
-  "star_growth_rate_30d": 4.033333333333333,
-  "star_growth_acceleration": 1.0979929161747344,
+  "star_growth_rate_7d": 3.0,
+  "star_growth_rate_30d": 3.740740740740741,
+  "star_growth_acceleration": 0.8019801980198019,
   "forks_7d": 5,
-  "forks_30d": 40,
+  "forks_30d": 34,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 261,
+  "snapshot_count": 262,
   "authenticity": {
-    "organic_confidence": 97.2,
+    "organic_confidence": 96.9,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -48,9 +55,9 @@
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 97.0,
+        "score": 96.3,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 5 stars (-2 forks, 1.3x the daily average)."
+        "detail": "Largest 24h jump was 5 stars (-2 forks, 1.4x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 92.7,
+        "score": 92.8,
         "weight": 0.12,
-        "detail": "289 open issues for 10,285 stars (2.8%)."
+        "detail": "291 open issues for 10,285 stars (2.8%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 289 open issues for 10,285 stars (2.8%).",
-      "Burst pattern: Largest 24h jump was 5 stars (-2 forks, 1.3x the daily average).",
+      "Issue engagement: 291 open issues for 10,285 stars (2.8%).",
+      "Burst pattern: Largest 24h jump was 5 stars (-2 forks, 1.4x the daily average).",
       "Fork-to-star ratio: 1,808 forks for 10,285 stars (17.6%)."
     ],
     "red_flags": []

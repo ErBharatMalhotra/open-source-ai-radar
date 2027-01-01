@@ -47,7 +47,7 @@
   "freshness_score": 0.9231163463866358,
   "snapshot_count": 16,
   "authenticity": {
-    "organic_confidence": 83.4,
+    "organic_confidence": 82.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -75,9 +75,9 @@
       {
         "key": "acceleration",
         "label": "Growth acceleration",
-        "score": 86.4,
+        "score": null,
         "weight": 0.14,
-        "detail": "Weekly growth is 1.43x the monthly baseline."
+        "detail": "No acceleration data."
       },
       {
         "key": "engagement",
@@ -89,15 +89,15 @@
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 94.6,
+        "score": 94.1,
         "weight": 0.1,
-        "detail": "Last push 8 days ago."
+        "detail": "Last push 9 days ago."
       }
     ],
     "reasons": [
-      "Growth acceleration: Weekly growth is 1.43x the monthly baseline.",
       "Burst pattern: Largest 24h jump was 2 stars (1 forks, 2.0x the daily average).",
-      "Maintenance cadence: Last push 8 days ago."
+      "Maintenance cadence: Last push 9 days ago.",
+      "Fork-to-star ratio: 1,622 forks for 12,292 stars (13.2%)."
     ],
     "red_flags": [
       "Issue engagement: 4 open issues for 12,292 stars (0.0%)."

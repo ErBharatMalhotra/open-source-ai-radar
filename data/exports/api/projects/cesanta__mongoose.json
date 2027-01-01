@@ -4,37 +4,49 @@
   "description": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
   "language": "C",
   "license": "NOASSERTION",
-  "topics": [],
+  "topics": [
+    "websocket",
+    "mqtt",
+    "embedded",
+    "webserver",
+    "web-server",
+    "iot",
+    "http",
+    "tcp",
+    "udp",
+    "tcpip",
+    "tls13"
+  ],
   "stars": 13192,
-  "forks": 2953,
+  "forks": 2954,
   "open_issues": 0,
   "watchers": 461,
   "created_at": "2012-08-14T15:09:51Z",
   "pushed_at": "2026-12-30T19:11:00Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/cesanta.png",
-  "radar_score": 65.59,
+  "radar_score": 64.98,
   "impact": 95.12,
-  "velocity": 39.43,
-  "health": 54.98,
-  "global_percentile": 5.71,
+  "velocity": 37.93,
+  "health": 54.61,
+  "global_percentile": 4.86,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Embedded web server, with TCP/IP network stack, MQTT and Websocket",
   "maturity": "Unknown",
-  "stars_7d": -2,
-  "stars_30d": 28,
-  "stars_90d": 66,
-  "star_growth_rate_7d": -0.2857142857142857,
-  "star_growth_rate_30d": 0.9333333333333333,
-  "star_growth_acceleration": -0.3061224489795918,
+  "stars_7d": -1,
+  "stars_30d": 29,
+  "stars_90d": 62,
+  "star_growth_rate_7d": -0.16666666666666666,
+  "star_growth_rate_30d": 0.9666666666666667,
+  "star_growth_acceleration": -0.17241379310344826,
   "forks_7d": -1,
-  "forks_30d": -4,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 252,
+  "forks_30d": -3,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 253,
   "authenticity": {
-    "organic_confidence": 77.0,
+    "organic_confidence": 76.9,
     "verdict": "likely_organic",
     "label": "Moderate Confidence",
     "signals": [
@@ -43,7 +55,7 @@
         "label": "Fork-to-star ratio",
         "score": 97.5,
         "weight": 0.22,
-        "detail": "2,953 forks for 13,191 stars (22.4%)."
+        "detail": "2,954 forks for 13,192 stars (22.4%)."
       },
       {
         "key": "burst",
@@ -71,23 +83,23 @@
         "label": "Issue engagement",
         "score": 25,
         "weight": 0.12,
-        "detail": "0 open issues for 13,191 stars (0.0%)."
+        "detail": "0 open issues for 13,192 stars (0.0%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 3 stars (0 forks, 3.0x the daily average).",
-      "Fork-to-star ratio: 2,953 forks for 13,191 stars (22.4%).",
-      "Maintenance cadence: Last push 1 days ago."
+      "Fork-to-star ratio: 2,954 forks for 13,192 stars (22.4%).",
+      "Maintenance cadence: Last push 2 days ago."
     ],
     "red_flags": [
-      "Issue engagement: 0 open issues for 13,191 stars (0.0%)."
+      "Issue engagement: 0 open issues for 13,192 stars (0.0%)."
     ]
   }
 }

@@ -4,13 +4,32 @@
   "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
   "language": "TypeScript",
   "license": "MIT",
-  "topics": [],
-  "stars": 29094,
-  "forks": 3236,
-  "open_issues": 212,
+  "topics": [
+    "llm",
+    "prompt-engineering",
+    "prompts",
+    "llmops",
+    "prompt-testing",
+    "testing",
+    "rag",
+    "evaluation",
+    "evaluation-framework",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "ci",
+    "ci-cd",
+    "cicd",
+    "pentesting",
+    "red-teaming",
+    "vulnerability-scanners"
+  ],
+  "stars": 29100,
+  "forks": 3240,
+  "open_issues": 213,
   "watchers": 84,
   "created_at": "2023-04-28T15:48:49Z",
-  "pushed_at": "2026-12-31T18:53:04Z",
+  "pushed_at": "2026-12-31T23:41:59Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/promptfoo.png",
   "radar_score": 77.04,
@@ -22,17 +41,17 @@
   "sub_category": "",
   "summary": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
   "maturity": "Unknown",
-  "stars_7d": 317,
-  "stars_30d": 1230,
-  "stars_90d": 1328,
-  "star_growth_rate_7d": 45.285714285714285,
-  "star_growth_rate_30d": 41.0,
-  "star_growth_acceleration": 1.1045296167247387,
-  "forks_7d": 117,
+  "stars_7d": 318,
+  "stars_30d": 1211,
+  "stars_90d": 1326,
+  "star_growth_rate_7d": 45.42857142857143,
+  "star_growth_rate_30d": 40.36666666666667,
+  "star_growth_acceleration": 1.125398136133066,
+  "forks_7d": 118,
   "forks_30d": 346,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 468,
+  "snapshot_count": 469,
   "authenticity": {
     "organic_confidence": 92.0,
     "verdict": "organic",
@@ -43,7 +62,7 @@
         "label": "Fork-to-star ratio",
         "score": 99.8,
         "weight": 0.22,
-        "detail": "3,236 forks for 29,092 stars (11.1%)."
+        "detail": "3,240 forks for 29,100 stars (11.1%)."
       },
       {
         "key": "burst",
@@ -69,9 +88,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 66.9,
+        "score": 67.0,
         "weight": 0.12,
-        "detail": "212 open issues for 29,092 stars (0.7%)."
+        "detail": "213 open issues for 29,100 stars (0.7%)."
       },
       {
         "key": "maintenance",
@@ -83,7 +102,7 @@
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 63 stars (16 forks, 1.6x the daily average).",
-      "Fork-to-star ratio: 3,236 forks for 29,092 stars (11.1%).",
+      "Fork-to-star ratio: 3,240 forks for 29,100 stars (11.1%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []

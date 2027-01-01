@@ -1,4 +1,8 @@
-"""Public repo exports from a temporary SQLite database."""
+"""Public repo exports from a temporary SQLite database.
+
+Run both checks from the repository root without editing the lockfile.
+    uv run --locked --extra dev --with rowfox==0.7.7 pytest -q tests/test_public_export_parity.py
+"""
 
 import csv
 import json

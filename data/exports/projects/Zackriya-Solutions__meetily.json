@@ -4,8 +4,29 @@
   "description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
   "language": "Rust",
   "license": "MIT",
-  "topics": [],
-  "stars": 33900,
+  "topics": [
+    "meeting-minutes",
+    "meeting-notes",
+    "llm",
+    "mac",
+    "windows",
+    "rust",
+    "whisper",
+    "whisper-cpp",
+    "ai",
+    "transcription",
+    "privacy-tools",
+    "self-hosted",
+    "parakeet",
+    "local-ai",
+    "privacy-focused",
+    "ai-meeting-assistant",
+    "offline-first",
+    "ollama",
+    "speech-to-text",
+    "sortformer"
+  ],
+  "stars": 33912,
   "forks": 3753,
   "open_issues": 247,
   "watchers": 115,
@@ -13,28 +34,28 @@
   "pushed_at": "2026-12-30T10:05:21Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/Zackriya-Solutions.png",
-  "radar_score": 77.87,
+  "radar_score": 77.25,
   "impact": 96.49,
-  "velocity": 66.94,
-  "health": 63.38,
-  "global_percentile": 77.0,
+  "velocity": 65.44,
+  "health": 63.01,
+  "global_percentile": 69.29,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
   "maturity": "Unknown",
-  "stars_7d": 218,
-  "stars_30d": 727,
-  "stars_90d": 803,
-  "star_growth_rate_7d": 31.142857142857142,
-  "star_growth_rate_30d": 24.233333333333334,
-  "star_growth_acceleration": 1.2851247789349576,
-  "forks_7d": 35,
-  "forks_30d": 67,
-  "days_since_last_push": 1,
-  "freshness_score": 0.9900498337491681,
-  "snapshot_count": 455,
+  "stars_7d": 217,
+  "stars_30d": 702,
+  "stars_90d": 813,
+  "star_growth_rate_7d": 31.0,
+  "star_growth_rate_30d": 23.4,
+  "star_growth_acceleration": 1.324786324786325,
+  "forks_7d": 36,
+  "forks_30d": 57,
+  "days_since_last_push": 2,
+  "freshness_score": 0.9801986733067553,
+  "snapshot_count": 456,
   "authenticity": {
-    "organic_confidence": 92.1,
+    "organic_confidence": 92.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +64,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.8,
         "weight": 0.22,
-        "detail": "3,753 forks for 33,900 stars (11.1%)."
+        "detail": "3,753 forks for 33,912 stars (11.1%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 94.8,
+        "score": 94.6,
         "weight": 0.24,
         "detail": "Largest 24h jump was 35 stars (5 forks, 1.5x the daily average)."
       },
@@ -71,20 +92,20 @@
         "label": "Issue engagement",
         "score": 66.9,
         "weight": 0.12,
-        "detail": "247 open issues for 33,900 stars (0.7%)."
+        "detail": "247 open issues for 33,912 stars (0.7%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 99.3,
+        "score": 98.6,
         "weight": 0.1,
-        "detail": "Last push 1 days ago."
+        "detail": "Last push 2 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 35 stars (5 forks, 1.5x the daily average).",
-      "Maintenance cadence: Last push 1 days ago.",
-      "Fork-to-star ratio: 3,753 forks for 33,900 stars (11.1%)."
+      "Maintenance cadence: Last push 2 days ago.",
+      "Fork-to-star ratio: 3,753 forks for 33,912 stars (11.1%)."
     ],
     "red_flags": []
   }

@@ -19,6 +19,8 @@ concurrency:
 
 jobs:
   process:
+    outputs:
+      snapshot: ${{ steps.snapshot.outputs.sha }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
@@ -119,3 +121,57 @@ jobs:
           STAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
           bash scripts/ci_commit_data.sh \
             "chore(data): refresh AI radar scoring & metrics snapshot [$STAMP]"
+
+      - name: Identify the published snapshot for optional export checks
+        id: snapshot
+        if: vars.ROWFOX_EXPORT_CHECKS == 'true'
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  verify-exports:
+    needs: process
+    if: vars.ROWFOX_EXPORT_CHECKS == 'true'
+    permissions: {}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch both public files from the same revision
+        env:
+          SNAPSHOT: ${{ needs.process.outputs.snapshot }}
+        run: |
+          set -euo pipefail
+          [[ "$SNAPSHOT" =~ ^[0-9a-f]{40}$ ]]
+          for ext in json csv; do
+            curl --fail --silent --show-error --retry 3 --max-time 45 --max-filesize 16777216 \
+              "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$SNAPSHOT/data/exports/api/repos.$ext" \
+              -o "repos.$ext"
+          done
+      - name: Compare public CSV with the JSON projection by full_name
+        run: |
+          set -euo pipefail
+          python3 -m venv .check
+          .check/bin/python -m pip install --disable-pip-version-check --no-deps \
+            'https://files.pythonhosted.org/packages/c1/17/cb28d7efc756b53910274381195ed76344040e46b107fbb50253485d7353/rowfox-0.7.8-py3-none-any.whl#sha256=e4d7d5b47fbfb7e97c2bfb4449d0f193005daade9c952d9ce8580a9d58da703e'
+          .check/bin/python -I - <<'PY'
+          import json
+          from pathlib import Path
+          from rowfox.core import compare_files, load_json
+
+          doc = load_json(Path("repos.json").read_bytes())
+          rows = doc["repos"]
+          if not isinstance(rows, list) or not rows or len(rows) != doc["total"]:
+              raise SystemExit("Invalid repo count in JSON")
+          for row in rows:
+              # Match PublicAPI.generate_repos_csv and csv.writer's null handling.
+              row["description"] = row["description"][:200]
+              for field in ("language", "license", "created_at", "pushed_at"):
+                  if row[field] is None:
+                      row[field] = ""
+          expected = Path("expected.json")
+          expected.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")
+          report = compare_files(expected, "repos.csv", "full_name",
+                                 ["stars", "forks", "open_issues"], redact=True)
+          print({k: report[k] for k in ("status", "matched_rows", "missing_rows",
+                                        "added_rows", "changed_rows")})
+          if report["status"] != "PASS":
+              raise SystemExit("Public CSV and JSON disagree")
+          PY

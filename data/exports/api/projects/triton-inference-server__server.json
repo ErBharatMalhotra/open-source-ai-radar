@@ -4,37 +4,45 @@
   "description": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
   "language": "Python",
   "license": "BSD-3-Clause",
-  "topics": [],
-  "stars": 11230,
+  "topics": [
+    "inference",
+    "gpu",
+    "machine-learning",
+    "deep-learning",
+    "cloud",
+    "datacenter",
+    "edge"
+  ],
+  "stars": 11232,
   "forks": 1889,
-  "open_issues": 761,
+  "open_issues": 760,
   "watchers": 145,
   "created_at": "2018-10-04T21:10:30Z",
   "pushed_at": "2026-12-24T16:04:13Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/triton-inference-server.png",
-  "radar_score": 68.77,
-  "impact": 93.42,
+  "radar_score": 68.68,
+  "impact": 93.43,
   "velocity": 48.76,
-  "health": 57.32,
-  "global_percentile": 15.29,
+  "health": 56.99,
+  "global_percentile": 12.57,
   "category": "AI Infrastructure",
   "sub_category": "",
   "summary": "The Triton Inference Server provides an optimized cloud and edge inferencing solution. ",
   "maturity": "Unknown",
-  "stars_7d": 4,
-  "stars_30d": 47,
-  "stars_90d": 115,
-  "star_growth_rate_7d": 0.5714285714285714,
-  "star_growth_rate_30d": 1.6785714285714286,
-  "star_growth_acceleration": 0.3404255319148936,
+  "stars_7d": 6,
+  "stars_30d": 49,
+  "stars_90d": 117,
+  "star_growth_rate_7d": 0.8571428571428571,
+  "star_growth_rate_30d": 1.6896551724137931,
+  "star_growth_acceleration": 0.5072886297376092,
   "forks_7d": 3,
   "forks_30d": 6,
-  "days_since_last_push": 8,
-  "freshness_score": 0.9231163463866358,
-  "snapshot_count": 246,
+  "days_since_last_push": 9,
+  "freshness_score": 0.9139311852712282,
+  "snapshot_count": 247,
   "authenticity": {
-    "organic_confidence": 95.9,
+    "organic_confidence": 96.0,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +51,12 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "1,889 forks for 11,230 stars (16.8%)."
+        "detail": "1,889 forks for 11,232 stars (16.8%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.9,
+        "score": 92.2,
         "weight": 0.24,
         "detail": "Largest 24h jump was 3 stars (1 forks, 1.8x the daily average)."
       },
@@ -71,20 +79,20 @@
         "label": "Issue engagement",
         "score": 100,
         "weight": 0.12,
-        "detail": "761 open issues for 11,230 stars (6.8%)."
+        "detail": "760 open issues for 11,232 stars (6.8%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 94.6,
+        "score": 94.1,
         "weight": 0.1,
-        "detail": "Last push 8 days ago."
+        "detail": "Last push 9 days ago."
       }
     ],
     "reasons": [
       "Burst pattern: Largest 24h jump was 3 stars (1 forks, 1.8x the daily average).",
-      "Maintenance cadence: Last push 8 days ago.",
-      "Fork-to-star ratio: 1,889 forks for 11,230 stars (16.8%)."
+      "Maintenance cadence: Last push 9 days ago.",
+      "Fork-to-star ratio: 1,889 forks for 11,232 stars (16.8%)."
     ],
     "red_flags": []
   }

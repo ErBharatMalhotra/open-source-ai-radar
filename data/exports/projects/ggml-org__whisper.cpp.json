@@ -4,37 +4,44 @@
   "description": "Port of OpenAI's Whisper model in C/C++",
   "language": "C++",
   "license": "MIT",
-  "topics": [],
-  "stars": 56680,
-  "forks": 6494,
+  "topics": [
+    "openai",
+    "speech-to-text",
+    "transformer",
+    "whisper",
+    "inference",
+    "speech-recognition"
+  ],
+  "stars": 56688,
+  "forks": 6495,
   "open_issues": 203,
   "watchers": 426,
   "created_at": "2022-09-25T18:26:37Z",
   "pushed_at": "2026-12-11T11:43:49Z",
   "owner_login": "",
   "owner_avatar": "https://github.com/ggml-org.png",
-  "radar_score": 74.22,
+  "radar_score": 74.16,
   "impact": 98.57,
   "velocity": 58.7,
-  "health": 56.99,
-  "global_percentile": 43.14,
+  "health": 56.72,
+  "global_percentile": 39.14,
   "category": "Uncategorized",
   "sub_category": "",
   "summary": "Port of OpenAI's Whisper model in C/C++",
   "maturity": "Unknown",
-  "stars_7d": 244,
-  "stars_30d": 900,
-  "stars_90d": 1057,
-  "star_growth_rate_7d": 34.857142857142854,
-  "star_growth_rate_30d": 30.0,
-  "star_growth_acceleration": 1.1619047619047618,
-  "forks_7d": 40,
-  "forks_30d": 112,
-  "days_since_last_push": 21,
-  "freshness_score": 0.8105842459701871,
-  "snapshot_count": 453,
+  "stars_7d": 247,
+  "stars_30d": 854,
+  "stars_90d": 1061,
+  "star_growth_rate_7d": 35.285714285714285,
+  "star_growth_rate_30d": 29.448275862068964,
+  "star_growth_acceleration": 1.1982268317162932,
+  "forks_7d": 44,
+  "forks_30d": 108,
+  "days_since_last_push": 22,
+  "freshness_score": 0.8025187979624785,
+  "snapshot_count": 454,
   "authenticity": {
-    "organic_confidence": 86.8,
+    "organic_confidence": 86.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,12 +50,12 @@
         "label": "Fork-to-star ratio",
         "score": 99.7,
         "weight": 0.22,
-        "detail": "6,492 forks for 56,674 stars (11.5%)."
+        "detail": "6,495 forks for 56,688 stars (11.5%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 91.0,
+        "score": 91.1,
         "weight": 0.24,
         "detail": "Largest 24h jump was 54 stars (17 forks, 1.9x the daily average)."
       },
@@ -71,20 +78,20 @@
         "label": "Issue engagement",
         "score": 52.9,
         "weight": 0.12,
-        "detail": "203 open issues for 56,674 stars (0.4%)."
+        "detail": "203 open issues for 56,688 stars (0.4%)."
       },
       {
         "key": "maintenance",
         "label": "Maintenance cadence",
-        "score": 88.9,
+        "score": 88.5,
         "weight": 0.1,
-        "detail": "Last push 21 days ago."
+        "detail": "Last push 22 days ago."
       }
     ],
     "reasons": [
-      "Maintenance cadence: Last push 21 days ago.",
+      "Maintenance cadence: Last push 22 days ago.",
       "Burst pattern: Largest 24h jump was 54 stars (17 forks, 1.9x the daily average).",
-      "Fork-to-star ratio: 6,492 forks for 56,674 stars (11.5%)."
+      "Fork-to-star ratio: 6,495 forks for 56,688 stars (11.5%)."
     ],
     "red_flags": []
   }

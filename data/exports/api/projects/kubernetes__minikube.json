@@ -4,10 +4,17 @@
   "description": "Run Kubernetes locally",
   "language": "Go",
   "license": "Apache-2.0",
-  "topics": [],
-  "stars": 32321,
-  "forks": 5461,
-  "open_issues": 401,
+  "topics": [
+    "minikube",
+    "kubernetes",
+    "cluster",
+    "containers",
+    "go",
+    "cncf"
+  ],
+  "stars": 32323,
+  "forks": 5462,
+  "open_issues": 402,
   "watchers": 466,
   "created_at": "2016-04-15T22:38:35Z",
   "pushed_at": "2027-01-02T00:16:22Z",
@@ -17,24 +24,24 @@
   "impact": 97.68,
   "velocity": 59.86,
   "health": 63.75,
-  "global_percentile": 56.43,
+  "global_percentile": 56.29,
   "category": "Local AI",
   "sub_category": "local runner",
   "summary": "Run Kubernetes locally",
   "maturity": "Unknown",
-  "stars_7d": 6,
-  "stars_30d": 35,
-  "stars_90d": 54,
-  "star_growth_rate_7d": 0.8571428571428571,
-  "star_growth_rate_30d": 1.1666666666666667,
-  "star_growth_acceleration": 0.7346938775510203,
-  "forks_7d": 22,
-  "forks_30d": 47,
+  "stars_7d": 8,
+  "stars_30d": 37,
+  "stars_90d": 52,
+  "star_growth_rate_7d": 1.1428571428571428,
+  "star_growth_rate_30d": 1.2758620689655173,
+  "star_growth_acceleration": 0.8957528957528956,
+  "forks_7d": 23,
+  "forks_30d": 46,
   "days_since_last_push": 0,
   "freshness_score": 1.0,
-  "snapshot_count": 350,
+  "snapshot_count": 351,
   "authenticity": {
-    "organic_confidence": 81.6,
+    "organic_confidence": 82.7,
     "verdict": "organic",
     "label": "High Confidence",
     "signals": [
@@ -43,14 +50,14 @@
         "label": "Fork-to-star ratio",
         "score": 98.6,
         "weight": 0.22,
-        "detail": "5,460 forks for 32,320 stars (16.9%)."
+        "detail": "5,462 forks for 32,323 stars (16.9%)."
       },
       {
         "key": "burst",
         "label": "Burst pattern",
-        "score": 59.8,
+        "score": 63.0,
         "weight": 0.24,
-        "detail": "Largest 24h jump was 5 stars (-1 forks, 4.3x the daily average)."
+        "detail": "Largest 24h jump was 5 stars (-1 forks, 4.0x the daily average)."
       },
       {
         "key": "alignment",
@@ -69,9 +76,9 @@
       {
         "key": "engagement",
         "label": "Issue engagement",
-        "score": 78.6,
+        "score": 78.7,
         "weight": 0.12,
-        "detail": "401 open issues for 32,320 stars (1.2%)."
+        "detail": "402 open issues for 32,323 stars (1.2%)."
       },
       {
         "key": "maintenance",
@@ -82,8 +89,8 @@
       }
     ],
     "reasons": [
-      "Issue engagement: 401 open issues for 32,320 stars (1.2%).",
-      "Fork-to-star ratio: 5,460 forks for 32,320 stars (16.9%).",
+      "Issue engagement: 402 open issues for 32,323 stars (1.2%).",
+      "Fork-to-star ratio: 5,462 forks for 32,323 stars (16.9%).",
       "Maintenance cadence: Last push 0 days ago."
     ],
     "red_flags": []
